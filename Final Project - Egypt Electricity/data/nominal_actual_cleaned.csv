@@ -1,0 +1,904 @@
+Fiscal Year,Company / Group,Power Plant,Generation Technology,Nominal Capacity (MW),Actual Capacity (MW)
+2012-2013,Cairo,6th of October,Gas Turbine,600.0,600.0
+2012-2013,Cairo,El Tebbin,Steam,700.0,700.0
+2012-2013,Cairo,North Cairo,Combined Cycle,1500.0,1500.0
+2012-2013,Cairo,Shoubra El Kheima,Gas Turbine,35.0,35.0
+2012-2013,Cairo,Shoubra El Kheima,Steam,1260.0,1260.0
+2012-2013,Cairo,South Cairo 1,Combined Cycle,450.0,400.0
+2012-2013,Cairo,South Cairo 2,Combined Cycle,165.0,150.0
+2012-2013,Cairo,Wadi Hof,Gas Turbine,100.0,75.0
+2012-2013,Cairo,West Cairo Extension,Steam,1360.0,1360.0
+2012-2013,East Delta,Abu Sultan,Steam,600.0,600.0
+2012-2013,East Delta,Ataka,Steam,900.0,900.0
+2012-2013,East Delta,Ayoun Moussa,Steam,640.0,640.0
+2012-2013,East Delta,Damietta,Combined Cycle,1200.0,1164.0
+2012-2013,East Delta,El Arish,Steam,66.0,66.0
+2012-2013,East Delta,El Shabab,Gas Turbine,100.5,91.5
+2012-2013,East Delta,Hurghada,Gas Turbine,143.0,131.0
+2012-2013,East Delta,New Damietta,Gas Turbine,500.0,500.0
+2012-2013,East Delta,New El Shabab,Gas Turbine,1000.0,1000.0
+2012-2013,East Delta,Port Said,Gas Turbine,48.0,44.0
+2012-2013,East Delta,Sharm El Sheikh,Gas Turbine,154.0,140.1
+2012-2013,East Delta,West Damietta,Gas Turbine,500.0,500.0
+2012-2013,Hydro Power Plants,Aswan 1,Hydro,280.0,280.0
+2012-2013,Hydro Power Plants,Aswan 2,Hydro,270.0,270.0
+2012-2013,Hydro Power Plants,Esna,Hydro,86.0,86.0
+2012-2013,Hydro Power Plants,High Dam,Hydro,2100.0,2100.0
+2012-2013,Hydro Power Plants,Nag Hammadi,Hydro,64.0,64.0
+2012-2013,Middle Delta,El Atf,Combined Cycle,750.0,750.0
+2012-2013,Middle Delta,El Mahmoudia,Combined Cycle,316.0,267.2
+2012-2013,Middle Delta,El Nubaria 1 and 2,Combined Cycle,1500.0,1500.0
+2012-2013,Middle Delta,El Nubaria 3,Combined Cycle,750.0,750.0
+2012-2013,Middle Delta,Talkha,Combined Cycle,290.0,236.0
+2012-2013,Middle Delta,Talkha 210,Steam,420.0,420.0
+2012-2013,Middle Delta,Talkha 750,Combined Cycle,750.0,750.0
+2012-2013,Private Sector,East Port Said,Steam,682.5,682.5
+2012-2013,Private Sector,Gulf of Suez,Steam,682.5,682.5
+2012-2013,Private Sector,Sidi Krir 3 and 4,Steam,682.5,682.5
+2012-2013,Renewable Energy,El Kureimat,Integrated Solar Combined Cycle,140.0,140.0
+2012-2013,Renewable Energy,Zafarana,Wind,547.0,70.0
+2012-2013,Upper Egypt,Assiut,Steam,90.0,60.0
+2012-2013,Upper Egypt,El Kureimat,Steam,1254.0,1254.0
+2012-2013,Upper Egypt,El Kureimat 2,Combined Cycle,750.0,750.0
+2012-2013,Upper Egypt,El Kureimat 3,Combined Cycle,750.0,750.0
+2012-2013,Upper Egypt,El Walidia,Steam,624.0,624.0
+2012-2013,West Delta,Abu Qir,Gas Turbine,24.0,23.0
+2012-2013,West Delta,Abu Qir,Steam,911.0,900.0
+2012-2013,West Delta,Damanhour,Combined Cycle,158.0,154.0
+2012-2013,West Delta,Damanhour,Steam,195.0,180.0
+2012-2013,West Delta,Damanhour 300,Steam,300.0,300.0
+2012-2013,West Delta,El Seyouf,Gas Turbine,200.0,141.0
+2012-2013,West Delta,Kafr El Dawar,Steam,440.0,440.0
+2012-2013,West Delta,Karmouz,Gas Turbine,23.05,18.0
+2012-2013,West Delta,Matrouh,Steam,60.0,60.0
+2012-2013,West Delta,New Abu Qir,Steam,1300.0,1300.0
+2012-2013,West Delta,Sidi Krir,Combined Cycle,750.0,750.0
+2012-2013,West Delta,Sidi Krir 1 and 2,Steam,640.0,640.0
+2013-2014,Cairo,6th of October,Gas Turbine,600.0,600.0
+2013-2014,Cairo,El Tebbin,Steam,700.0,700.0
+2013-2014,Cairo,North Cairo,Combined Cycle,1500.0,1500.0
+2013-2014,Cairo,North Giza,Combined Cycle,750.0,750.0
+2013-2014,Cairo,Shoubra El Kheima,Gas Turbine,35.0,35.0
+2013-2014,Cairo,Shoubra El Kheima,Steam,1260.0,1260.0
+2013-2014,Cairo,South Cairo 1,Combined Cycle,450.0,400.0
+2013-2014,Cairo,South Cairo 2,Combined Cycle,165.0,150.0
+2013-2014,Cairo,Wadi Hof,Gas Turbine,100.0,75.0
+2013-2014,Cairo,West Cairo Extension,Steam,1360.0,1360.0
+2013-2014,East Delta,Abu Sultan,Steam,600.0,600.0
+2013-2014,East Delta,Ataka,Steam,900.0,900.0
+2013-2014,East Delta,Ayoun Moussa,Steam,640.0,640.0
+2013-2014,East Delta,Damietta,Combined Cycle,1200.0,1164.0
+2013-2014,East Delta,El Arish,Steam,66.0,66.0
+2013-2014,East Delta,El Shabab,Gas Turbine,100.5,91.5
+2013-2014,East Delta,Hurghada,Gas Turbine,143.0,131.0
+2013-2014,East Delta,New Damietta,Gas Turbine,500.0,500.0
+2013-2014,East Delta,New El Shabab,Gas Turbine,1000.0,1000.0
+2013-2014,East Delta,Port Said,Gas Turbine,48.0,44.0
+2013-2014,East Delta,Sharm El Sheikh,Gas Turbine,144.0,131.0
+2013-2014,East Delta,West Damietta,Gas Turbine,500.0,500.0
+2013-2014,Hydro Power Plants,Aswan 1,Hydro,280.0,280.0
+2013-2014,Hydro Power Plants,Aswan 2,Hydro,270.0,270.0
+2013-2014,Hydro Power Plants,Esna,Hydro,86.0,86.0
+2013-2014,Hydro Power Plants,High Dam,Hydro,2100.0,2100.0
+2013-2014,Hydro Power Plants,Nag Hammadi,Hydro,64.0,64.0
+2013-2014,Middle Delta,Banha,Combined Cycle,500.0,500.0
+2013-2014,Middle Delta,El Atf,Combined Cycle,750.0,750.0
+2013-2014,Middle Delta,El Mahmoudia,Combined Cycle,317.0,268.0
+2013-2014,Middle Delta,El Nubaria 1 and 2,Combined Cycle,1500.0,1500.0
+2013-2014,Middle Delta,El Nubaria 3,Combined Cycle,750.0,750.0
+2013-2014,Middle Delta,Talkha,Combined Cycle,290.0,236.0
+2013-2014,Middle Delta,Talkha 210,Steam,420.0,420.0
+2013-2014,Middle Delta,Talkha 750,Combined Cycle,750.0,750.0
+2013-2014,Private Sector,East Port Said,Steam,682.5,682.5
+2013-2014,Private Sector,Gulf of Suez,Steam,682.5,682.5
+2013-2014,Private Sector,Sidi Krir 3 and 4,Steam,682.5,682.5
+2013-2014,Renewable Energy,El Kureimat,Integrated Solar Combined Cycle,140.0,140.0
+2013-2014,Renewable Energy,Zafarana,Wind,547.0,70.0
+2013-2014,Upper Egypt,Assiut,Steam,90.0,60.0
+2013-2014,Upper Egypt,El Kureimat,Steam,1254.0,1254.0
+2013-2014,Upper Egypt,El Kureimat 2,Combined Cycle,750.0,750.0
+2013-2014,Upper Egypt,El Kureimat 3,Combined Cycle,750.0,750.0
+2013-2014,Upper Egypt,El Walidia,Steam,600.0,600.0
+2013-2014,West Delta,Abu Qir,Gas Turbine,24.0,23.0
+2013-2014,West Delta,Abu Qir,Steam,911.0,900.0
+2013-2014,West Delta,Damanhour,Combined Cycle,158.0,154.0
+2013-2014,West Delta,Damanhour,Steam,195.0,180.0
+2013-2014,West Delta,Damanhour 300,Steam,300.0,300.0
+2013-2014,West Delta,El Seyouf,Gas Turbine,200.0,141.0
+2013-2014,West Delta,Kafr El Dawar,Steam,440.0,440.0
+2013-2014,West Delta,Karmouz,Gas Turbine,23.05,18.0
+2013-2014,West Delta,Matrouh,Steam,60.0,60.0
+2013-2014,West Delta,New Abu Qir,Steam,1300.0,1300.0
+2013-2014,West Delta,Sidi Krir,Combined Cycle,750.0,750.0
+2013-2014,West Delta,Sidi Krir 1 and 2,Steam,640.0,640.0
+2014-2015,Cairo,6th of October,Gas Turbine,600.0,600.0
+2014-2015,Cairo,6th of October Extension,Gas Turbine,450.0,450.0
+2014-2015,Cairo,El Tebbin,Steam,700.0,700.0
+2014-2015,Cairo,North Cairo,Combined Cycle,1500.0,1500.0
+2014-2015,Cairo,North Giza,Combined Cycle,1500.0,1500.0
+2014-2015,Cairo,Shoubra El Kheima,Gas Turbine,35.0,35.0
+2014-2015,Cairo,Shoubra El Kheima,Steam,1260.0,1260.0
+2014-2015,Cairo,South Cairo 1,Gas Turbine,330.0,300.0
+2014-2015,Cairo,South Cairo 2,Combined Cycle,165.0,150.0
+2014-2015,Cairo,Wadi Hof,Gas Turbine,100.0,75.0
+2014-2015,Cairo,West Cairo Extension,Steam,1360.0,1360.0
+2014-2015,East Delta,Abu Sultan,Steam,600.0,600.0
+2014-2015,East Delta,Ain Sokhna,Steam,1300.0,1300.0
+2014-2015,East Delta,Ataka,Steam,900.0,900.0
+2014-2015,East Delta,Ayoun Moussa,Steam,640.0,640.0
+2014-2015,East Delta,Damietta,Combined Cycle,1200.0,1164.0
+2014-2015,East Delta,El Arish,Steam,66.0,66.0
+2014-2015,East Delta,El Shabab,Gas Turbine,100.0,91.5
+2014-2015,East Delta,Hurghada,Gas Turbine,143.0,131.0
+2014-2015,East Delta,New Damietta,Gas Turbine,500.0,500.0
+2014-2015,East Delta,New El Shabab,Gas Turbine,1000.0,1000.0
+2014-2015,East Delta,Port Said,Gas Turbine,24.0,22.0
+2014-2015,East Delta,Sharm El Sheikh,Gas Turbine,120.5,109.0
+2014-2015,East Delta,West Damietta,Gas Turbine,500.0,500.0
+2014-2015,Hydro Power Plants,Aswan 1,Hydro,280.0,280.0
+2014-2015,Hydro Power Plants,Aswan 2,Hydro,270.0,270.0
+2014-2015,Hydro Power Plants,Esna,Hydro,86.0,86.0
+2014-2015,Hydro Power Plants,High Dam,Hydro,2100.0,2100.0
+2014-2015,Hydro Power Plants,Nag Hammadi,Hydro,64.0,64.0
+2014-2015,Middle Delta,Banha,Combined Cycle,750.0,750.0
+2014-2015,Middle Delta,El Atf,Combined Cycle,750.0,750.0
+2014-2015,Middle Delta,El Mahmoudia,Combined Cycle,268.0,268.0
+2014-2015,Middle Delta,El Nubaria 1 and 2,Combined Cycle,1500.0,1500.0
+2014-2015,Middle Delta,El Nubaria 3,Combined Cycle,750.0,750.0
+2014-2015,Middle Delta,Talkha,Combined Cycle,236.0,236.0
+2014-2015,Middle Delta,Talkha 210,Steam,420.0,420.0
+2014-2015,Middle Delta,Talkha 750,Combined Cycle,750.0,750.0
+2014-2015,Private Sector,East Port Said,Steam,682.5,682.5
+2014-2015,Private Sector,Gulf of Suez,Steam,682.5,682.5
+2014-2015,Private Sector,Sidi Krir 3 and 4,Steam,682.5,682.5
+2014-2015,Renewable Energy,El Kureimat,Integrated Solar Combined Cycle,140.0,140.0
+2014-2015,Renewable Energy,Zafarana,Wind,547.0,120.0
+2014-2015,Upper Egypt,Assiut,Steam,90.0,60.0
+2014-2015,Upper Egypt,El Kureimat,Steam,1254.0,1254.0
+2014-2015,Upper Egypt,El Kureimat 2,Combined Cycle,750.0,750.0
+2014-2015,Upper Egypt,El Kureimat 3,Combined Cycle,750.0,750.0
+2014-2015,Upper Egypt,El Walidia,Steam,600.0,600.0
+2014-2015,Upper Egypt,Mobile Units,Gas Turbine,350.0,350.0
+2014-2015,Upper Egypt,West Assiut,Gas Turbine,375.0,375.0
+2014-2015,West Delta,Abu Qir,Gas Turbine,24.0,23.0
+2014-2015,West Delta,Abu Qir,Steam,910.0,900.0
+2014-2015,West Delta,Damanhour,Combined Cycle,158.0,154.0
+2014-2015,West Delta,Damanhour,Steam,195.0,105.0
+2014-2015,West Delta,Damanhour 300,Steam,300.0,300.0
+2014-2015,West Delta,El Seyouf,Gas Turbine,200.0,141.0
+2014-2015,West Delta,Kafr El Dawar,Steam,440.0,440.0
+2014-2015,West Delta,Karmouz,Gas Turbine,23.0,18.0
+2014-2015,West Delta,Matrouh,Steam,60.0,60.0
+2014-2015,West Delta,New Abu Qir,Steam,1300.0,1300.0
+2014-2015,West Delta,Sidi Krir,Combined Cycle,750.0,750.0
+2014-2015,West Delta,Sidi Krir 1 and 2,Steam,640.0,640.0
+2015-2016,Cairo,6th of October,Gas Turbine,1200.0,1200.0
+2015-2016,Cairo,El Tebbin,Steam,700.0,700.0
+2015-2016,Cairo,North Cairo,Combined Cycle,1500.0,1500.0
+2015-2016,Cairo,North Giza,Combined Cycle,2250.0,2250.0
+2015-2016,Cairo,Shoubra El Kheima,Gas Turbine,35.0,35.0
+2015-2016,Cairo,Shoubra El Kheima,Steam,1260.0,1260.0
+2015-2016,Cairo,South Cairo 1,Gas Turbine,330.0,300.0
+2015-2016,Cairo,South Cairo 2,Combined Cycle,165.0,150.0
+2015-2016,Cairo,Wadi Hof,Gas Turbine,100.0,75.0
+2015-2016,Cairo,West Cairo Extension,Steam,1360.0,1360.0
+2015-2016,East Delta,Abu Sultan,Steam,600.0,600.0
+2015-2016,East Delta,Ain Sokhna,Steam,1300.0,1300.0
+2015-2016,East Delta,Ataka,Steam,900.0,900.0
+2015-2016,East Delta,Ayoun Moussa,Steam,640.0,640.0
+2015-2016,East Delta,Damietta,Combined Cycle,1200.0,1164.0
+2015-2016,East Delta,El Arish,Steam,66.0,66.0
+2015-2016,East Delta,El Shabab,Gas Turbine,100.0,91.5
+2015-2016,East Delta,Hurghada,Gas Turbine,143.0,131.0
+2015-2016,East Delta,New Damietta,Gas Turbine,500.0,500.0
+2015-2016,East Delta,New El Shabab,Gas Turbine,1000.0,1000.0
+2015-2016,East Delta,Sharm El Sheikh,Gas Turbine,120.5,109.0
+2015-2016,East Delta,West Damietta,Gas Turbine,500.0,500.0
+2015-2016,Hydro Power Plants,Aswan 1,Hydro,280.0,280.0
+2015-2016,Hydro Power Plants,Aswan 2,Hydro,270.0,270.0
+2015-2016,Hydro Power Plants,Esna,Hydro,86.0,86.0
+2015-2016,Hydro Power Plants,High Dam,Hydro,2100.0,2100.0
+2015-2016,Hydro Power Plants,Nag Hammadi,Hydro,64.0,64.0
+2015-2016,Middle Delta,Banha,Combined Cycle,750.0,750.0
+2015-2016,Middle Delta,El Atf,Combined Cycle,750.0,750.0
+2015-2016,Middle Delta,El Mahmoudia,Combined Cycle,268.0,268.0
+2015-2016,Middle Delta,El Nubaria 1 and 2,Combined Cycle,1500.0,1500.0
+2015-2016,Middle Delta,El Nubaria 3,Combined Cycle,750.0,750.0
+2015-2016,Middle Delta,Talkha,Combined Cycle,236.0,236.0
+2015-2016,Middle Delta,Talkha 210,Steam,420.0,420.0
+2015-2016,Middle Delta,Talkha 750,Combined Cycle,750.0,750.0
+2015-2016,Private Sector,East Port Said,Steam,682.5,682.5
+2015-2016,Private Sector,Gulf of Suez,Steam,682.5,682.5
+2015-2016,Private Sector,Sidi Krir 3 and 4,Steam,682.5,682.5
+2015-2016,Renewable Energy,El Kureimat,Integrated Solar Combined Cycle,140.0,140.0
+2015-2016,Upper Egypt,Ataka,Gas Turbine,640.0,640.0
+2015-2016,Upper Egypt,Cairo Mobile Units,Gas Turbine,150.0,150.0
+2015-2016,Upper Egypt,El Kureimat,Steam,1254.0,1254.0
+2015-2016,Upper Egypt,El Kureimat 2,Combined Cycle,750.0,750.0
+2015-2016,Upper Egypt,El Kureimat 3,Combined Cycle,750.0,750.0
+2015-2016,Upper Egypt,El Walidia,Steam,600.0,600.0
+2015-2016,Upper Egypt,Hurghada Extension,Gas Turbine,288.0,288.0
+2015-2016,Upper Egypt,Mobile Units,Gas Turbine,350.0,350.0
+2015-2016,Upper Egypt,New El Mahmoudia,Gas Turbine,336.0,336.0
+2015-2016,Upper Egypt,Port Said Extension,Gas Turbine,84.0,84.0
+2015-2016,Upper Egypt,Sharm El Sheikh Extension,Gas Turbine,288.0,288.0
+2015-2016,Upper Egypt,West Assiut,Gas Turbine,1000.0,1000.0
+2015-2016,Upper Egypt,West Damietta Extension,Gas Turbine,500.0,500.0
+2015-2016,West Delta,Abu Qir,Gas Turbine,24.0,23.0
+2015-2016,West Delta,Abu Qir,Steam,911.0,900.0
+2015-2016,West Delta,Damanhour,Combined Cycle,158.0,154.0
+2015-2016,West Delta,Damanhour 300,Steam,300.0,300.0
+2015-2016,West Delta,El Seyouf,Gas Turbine,133.0,97.0
+2015-2016,West Delta,Kafr El Dawar,Steam,440.0,440.0
+2015-2016,West Delta,Karmouz,Gas Turbine,23.0,18.0
+2015-2016,West Delta,Matrouh,Steam,60.0,60.0
+2015-2016,West Delta,New Abu Qir,Steam,1300.0,1300.0
+2015-2016,West Delta,Sidi Krir,Combined Cycle,750.0,750.0
+2015-2016,West Delta,Sidi Krir 1 and 2,Steam,640.0,640.0
+2016-2017,Cairo,6th of October,Gas Turbine,1200.0,1200.0
+2016-2017,Cairo,El Tebbin,Steam,700.0,700.0
+2016-2017,Cairo,North Cairo,Combined Cycle,1500.0,1500.0
+2016-2017,Cairo,North Giza,Combined Cycle,2250.0,2250.0
+2016-2017,Cairo,Shoubra El Kheima,Gas Turbine,35.0,35.0
+2016-2017,Cairo,Shoubra El Kheima,Steam,1260.0,1260.0
+2016-2017,Cairo,South Cairo 1,Gas Turbine,330.0,300.0
+2016-2017,Cairo,South Cairo 2,Combined Cycle,165.0,150.0
+2016-2017,Cairo,Wadi Hof,Gas Turbine,100.0,75.0
+2016-2017,Cairo,West Cairo Extension,Steam,1360.0,1360.0
+2016-2017,EEHC Plants,Beni Suef,Combined Cycle,2400.0,2400.0
+2016-2017,EEHC Plants,El Burullus,Combined Cycle,2400.0,2400.0
+2016-2017,EEHC Plants,New Administrative Capital,Combined Cycle,800.0,800.0
+2016-2017,East Delta,Abu Sultan,Steam,600.0,600.0
+2016-2017,East Delta,Ain Sokhna,Steam,1300.0,1300.0
+2016-2017,East Delta,Ataka,Steam,900.0,900.0
+2016-2017,East Delta,Ayoun Moussa,Steam,640.0,640.0
+2016-2017,East Delta,Damietta,Combined Cycle,1200.0,1164.0
+2016-2017,East Delta,El Arish,Steam,66.0,66.0
+2016-2017,East Delta,El Shabab,Gas Turbine,100.5,91.5
+2016-2017,East Delta,Hurghada,Gas Turbine,143.0,131.0
+2016-2017,East Delta,New Damietta,Gas Turbine,500.0,500.0
+2016-2017,East Delta,New El Shabab,Gas Turbine,1000.0,1000.0
+2016-2017,East Delta,Sharm El Sheikh,Gas Turbine,120.5,109.0
+2016-2017,East Delta,Suez Thermal,Steam,650.0,650.0
+2016-2017,East Delta,West Damietta,Gas Turbine,500.0,500.0
+2016-2017,Emergency Plan,Ataka,Gas Turbine,640.0,640.0
+2016-2017,Emergency Plan,Cairo Mobile Units,Gas Turbine,150.0,150.0
+2016-2017,Emergency Plan,Hurghada Extension,Gas Turbine,288.0,288.0
+2016-2017,Emergency Plan,Mobile Units,Gas Turbine,350.0,350.0
+2016-2017,Emergency Plan,New El Mahmoudia,Gas Turbine,336.0,336.0
+2016-2017,Emergency Plan,Port Said Extension,Gas Turbine,84.0,84.0
+2016-2017,Emergency Plan,Sharm El Sheikh Extension,Gas Turbine,288.0,288.0
+2016-2017,Emergency Plan,West Assiut,Gas Turbine,1000.0,1000.0
+2016-2017,Emergency Plan,West Damietta Extension,Gas Turbine,500.0,500.0
+2016-2017,Hydro Power Plants,Aswan 1,Hydro,280.0,280.0
+2016-2017,Hydro Power Plants,Aswan 2,Hydro,270.0,270.0
+2016-2017,Hydro Power Plants,Esna,Hydro,86.0,86.0
+2016-2017,Hydro Power Plants,High Dam,Hydro,2100.0,2100.0
+2016-2017,Hydro Power Plants,Nag Hammadi,Hydro,64.0,64.0
+2016-2017,Middle Delta,Banha,Combined Cycle,750.0,750.0
+2016-2017,Middle Delta,El Atf,Combined Cycle,750.0,750.0
+2016-2017,Middle Delta,El Mahmoudia,Combined Cycle,268.0,268.0
+2016-2017,Middle Delta,El Nubaria 1 and 2,Combined Cycle,1500.0,1500.0
+2016-2017,Middle Delta,El Nubaria 3,Combined Cycle,750.0,750.0
+2016-2017,Middle Delta,Talkha,Combined Cycle,236.0,236.0
+2016-2017,Middle Delta,Talkha 210,Steam,420.0,420.0
+2016-2017,Middle Delta,Talkha 750,Combined Cycle,750.0,750.0
+2016-2017,Private Sector,East Port Said,Steam,682.5,682.5
+2016-2017,Private Sector,Gulf of Suez,Steam,682.5,682.5
+2016-2017,Private Sector,Sidi Krir 3 and 4,Steam,683.0,683.0
+2016-2017,Renewable Energy,El Kureimat,Integrated Solar Combined Cycle,140.0,140.0
+2016-2017,Renewable Energy,Gabal El Zeit,Wind,200.0,120.0
+2016-2017,Renewable Energy,Zafarana,Wind,547.0,120.0
+2016-2017,Upper Egypt,El Kureimat,Steam,1254.0,1254.0
+2016-2017,Upper Egypt,El Kureimat 2,Combined Cycle,750.0,750.0
+2016-2017,Upper Egypt,El Kureimat 3,Combined Cycle,750.0,750.0
+2016-2017,Upper Egypt,El Walidia,Steam,600.0,600.0
+2016-2017,West Delta,Abu Qir,Gas Turbine,24.0,23.0
+2016-2017,West Delta,Abu Qir,Steam,911.0,900.0
+2016-2017,West Delta,Damanhour,Combined Cycle,158.0,154.0
+2016-2017,West Delta,Damanhour 300,Steam,300.0,300.0
+2016-2017,West Delta,El Seyouf,Gas Turbine,33.0,22.0
+2016-2017,West Delta,Kafr El Dawar,Steam,440.0,440.0
+2016-2017,West Delta,Karmouz,Gas Turbine,23.0,18.0
+2016-2017,West Delta,Matrouh,Steam,60.0,60.0
+2016-2017,West Delta,New Abu Qir,Steam,1300.0,1300.0
+2016-2017,West Delta,Sidi Krir,Combined Cycle,750.0,750.0
+2016-2017,West Delta,Sidi Krir 1 and 2,Steam,640.0,640.0
+2017-2018,Cairo,6th of October,Gas Turbine,1200.0,1200.0
+2017-2018,Cairo,East Cairo,Gas Turbine,50.0,50.0
+2017-2018,Cairo,El Basateen,Gas Turbine,50.0,50.0
+2017-2018,Cairo,El Tebbin,Steam,700.0,700.0
+2017-2018,Cairo,Heliopolis,Gas Turbine,50.0,50.0
+2017-2018,Cairo,North Cairo,Combined Cycle,1500.0,1500.0
+2017-2018,Cairo,North Giza,Combined Cycle,2250.0,2250.0
+2017-2018,Cairo,Shoubra El Kheima,Gas Turbine,35.0,35.0
+2017-2018,Cairo,Shoubra El Kheima,Steam,1260.0,1260.0
+2017-2018,Cairo,South Cairo 1,Gas Turbine,330.0,300.0
+2017-2018,Cairo,South Cairo 2,Combined Cycle,165.0,150.0
+2017-2018,Cairo,Wadi Hof,Gas Turbine,100.0,75.0
+2017-2018,Cairo,West Cairo Extension,Steam,1360.0,1360.0
+2017-2018,EEHC Plants,Beni Suef,Combined Cycle,4800.0,4800.0
+2017-2018,EEHC Plants,El Burullus,Combined Cycle,4800.0,4800.0
+2017-2018,EEHC Plants,New Administrative Capital,Combined Cycle,4800.0,4800.0
+2017-2018,East Delta,Abu Sultan,Steam,600.0,600.0
+2017-2018,East Delta,Ain Sokhna,Steam,1300.0,1300.0
+2017-2018,East Delta,Ataka,Gas Turbine,640.0,640.0
+2017-2018,East Delta,Ataka,Steam,900.0,900.0
+2017-2018,East Delta,Ayoun Moussa,Steam,640.0,640.0
+2017-2018,East Delta,Damietta,Combined Cycle,1200.0,1164.0
+2017-2018,East Delta,El Arish,Steam,66.0,66.0
+2017-2018,East Delta,El Shabab,Gas Turbine,100.5,91.5
+2017-2018,East Delta,Hurghada,Gas Turbine,143.0,131.0
+2017-2018,East Delta,Hurghada Extension,Gas Turbine,288.0,288.0
+2017-2018,East Delta,New Damietta,Gas Turbine,500.0,500.0
+2017-2018,East Delta,New El Shabab,Combined Cycle,1500.0,1500.0
+2017-2018,East Delta,Port Said Extension,Gas Turbine,84.0,84.0
+2017-2018,East Delta,Sharm El Sheikh,Gas Turbine,120.5,109.0
+2017-2018,East Delta,Sharm El Sheikh Extension,Gas Turbine,288.0,288.0
+2017-2018,East Delta,Suez Thermal,Steam,650.0,650.0
+2017-2018,East Delta,West Damietta,Combined Cycle,750.0,750.0
+2017-2018,East Delta,West Damietta Extension,Combined Cycle,500.0,500.0
+2017-2018,Hydro Power Plants,Assiut,Hydro,32.0,32.0
+2017-2018,Hydro Power Plants,Aswan 1,Hydro,280.0,280.0
+2017-2018,Hydro Power Plants,Aswan 2,Hydro,270.0,270.0
+2017-2018,Hydro Power Plants,Esna,Hydro,86.0,86.0
+2017-2018,Hydro Power Plants,High Dam,Hydro,2100.0,2100.0
+2017-2018,Hydro Power Plants,Nag Hammadi,Hydro,64.0,64.0
+2017-2018,Middle Delta,Banha,Combined Cycle,750.0,750.0
+2017-2018,Middle Delta,El Atf,Combined Cycle,750.0,750.0
+2017-2018,Middle Delta,El Mahmoudia,Combined Cycle,317.0,268.0
+2017-2018,Middle Delta,El Nubaria,Combined Cycle,2250.0,2250.0
+2017-2018,Middle Delta,New El Mahmoudia,Gas Turbine,336.0,336.0
+2017-2018,Middle Delta,Talkha,Combined Cycle,290.0,236.0
+2017-2018,Middle Delta,Talkha 210,Steam,420.0,420.0
+2017-2018,Middle Delta,Talkha 750,Combined Cycle,750.0,750.0
+2017-2018,Private Sector,East Port Said,Steam,682.5,682.5
+2017-2018,Private Sector,Gulf of Suez,Steam,682.5,682.5
+2017-2018,Private Sector,Sidi Krir 3 and 4,Steam,682.5,682.5
+2017-2018,Renewable Energy,Benban,Solar PV,50.0,50.0
+2017-2018,Renewable Energy,El Kureimat,Integrated Solar Combined Cycle,140.0,140.0
+2017-2018,Renewable Energy,Gabal El Zeit,Wind,200.0,120.0
+2017-2018,Renewable Energy,Gabal El Zeit 2,Wind,220.0,120.0
+2017-2018,Renewable Energy,Zafarana,Wind,547.0,120.0
+2017-2018,Upper Egypt,Assiut El Hamra,Gas Turbine,100.0,100.0
+2017-2018,Upper Egypt,Beni Ghaleb,Gas Turbine,50.0,50.0
+2017-2018,Upper Egypt,El Kureimat,Steam,1254.0,1254.0
+2017-2018,Upper Egypt,El Kureimat 2,Combined Cycle,750.0,750.0
+2017-2018,Upper Egypt,El Kureimat 3,Combined Cycle,750.0,750.0
+2017-2018,Upper Egypt,El Walidia,Steam,600.0,600.0
+2017-2018,Upper Egypt,Girga,Gas Turbine,50.0,50.0
+2017-2018,Upper Egypt,New Assiut,Gas Turbine,50.0,50.0
+2017-2018,Upper Egypt,Samalout,Gas Turbine,50.0,50.0
+2017-2018,Upper Egypt,West Assiut,Combined Cycle,1250.0,1250.0
+2017-2018,Upper Egypt,West Mallawi,Gas Turbine,50.0,50.0
+2017-2018,West Delta,Abu Qir,Gas Turbine,24.0,23.0
+2017-2018,West Delta,Abu Qir,Steam,911.0,780.0
+2017-2018,West Delta,Damanhour,Combined Cycle,158.0,154.0
+2017-2018,West Delta,Damanhour 300,Steam,300.0,300.0
+2017-2018,West Delta,El Seyouf,Gas Turbine,33.0,22.0
+2017-2018,West Delta,Kafr El Dawar,Steam,440.0,320.0
+2017-2018,West Delta,Karmouz,Gas Turbine,23.0,18.0
+2017-2018,West Delta,Matrouh,Steam,60.0,60.0
+2017-2018,West Delta,New Abu Qir,Steam,1300.0,1300.0
+2017-2018,West Delta,Sidi Krir,Combined Cycle,750.0,750.0
+2017-2018,West Delta,Sidi Krir 1 and 2,Steam,640.0,640.0
+2018-2019,Cairo,6th of October,Gas Turbine,600.0,600.0
+2018-2019,Cairo,6th of October Extension,Combined Cycle,940.0,918.7
+2018-2019,Cairo,East Cairo,Gas Turbine,50.0,50.0
+2018-2019,Cairo,El Basateen,Gas Turbine,50.0,50.0
+2018-2019,Cairo,El Tebbin,Steam,700.0,700.0
+2018-2019,Cairo,Heliopolis,Gas Turbine,50.0,50.0
+2018-2019,Cairo,North Cairo,Combined Cycle,1500.0,1500.0
+2018-2019,Cairo,North Giza,Combined Cycle,2250.0,2250.0
+2018-2019,Cairo,Shoubra El Kheima,Gas Turbine,35.0,35.0
+2018-2019,Cairo,Shoubra El Kheima,Steam,1260.0,1260.0
+2018-2019,Cairo,South Cairo 1,Gas Turbine,330.0,300.0
+2018-2019,Cairo,South Cairo 2,Combined Cycle,165.0,150.0
+2018-2019,Cairo,Wadi Hof,Gas Turbine,100.0,75.0
+2018-2019,Cairo,West Cairo Extension,Steam,1360.0,1360.0
+2018-2019,EEHC Plants,Beni Suef,Combined Cycle,4800.0,4800.0
+2018-2019,EEHC Plants,El Burullus,Combined Cycle,4800.0,4800.0
+2018-2019,EEHC Plants,New Administrative Capital,Combined Cycle,4800.0,4800.0
+2018-2019,East Delta,Abu Sultan,Steam,600.0,600.0
+2018-2019,East Delta,Ain Sokhna,Steam,1300.0,1300.0
+2018-2019,East Delta,Ataka,Gas Turbine,640.0,640.0
+2018-2019,East Delta,Ataka,Steam,900.0,840.0
+2018-2019,East Delta,Ayoun Moussa,Steam,640.0,640.0
+2018-2019,East Delta,Damietta,Combined Cycle,1200.0,1164.0
+2018-2019,East Delta,El Arish,Steam,66.0,66.0
+2018-2019,East Delta,El Masaeed,Gas Turbine,48.0,30.0
+2018-2019,East Delta,El Shabab,Gas Turbine,67.0,36.0
+2018-2019,East Delta,Hurghada,Gas Turbine,143.0,90.0
+2018-2019,East Delta,Hurghada Extension,Gas Turbine,288.0,288.0
+2018-2019,East Delta,New Damietta,Gas Turbine,500.0,500.0
+2018-2019,East Delta,New El Shabab,Combined Cycle,1500.0,1500.0
+2018-2019,East Delta,Port Said Extension,Gas Turbine,84.0,84.0
+2018-2019,East Delta,Sharm El Sheikh,Gas Turbine,72.0,39.0
+2018-2019,East Delta,Sharm El Sheikh Extension,Gas Turbine,288.0,288.0
+2018-2019,East Delta,Suez Thermal,Steam,650.0,650.0
+2018-2019,East Delta,West Damietta,Combined Cycle,750.0,750.0
+2018-2019,East Delta,West Damietta Extension,Combined Cycle,750.0,750.0
+2018-2019,Hydro Power Plants,Assiut,Hydro,32.0,32.0
+2018-2019,Hydro Power Plants,Aswan 1,Hydro,280.0,280.0
+2018-2019,Hydro Power Plants,Aswan 2,Hydro,270.0,270.0
+2018-2019,Hydro Power Plants,Esna,Hydro,86.0,86.0
+2018-2019,Hydro Power Plants,High Dam,Hydro,2100.0,2100.0
+2018-2019,Hydro Power Plants,Nag Hammadi,Hydro,64.0,64.0
+2018-2019,Middle Delta,Banha,Combined Cycle,750.0,750.0
+2018-2019,Middle Delta,El Atf,Combined Cycle,750.0,750.0
+2018-2019,Middle Delta,El Mahmoudia,Combined Cycle,317.0,268.0
+2018-2019,Middle Delta,El Nubaria,Combined Cycle,2250.0,2250.0
+2018-2019,Middle Delta,New El Mahmoudia,Gas Turbine,336.0,336.0
+2018-2019,Middle Delta,Talkha,Combined Cycle,290.0,236.0
+2018-2019,Middle Delta,Talkha 210,Steam,420.0,360.0
+2018-2019,Middle Delta,Talkha 750,Combined Cycle,750.0,750.0
+2018-2019,Private Sector,East Port Said,Steam,682.5,682.5
+2018-2019,Private Sector,Gulf of Suez,Steam,682.5,682.5
+2018-2019,Private Sector,Sidi Krir 3 and 4,Steam,682.5,682.5
+2018-2019,Renewable Energy,Benban,Solar PV,980.0,980.0
+2018-2019,Renewable Energy,El Kureimat,Integrated Solar Combined Cycle,140.0,140.0
+2018-2019,Renewable Energy,Gabal El Zeit,Wind,240.0,145.0
+2018-2019,Renewable Energy,Gabal El Zeit 2,Wind,220.0,120.0
+2018-2019,Renewable Energy,Gabal El Zeit 3,Wind,120.0,72.0
+2018-2019,Renewable Energy,Zafarana,Wind,547.0,120.0
+2018-2019,Upper Egypt,Assiut El Hamra,Gas Turbine,100.0,100.0
+2018-2019,Upper Egypt,Beni Ghaleb,Gas Turbine,50.0,50.0
+2018-2019,Upper Egypt,El Kureimat,Steam,1254.0,1254.0
+2018-2019,Upper Egypt,El Kureimat 2,Combined Cycle,750.0,750.0
+2018-2019,Upper Egypt,El Kureimat 3,Combined Cycle,750.0,750.0
+2018-2019,Upper Egypt,El Walidia,Steam,600.0,600.0
+2018-2019,Upper Egypt,Girga,Gas Turbine,50.0,50.0
+2018-2019,Upper Egypt,New Assiut,Gas Turbine,50.0,50.0
+2018-2019,Upper Egypt,Samalout,Gas Turbine,50.0,50.0
+2018-2019,Upper Egypt,South Helwan,Steam,1300.0,1300.0
+2018-2019,Upper Egypt,West Assiut,Combined Cycle,1500.0,1500.0
+2018-2019,Upper Egypt,West Mallawi,Gas Turbine,50.0,50.0
+2018-2019,West Delta,Abu Qir,Gas Turbine,24.0,23.0
+2018-2019,West Delta,Abu Qir,Steam,911.0,780.0
+2018-2019,West Delta,Damanhour,Combined Cycle,158.0,130.0
+2018-2019,West Delta,Damanhour 300,Steam,300.0,300.0
+2018-2019,West Delta,Kafr El Dawar,Steam,440.0,320.0
+2018-2019,West Delta,Matrouh,Steam,60.0,60.0
+2018-2019,West Delta,New Abu Qir,Steam,1300.0,1300.0
+2018-2019,West Delta,Sidi Krir,Combined Cycle,750.0,750.0
+2018-2019,West Delta,Sidi Krir 1 and 2,Steam,640.0,640.0
+2019-2020,Cairo,6th of October,Gas Turbine,600.0,600.0
+2019-2020,Cairo,6th of October Extension,Combined Cycle,918.7,918.7
+2019-2020,Cairo,East Cairo,Gas Turbine,50.0,50.0
+2019-2020,Cairo,El Basateen,Gas Turbine,50.0,50.0
+2019-2020,Cairo,El Tebbin,Steam,700.0,700.0
+2019-2020,Cairo,Heliopolis,Gas Turbine,50.0,50.0
+2019-2020,Cairo,North Cairo,Combined Cycle,1500.0,1500.0
+2019-2020,Cairo,North Giza,Combined Cycle,2250.0,2250.0
+2019-2020,Cairo,Shoubra El Kheima,Gas Turbine,35.0,30.0
+2019-2020,Cairo,Shoubra El Kheima,Steam,1260.0,1260.0
+2019-2020,Cairo,South Cairo 1,Gas Turbine,330.0,300.0
+2019-2020,Cairo,South Cairo 2,Combined Cycle,165.0,150.0
+2019-2020,Cairo,Wadi Hof,Gas Turbine,100.0,75.0
+2019-2020,Cairo,West Cairo Extension,Steam,1360.0,1360.0
+2019-2020,EEHC Plants,Beni Suef,Combined Cycle,4800.0,4800.0
+2019-2020,EEHC Plants,El Burullus,Combined Cycle,4800.0,4800.0
+2019-2020,EEHC Plants,New Administrative Capital,Combined Cycle,4800.0,4800.0
+2019-2020,East Delta,Abu Sultan,Steam,600.0,600.0
+2019-2020,East Delta,Ain Sokhna,Steam,1300.0,1300.0
+2019-2020,East Delta,Ataka,Gas Turbine,640.0,640.0
+2019-2020,East Delta,Ataka,Steam,900.0,840.0
+2019-2020,East Delta,Ayoun Moussa,Steam,640.0,640.0
+2019-2020,East Delta,Damietta,Combined Cycle,1200.0,1164.0
+2019-2020,East Delta,El Arish,Steam,66.0,66.0
+2019-2020,East Delta,El Masaeed,Gas Turbine,48.4,30.0
+2019-2020,East Delta,El Shabab,Gas Turbine,67.0,36.0
+2019-2020,East Delta,Hurghada,Gas Turbine,142.2,90.0
+2019-2020,East Delta,Hurghada Extension,Gas Turbine,288.0,288.0
+2019-2020,East Delta,New Damietta,Gas Turbine,500.0,500.0
+2019-2020,East Delta,New El Shabab,Combined Cycle,1500.0,1500.0
+2019-2020,East Delta,Port Said Extension,Gas Turbine,84.0,84.0
+2019-2020,East Delta,Sharm El Sheikh,Gas Turbine,72.1,39.0
+2019-2020,East Delta,Sharm El Sheikh Extension,Gas Turbine,288.0,288.0
+2019-2020,East Delta,Suez Thermal,Steam,650.0,650.0
+2019-2020,East Delta,West Damietta,Combined Cycle,750.0,750.0
+2019-2020,East Delta,West Damietta Extension,Combined Cycle,750.0,750.0
+2019-2020,Hydro Power Plants,Assiut,Hydro,32.0,32.0
+2019-2020,Hydro Power Plants,Aswan 1,Hydro,280.0,280.0
+2019-2020,Hydro Power Plants,Aswan 2,Hydro,270.0,270.0
+2019-2020,Hydro Power Plants,Esna,Hydro,86.0,86.0
+2019-2020,Hydro Power Plants,High Dam,Hydro,2100.0,2100.0
+2019-2020,Hydro Power Plants,Nag Hammadi,Hydro,64.0,64.0
+2019-2020,Middle Delta,Banha,Combined Cycle,750.0,750.0
+2019-2020,Middle Delta,El Atf,Combined Cycle,750.0,750.0
+2019-2020,Middle Delta,El Mahmoudia,Combined Cycle,317.0,268.0
+2019-2020,Middle Delta,El Nubaria,Combined Cycle,2250.0,2250.0
+2019-2020,Middle Delta,New El Mahmoudia,Gas Turbine,336.0,336.0
+2019-2020,Middle Delta,Talkha,Combined Cycle,290.0,236.0
+2019-2020,Middle Delta,Talkha 210,Steam,420.0,360.0
+2019-2020,Middle Delta,Talkha 750,Combined Cycle,750.0,750.0
+2019-2020,Private Sector,East Port Said,Steam,682.5,682.5
+2019-2020,Private Sector,Gulf of Suez,Steam,682.5,682.5
+2019-2020,Private Sector,Sidi Krir 3 and 4,Steam,682.5,682.5
+2019-2020,Renewable Energy,Benban,Solar PV,1465.0,1465.0
+2019-2020,Renewable Energy,El Kureimat,Integrated Solar Combined Cycle,140.0,80.0
+2019-2020,Renewable Energy,Gabal El Zeit,Wind,580.0,580.0
+2019-2020,Renewable Energy,Kom Ombo,Solar PV,26.0,22.0
+2019-2020,Renewable Energy,Ras Ghareb (Shukeir),Wind,262.5,250.0
+2019-2020,Renewable Energy,Zafarana,Wind,542.27,542.27
+2019-2020,Upper Egypt,Assiut El Hamra,Gas Turbine,100.0,100.0
+2019-2020,Upper Egypt,Beni Ghaleb,Gas Turbine,50.0,50.0
+2019-2020,Upper Egypt,El Kureimat,Steam,1254.0,1254.0
+2019-2020,Upper Egypt,El Kureimat 2,Combined Cycle,750.0,750.0
+2019-2020,Upper Egypt,El Kureimat 3,Combined Cycle,750.0,750.0
+2019-2020,Upper Egypt,El Walidia,Steam,600.0,600.0
+2019-2020,Upper Egypt,Girga,Gas Turbine,50.0,50.0
+2019-2020,Upper Egypt,New Assiut,Gas Turbine,50.0,50.0
+2019-2020,Upper Egypt,Samalout,Gas Turbine,50.0,50.0
+2019-2020,Upper Egypt,South Helwan,Steam,1950.0,1950.0
+2019-2020,Upper Egypt,West Assiut,Combined Cycle,1500.0,1500.0
+2019-2020,Upper Egypt,West Mallawi,Gas Turbine,50.0,50.0
+2019-2020,West Delta,Abu Qir,Gas Turbine,24.3,23.0
+2019-2020,West Delta,Abu Qir,Steam,911.0,780.0
+2019-2020,West Delta,Damanhour,Combined Cycle,156.4,130.0
+2019-2020,West Delta,Damanhour 300,Steam,300.0,300.0
+2019-2020,West Delta,Kafr El Dawar,Steam,220.0,170.0
+2019-2020,West Delta,Matrouh,Steam,60.0,60.0
+2019-2020,West Delta,New Abu Qir,Steam,1300.0,1300.0
+2019-2020,West Delta,Sidi Krir,Combined Cycle,750.0,750.0
+2019-2020,West Delta,Sidi Krir 1 and 2,Steam,640.0,640.0
+2020-2021,Cairo,6th of October,Gas Turbine,600.0,600.0
+2020-2021,Cairo,6th of October Extension,Combined Cycle,918.7,918.7
+2020-2021,Cairo,East Cairo,Gas Turbine,50.0,50.0
+2020-2021,Cairo,El Basateen,Gas Turbine,50.0,50.0
+2020-2021,Cairo,El Tebbin,Steam,700.0,700.0
+2020-2021,Cairo,Heliopolis,Gas Turbine,50.0,50.0
+2020-2021,Cairo,North Cairo,Combined Cycle,1500.0,1500.0
+2020-2021,Cairo,North Giza,Combined Cycle,2250.0,2250.0
+2020-2021,Cairo,Shoubra El Kheima,Gas Turbine,35.0,30.0
+2020-2021,Cairo,Shoubra El Kheima,Steam,1260.0,1260.0
+2020-2021,Cairo,South Cairo 2,Combined Cycle,165.0,150.0
+2020-2021,Cairo,West Cairo Extension,Steam,1360.0,1360.0
+2020-2021,EEHC Plants,Beni Suef,Combined Cycle,4800.0,4800.0
+2020-2021,EEHC Plants,El Burullus,Combined Cycle,4800.0,4800.0
+2020-2021,EEHC Plants,New Administrative Capital,Combined Cycle,4800.0,4800.0
+2020-2021,East Delta,Abu Sultan,Steam,600.0,600.0
+2020-2021,East Delta,Ain Sokhna,Steam,1300.0,1300.0
+2020-2021,East Delta,Ataka,Gas Turbine,640.0,640.0
+2020-2021,East Delta,Ataka,Steam,900.0,840.0
+2020-2021,East Delta,Ayoun Moussa,Steam,640.0,640.0
+2020-2021,East Delta,Damietta,Combined Cycle,1200.0,1164.0
+2020-2021,East Delta,El Arish,Steam,66.0,66.0
+2020-2021,East Delta,El Masaeed,Gas Turbine,48.4,30.0
+2020-2021,East Delta,Hurghada Extension,Gas Turbine,288.0,288.0
+2020-2021,East Delta,New Damietta,Gas Turbine,500.0,500.0
+2020-2021,East Delta,New El Shabab,Combined Cycle,1500.0,1500.0
+2020-2021,East Delta,Port Said Extension,Gas Turbine,84.0,84.0
+2020-2021,East Delta,Sharm El Sheikh Extension,Gas Turbine,288.0,288.0
+2020-2021,East Delta,Suez Thermal,Steam,650.0,650.0
+2020-2021,East Delta,West Damietta,Combined Cycle,750.0,750.0
+2020-2021,East Delta,West Damietta Extension,Combined Cycle,750.0,750.0
+2020-2021,Hydro Power Plants,Assiut,Hydro,32.0,32.0
+2020-2021,Hydro Power Plants,Aswan 1,Hydro,280.0,280.0
+2020-2021,Hydro Power Plants,Aswan 2,Hydro,270.0,270.0
+2020-2021,Hydro Power Plants,Esna,Hydro,86.0,86.0
+2020-2021,Hydro Power Plants,High Dam,Hydro,2100.0,2100.0
+2020-2021,Hydro Power Plants,Nag Hammadi,Hydro,64.0,64.0
+2020-2021,Middle Delta,Banha,Combined Cycle,750.0,750.0
+2020-2021,Middle Delta,El Atf,Combined Cycle,750.0,750.0
+2020-2021,Middle Delta,El Mahmoudia,Combined Cycle,317.0,268.0
+2020-2021,Middle Delta,El Nubaria,Combined Cycle,2250.0,2250.0
+2020-2021,Middle Delta,New El Mahmoudia,Gas Turbine,336.0,336.0
+2020-2021,Middle Delta,Talkha,Combined Cycle,290.0,236.0
+2020-2021,Middle Delta,Talkha 210,Steam,420.0,360.0
+2020-2021,Middle Delta,Talkha 750,Combined Cycle,750.0,750.0
+2020-2021,Private Sector,East Port Said,Steam,682.5,682.5
+2020-2021,Private Sector,Gulf of Suez,Steam,682.5,682.5
+2020-2021,Private Sector,Sidi Krir 3 and 4,Steam,682.5,682.5
+2020-2021,Renewable Energy,Benban,Solar PV,1465.0,1465.0
+2020-2021,Renewable Energy,El Kureimat,Integrated Solar Combined Cycle,140.0,80.0
+2020-2021,Renewable Energy,Gabal El Zeit,Wind,580.0,580.0
+2020-2021,Renewable Energy,Kom Ombo,Solar PV,26.0,22.0
+2020-2021,Renewable Energy,Ras Ghareb (Shukeir),Wind,262.5,250.0
+2020-2021,Renewable Energy,Zafarana,Wind,542.3,542.3
+2020-2021,Upper Egypt,Assiut El Hamra,Gas Turbine,100.0,100.0
+2020-2021,Upper Egypt,Beni Ghaleb,Gas Turbine,50.0,50.0
+2020-2021,Upper Egypt,El Kureimat,Steam,1254.0,1254.0
+2020-2021,Upper Egypt,El Kureimat 2,Combined Cycle,750.0,750.0
+2020-2021,Upper Egypt,El Kureimat 3,Combined Cycle,750.0,750.0
+2020-2021,Upper Egypt,El Walidia,Steam,600.0,600.0
+2020-2021,Upper Egypt,Girga,Gas Turbine,50.0,50.0
+2020-2021,Upper Egypt,New Assiut,Gas Turbine,50.0,50.0
+2020-2021,Upper Egypt,Samalout,Gas Turbine,50.0,50.0
+2020-2021,Upper Egypt,South Helwan,Steam,1950.0,1950.0
+2020-2021,Upper Egypt,West Assiut,Combined Cycle,1500.0,1500.0
+2020-2021,Upper Egypt,West Mallawi,Gas Turbine,50.0,50.0
+2020-2021,West Delta,Abu Qir,Gas Turbine,24.3,23.0
+2020-2021,West Delta,Abu Qir,Steam,911.0,780.0
+2020-2021,West Delta,Damanhour,Combined Cycle,156.4,130.0
+2020-2021,West Delta,Damanhour 300,Steam,300.0,300.0
+2020-2021,West Delta,Kafr El Dawar,Steam,220.0,170.0
+2020-2021,West Delta,Matrouh,Steam,60.0,60.0
+2020-2021,West Delta,New Abu Qir,Steam,1300.0,1300.0
+2020-2021,West Delta,Sidi Krir,Combined Cycle,750.0,750.0
+2020-2021,West Delta,Sidi Krir 1 and 2,Steam,640.0,640.0
+2021-2022,Cairo,6th of October,Gas Turbine,600.0,600.0
+2021-2022,Cairo,6th of October Extension,Combined Cycle,918.7,918.7
+2021-2022,Cairo,El Tebbin,Steam,700.0,700.0
+2021-2022,Cairo,North Cairo,Combined Cycle,1500.0,1500.0
+2021-2022,Cairo,North Giza,Combined Cycle,2250.0,2250.0
+2021-2022,Cairo,Shoubra El Kheima,Gas Turbine,35.0,30.0
+2021-2022,Cairo,Shoubra El Kheima,Steam,1260.0,1260.0
+2021-2022,Cairo,South Cairo 2,Combined Cycle,165.0,150.0
+2021-2022,Cairo,West Cairo Extension,Steam,1360.0,1360.0
+2021-2022,Cairo,West Cairo Unit 9,Steam,650.0,650.0
+2021-2022,EEHC Plants,Beni Suef,Combined Cycle,4800.0,4800.0
+2021-2022,EEHC Plants,El Burullus,Combined Cycle,4800.0,4800.0
+2021-2022,EEHC Plants,New Administrative Capital,Combined Cycle,4800.0,4800.0
+2021-2022,EEHC Plants,Sidi Krir 3 and 4,Steam,682.5,682.5
+2021-2022,East Delta,Abu Sultan,Steam,600.0,600.0
+2021-2022,East Delta,Ain Sokhna,Steam,1300.0,1300.0
+2021-2022,East Delta,Ataka,Gas Turbine,640.0,640.0
+2021-2022,East Delta,Ataka,Steam,900.0,840.0
+2021-2022,East Delta,Ayoun Moussa,Steam,640.0,640.0
+2021-2022,East Delta,Damietta,Combined Cycle,1200.0,1164.0
+2021-2022,East Delta,El Arish,Steam,66.0,66.0
+2021-2022,East Delta,El Masaeed,Gas Turbine,48.4,30.0
+2021-2022,East Delta,Hurghada Extension,Gas Turbine,288.0,288.0
+2021-2022,East Delta,New Damietta,Gas Turbine,500.0,500.0
+2021-2022,East Delta,New El Shabab,Combined Cycle,1500.0,1500.0
+2021-2022,East Delta,Port Said Extension,Gas Turbine,84.0,84.0
+2021-2022,East Delta,Sharm El Sheikh Extension,Gas Turbine,288.0,288.0
+2021-2022,East Delta,Suez Thermal,Steam,650.0,650.0
+2021-2022,East Delta,West Damietta,Combined Cycle,750.0,750.0
+2021-2022,East Delta,West Damietta Extension,Combined Cycle,750.0,750.0
+2021-2022,Hydro Power Plants,Assiut,Hydro,32.0,32.0
+2021-2022,Hydro Power Plants,Aswan 1,Hydro,280.0,280.0
+2021-2022,Hydro Power Plants,Aswan 2,Hydro,270.0,270.0
+2021-2022,Hydro Power Plants,Esna,Hydro,86.0,86.0
+2021-2022,Hydro Power Plants,High Dam,Hydro,2100.0,2100.0
+2021-2022,Hydro Power Plants,Nag Hammadi,Hydro,64.0,64.0
+2021-2022,Middle Delta,Banha,Combined Cycle,750.0,750.0
+2021-2022,Middle Delta,El Atf,Combined Cycle,750.0,750.0
+2021-2022,Middle Delta,El Mahmoudia,Combined Cycle,317.0,268.0
+2021-2022,Middle Delta,El Nubaria,Combined Cycle,2250.0,2250.0
+2021-2022,Middle Delta,New El Mahmoudia,Gas Turbine,336.0,336.0
+2021-2022,Middle Delta,Talkha,Combined Cycle,290.0,236.0
+2021-2022,Middle Delta,Talkha 210,Steam,420.0,360.0
+2021-2022,Middle Delta,Talkha 750,Combined Cycle,750.0,750.0
+2021-2022,Private Sector,East Port Said,Steam,682.5,682.5
+2021-2022,Private Sector,Gulf of Suez,Steam,682.5,682.5
+2021-2022,Renewable Energy,Benban,Solar PV,1465.0,1465.0
+2021-2022,Renewable Energy,El Kureimat,Integrated Solar Combined Cycle,140.0,140.0
+2021-2022,Renewable Energy,Gabal El Zeit,Wind,580.0,580.0
+2021-2022,Renewable Energy,Kom Ombo,Solar PV,26.0,26.0
+2021-2022,Renewable Energy,Lekela,Wind,249.6,249.6
+2021-2022,Renewable Energy,Ras Ghareb (Shukeir),Wind,262.5,262.5
+2021-2022,Renewable Energy,Zafarana,Wind,541.1,541.1
+2021-2022,Upper Egypt,El Kureimat,Steam,1254.0,1254.0
+2021-2022,Upper Egypt,El Kureimat 2,Combined Cycle,750.0,750.0
+2021-2022,Upper Egypt,El Kureimat 3,Combined Cycle,750.0,750.0
+2021-2022,Upper Egypt,El Walidia,Steam,600.0,600.0
+2021-2022,Upper Egypt,New Assiut El Walidia,Steam,650.0,650.0
+2021-2022,Upper Egypt,South Helwan,Steam,1950.0,1950.0
+2021-2022,Upper Egypt,West Assiut,Combined Cycle,1500.0,1500.0
+2021-2022,West Delta,Abu Qir,Gas Turbine,24.3,23.0
+2021-2022,West Delta,Abu Qir,Steam,911.0,780.0
+2021-2022,West Delta,Damanhour,Combined Cycle,156.4,130.0
+2021-2022,West Delta,Damanhour 300,Steam,300.0,300.0
+2021-2022,West Delta,Kafr El Dawar,Steam,220.0,170.0
+2021-2022,West Delta,Matrouh,Steam,60.0,60.0
+2021-2022,West Delta,New Abu Qir,Steam,1300.0,1300.0
+2021-2022,West Delta,Sidi Krir,Combined Cycle,750.0,750.0
+2021-2022,West Delta,Sidi Krir 1 and 2,Steam,640.0,640.0
+2022-2023,Cairo,6th of October,Gas Turbine,600.0,600.0
+2022-2023,Cairo,6th of October Extension,Combined Cycle,918.7,918.7
+2022-2023,Cairo,El Tebbin,Steam,700.0,700.0
+2022-2023,Cairo,North Cairo,Combined Cycle,1500.0,1500.0
+2022-2023,Cairo,North Giza,Combined Cycle,2250.0,2250.0
+2022-2023,Cairo,Shoubra El Kheima,Gas Turbine,35.0,20.0
+2022-2023,Cairo,Shoubra El Kheima,Steam,1260.0,1200.0
+2022-2023,Cairo,West Cairo Extension,Steam,1360.0,1360.0
+2022-2023,Cairo,West Cairo Unit 9,Steam,650.0,650.0
+2022-2023,EEHC Plants,Beni Suef,Combined Cycle,4800.0,4800.0
+2022-2023,EEHC Plants,El Burullus,Combined Cycle,4800.0,4800.0
+2022-2023,EEHC Plants,Gulf of Suez,Steam,682.5,682.5
+2022-2023,EEHC Plants,New Administrative Capital,Combined Cycle,4800.0,4800.0
+2022-2023,EEHC Plants,Sidi Krir 3 and 4,Steam,682.5,682.5
+2022-2023,East Delta,Abu Sultan,Steam,600.0,600.0
+2022-2023,East Delta,Ain Sokhna,Steam,1300.0,1300.0
+2022-2023,East Delta,Ataka,Gas Turbine,640.0,640.0
+2022-2023,East Delta,Ataka,Steam,600.0,600.0
+2022-2023,East Delta,Ayoun Moussa,Steam,640.0,640.0
+2022-2023,East Delta,Damietta,Combined Cycle,1200.0,1164.0
+2022-2023,East Delta,El Arish,Steam,66.0,66.0
+2022-2023,East Delta,El Arish Gas,Gas Turbine,250.0,250.0
+2022-2023,East Delta,El Masaeed,Gas Turbine,48.5,30.0
+2022-2023,East Delta,Hurghada Extension,Gas Turbine,288.0,288.0
+2022-2023,East Delta,New Damietta,Gas Turbine,250.0,250.0
+2022-2023,East Delta,New El Shabab,Combined Cycle,1500.0,1500.0
+2022-2023,East Delta,Port Said Extension,Gas Turbine,84.0,0.0
+2022-2023,East Delta,Sharm El Sheikh Extension,Gas Turbine,288.0,144.0
+2022-2023,East Delta,Suez Thermal,Steam,650.0,650.0
+2022-2023,East Delta,West Damietta,Combined Cycle,750.0,750.0
+2022-2023,East Delta,West Damietta Extension,Combined Cycle,750.0,750.0
+2022-2023,Hydro Power Plants,Assiut,Hydro,32.0,32.0
+2022-2023,Hydro Power Plants,Aswan 1,Hydro,280.0,280.0
+2022-2023,Hydro Power Plants,Aswan 2,Hydro,270.0,270.0
+2022-2023,Hydro Power Plants,Esna,Hydro,86.0,86.0
+2022-2023,Hydro Power Plants,High Dam,Hydro,2100.0,2100.0
+2022-2023,Hydro Power Plants,Nag Hammadi,Hydro,64.0,64.0
+2022-2023,Middle Delta,Banha,Combined Cycle,750.0,750.0
+2022-2023,Middle Delta,El Atf,Combined Cycle,750.0,750.0
+2022-2023,Middle Delta,El Mahmoudia,Combined Cycle,317.0,268.0
+2022-2023,Middle Delta,El Nubaria,Combined Cycle,2250.0,2250.0
+2022-2023,Middle Delta,New El Mahmoudia,Gas Turbine,336.0,336.0
+2022-2023,Middle Delta,Talkha,Combined Cycle,290.0,236.0
+2022-2023,Middle Delta,Talkha 210,Steam,420.0,360.0
+2022-2023,Middle Delta,Talkha 750,Combined Cycle,750.0,750.0
+2022-2023,Private Sector,East Port Said,Steam,682.5,682.5
+2022-2023,Renewable Energy,Benban,Solar PV,1465.0,1465.0
+2022-2023,Renewable Energy,El Kureimat,Integrated Solar Combined Cycle,140.0,140.0
+2022-2023,Renewable Energy,Gabal El Zeit,Wind,580.0,580.0
+2022-2023,Renewable Energy,Kom Ombo,Solar PV,26.0,26.0
+2022-2023,Renewable Energy,Lekela,Wind,249.6,249.6
+2022-2023,Renewable Energy,Ras Ghareb (Shukeir),Wind,262.5,262.5
+2022-2023,Renewable Energy,Zafarana,Wind,540.22,540.22
+2022-2023,Renewable Energy,Zafarana Solar,Solar PV,43.0,43.0
+2022-2023,Upper Egypt,El Kureimat,Steam,1254.0,1254.0
+2022-2023,Upper Egypt,El Kureimat 2,Combined Cycle,750.0,750.0
+2022-2023,Upper Egypt,El Kureimat 3,Combined Cycle,750.0,750.0
+2022-2023,Upper Egypt,El Walidia,Steam,600.0,600.0
+2022-2023,Upper Egypt,New Assiut El Walidia,Steam,650.0,650.0
+2022-2023,Upper Egypt,South Helwan,Steam,1950.0,1950.0
+2022-2023,Upper Egypt,West Assiut,Combined Cycle,1500.0,1500.0
+2022-2023,West Delta,Abu Qir,Gas Turbine,24.3,23.0
+2022-2023,West Delta,Abu Qir,Steam,911.0,780.0
+2022-2023,West Delta,Damanhour,Combined Cycle,156.48,130.0
+2022-2023,West Delta,Damanhour 300,Steam,300.0,300.0
+2022-2023,West Delta,Kafr El Dawar,Steam,220.0,170.0
+2022-2023,West Delta,Matrouh,Steam,60.0,60.0
+2022-2023,West Delta,New Abu Qir,Steam,1300.0,1300.0
+2022-2023,West Delta,Sidi Krir,Combined Cycle,750.0,750.0
+2022-2023,West Delta,Sidi Krir 1 and 2,Steam,640.0,640.0
+2023-2024,Cairo,6th of October,Gas Turbine,600.0,600.0
+2023-2024,Cairo,6th of October Extension,Combined Cycle,918.75,918.75
+2023-2024,Cairo,El Tebbin,Steam,700.0,700.0
+2023-2024,Cairo,North Cairo,Combined Cycle,1500.0,1500.0
+2023-2024,Cairo,North Giza,Combined Cycle,2250.0,2250.0
+2023-2024,Cairo,Shoubra El Kheima,Gas Turbine,35.0,20.0
+2023-2024,Cairo,Shoubra El Kheima,Steam,1260.0,1200.0
+2023-2024,Cairo,West Cairo Extension,Steam,1360.0,1360.0
+2023-2024,Cairo,West Cairo Unit 9,Steam,650.0,650.0
+2023-2024,EEHC Plants,Beni Suef,Combined Cycle,4800.0,4800.0
+2023-2024,EEHC Plants,East Port Said,Steam,682.5,682.5
+2023-2024,EEHC Plants,El Burullus,Combined Cycle,4800.0,4800.0
+2023-2024,EEHC Plants,Gulf of Suez,Steam,682.5,682.5
+2023-2024,EEHC Plants,New Administrative Capital,Combined Cycle,4800.0,4800.0
+2023-2024,EEHC Plants,Sidi Krir 3 and 4,Steam,682.5,682.5
+2023-2024,East Delta,Abu Sultan,Steam,600.0,600.0
+2023-2024,East Delta,Ain Sokhna,Steam,1300.0,1300.0
+2023-2024,East Delta,Ataka,Gas Turbine,640.0,640.0
+2023-2024,East Delta,Ataka,Steam,600.0,600.0
+2023-2024,East Delta,Ayoun Moussa,Steam,640.0,640.0
+2023-2024,East Delta,Damietta,Combined Cycle,1200.0,1164.0
+2023-2024,East Delta,El Arish,Steam,66.0,66.0
+2023-2024,East Delta,El Arish Gas,Gas Turbine,250.0,250.0
+2023-2024,East Delta,El Masaeed,Gas Turbine,48.54,30.0
+2023-2024,East Delta,Hurghada Extension,Gas Turbine,288.0,0.0
+2023-2024,East Delta,New Damietta,Gas Turbine,250.0,250.0
+2023-2024,East Delta,New El Shabab,Combined Cycle,1500.0,1500.0
+2023-2024,East Delta,Port Said Extension,Gas Turbine,84.0,0.0
+2023-2024,East Delta,Sharm El Sheikh Extension,Gas Turbine,288.0,0.0
+2023-2024,East Delta,Suez Thermal,Steam,650.0,650.0
+2023-2024,East Delta,West Damietta,Combined Cycle,750.0,750.0
+2023-2024,East Delta,West Damietta Extension,Combined Cycle,750.0,750.0
+2023-2024,Hydro Power Plants,Assiut,Hydro,32.0,32.0
+2023-2024,Hydro Power Plants,Aswan 1,Hydro,280.0,280.0
+2023-2024,Hydro Power Plants,Aswan 2,Hydro,270.0,270.0
+2023-2024,Hydro Power Plants,Esna,Hydro,85.68,85.68
+2023-2024,Hydro Power Plants,High Dam,Hydro,2100.0,2100.0
+2023-2024,Hydro Power Plants,Nag Hammadi,Hydro,64.0,64.0
+2023-2024,Middle Delta,Banha,Combined Cycle,750.0,750.0
+2023-2024,Middle Delta,El Atf,Combined Cycle,750.0,750.0
+2023-2024,Middle Delta,El Mahmoudia,Combined Cycle,317.0,268.0
+2023-2024,Middle Delta,El Nubaria,Combined Cycle,2250.0,2250.0
+2023-2024,Middle Delta,New El Mahmoudia,Gas Turbine,336.0,336.0
+2023-2024,Middle Delta,Talkha,Combined Cycle,289.64,236.0
+2023-2024,Middle Delta,Talkha 210,Steam,420.0,360.0
+2023-2024,Middle Delta,Talkha 750,Combined Cycle,750.0,750.0
+2023-2024,Renewable Energy,Benban,Solar PV,1465.0,1465.0
+2023-2024,Renewable Energy,El Kureimat,Integrated Solar Combined Cycle,140.0,140.0
+2023-2024,Renewable Energy,Gabal El Zeit,Wind,580.0,580.0
+2023-2024,Renewable Energy,Kom Ombo,Solar PV,26.0,26.0
+2023-2024,Renewable Energy,Lekela,Wind,249.6,249.6
+2023-2024,Renewable Energy,Ras Ghareb (Shukeir),Wind,262.5,262.5
+2023-2024,Renewable Energy,Vestas (KFW),Wind,252.0,252.0
+2023-2024,Renewable Energy,Zafarana,Wind,540.22,540.22
+2023-2024,Renewable Energy,Zafarana Solar,Solar PV,43.0,43.0
+2023-2024,Upper Egypt,El Kureimat,Steam,1254.0,1254.0
+2023-2024,Upper Egypt,El Kureimat 2,Combined Cycle,750.0,750.0
+2023-2024,Upper Egypt,El Kureimat 3,Combined Cycle,750.0,750.0
+2023-2024,Upper Egypt,El Walidia,Steam,600.0,600.0
+2023-2024,Upper Egypt,New Assiut El Walidia,Steam,650.0,650.0
+2023-2024,Upper Egypt,South Helwan,Steam,1950.0,1950.0
+2023-2024,Upper Egypt,West Assiut,Combined Cycle,1500.0,1500.0
+2023-2024,West Delta,Abu Qir,Gas Turbine,24.27,23.0
+2023-2024,West Delta,Abu Qir,Steam,911.0,780.0
+2023-2024,West Delta,Damanhour,Combined Cycle,156.48,130.0
+2023-2024,West Delta,Damanhour 300,Steam,300.0,300.0
+2023-2024,West Delta,Kafr El Dawar,Steam,220.0,170.0
+2023-2024,West Delta,Matrouh,Steam,60.0,60.0
+2023-2024,West Delta,New Abu Qir,Steam,1300.0,1300.0
+2023-2024,West Delta,Sidi Krir,Combined Cycle,750.0,750.0
+2023-2024,West Delta,Sidi Krir 1 and 2,Steam,640.0,640.0
+2024-2025,Cairo,6th of October,Gas Turbine,600.0,600.0
+2024-2025,Cairo,6th of October Extension,Combined Cycle,918.75,918.75
+2024-2025,Cairo,El Tebbin,Steam,700.0,700.0
+2024-2025,Cairo,North Cairo,Combined Cycle,1500.0,1500.0
+2024-2025,Cairo,North Giza,Combined Cycle,2250.0,2250.0
+2024-2025,Cairo,Shoubra El Kheima,Gas Turbine,35.0,20.0
+2024-2025,Cairo,Shoubra El Kheima,Steam,945.0,900.0
+2024-2025,Cairo,West Cairo Extension,Steam,1360.0,1360.0
+2024-2025,Cairo,West Cairo Unit 9,Steam,650.0,650.0
+2024-2025,EEHC Plants,Beni Suef,Combined Cycle,4800.0,4800.0
+2024-2025,EEHC Plants,East Port Said,Steam,682.5,682.5
+2024-2025,EEHC Plants,El Burullus,Combined Cycle,4800.0,4800.0
+2024-2025,EEHC Plants,Gulf of Suez,Steam,682.5,682.5
+2024-2025,EEHC Plants,New Administrative Capital,Combined Cycle,4800.0,4800.0
+2024-2025,East Delta,Abu Sultan,Steam,600.0,600.0
+2024-2025,East Delta,Ain Sokhna,Steam,1300.0,1300.0
+2024-2025,East Delta,Ataka,Gas Turbine,640.0,640.0
+2024-2025,East Delta,Ataka,Steam,600.0,600.0
+2024-2025,East Delta,Ayoun Moussa,Steam,640.0,640.0
+2024-2025,East Delta,Damietta,Combined Cycle,1200.0,1164.0
+2024-2025,East Delta,El Arish,Steam,66.0,66.0
+2024-2025,East Delta,El Arish Gas,Gas Turbine,250.0,250.0
+2024-2025,East Delta,El Masaeed,Gas Turbine,48.54,30.0
+2024-2025,East Delta,Hurghada Extension,Gas Turbine,288.0,0.0
+2024-2025,East Delta,New Damietta,Gas Turbine,250.0,250.0
+2024-2025,East Delta,New El Shabab,Combined Cycle,1500.0,1500.0
+2024-2025,East Delta,Port Said Extension,Gas Turbine,84.0,0.0
+2024-2025,East Delta,Sharm El Sheikh Extension,Gas Turbine,288.0,0.0
+2024-2025,East Delta,Suez Thermal,Steam,650.0,650.0
+2024-2025,East Delta,West Damietta,Combined Cycle,750.0,750.0
+2024-2025,East Delta,West Damietta Extension,Combined Cycle,750.0,750.0
+2024-2025,Hydro Power Plants,Assiut,Hydro,32.0,32.0
+2024-2025,Hydro Power Plants,Aswan 1,Hydro,280.0,280.0
+2024-2025,Hydro Power Plants,Aswan 2,Hydro,270.0,270.0
+2024-2025,Hydro Power Plants,Esna,Hydro,85.68,85.68
+2024-2025,Hydro Power Plants,High Dam,Hydro,2100.0,2100.0
+2024-2025,Hydro Power Plants,Nag Hammadi,Hydro,64.0,64.0
+2024-2025,Middle Delta,Banha,Combined Cycle,750.0,750.0
+2024-2025,Middle Delta,El Atf,Combined Cycle,750.0,750.0
+2024-2025,Middle Delta,El Mahmoudia,Combined Cycle,317.0,268.0
+2024-2025,Middle Delta,El Nubaria,Combined Cycle,2250.0,2250.0
+2024-2025,Middle Delta,New El Mahmoudia,Gas Turbine,336.0,336.0
+2024-2025,Middle Delta,Talkha,Combined Cycle,289.64,236.0
+2024-2025,Middle Delta,Talkha 210,Steam,420.0,360.0
+2024-2025,Middle Delta,Talkha 750,Combined Cycle,750.0,750.0
+2024-2025,Renewable Energy,ACWA Power,Solar PV,200.0,200.0
+2024-2025,Renewable Energy,Abydos,Solar PV,500.0,500.0
+2024-2025,Renewable Energy,Amunet,Wind,500.0,500.0
+2024-2025,Renewable Energy,Benban,Solar PV,1465.0,1465.0
+2024-2025,Renewable Energy,El Kureimat,Integrated Solar Combined Cycle,140.0,140.0
+2024-2025,Renewable Energy,Gabal El Zeit,Wind,580.0,580.0
+2024-2025,Renewable Energy,Kom Ombo,Solar PV,26.0,26.0
+2024-2025,Renewable Energy,Lekela,Wind,249.6,249.6
+2024-2025,Renewable Energy,Ras Ghareb (Shukeir),Wind,262.5,262.5
+2024-2025,Renewable Energy,Red Sea,Wind,500.0,500.0
+2024-2025,Renewable Energy,Vestas (KFW),Wind,252.0,252.0
+2024-2025,Renewable Energy,Zafarana,Wind,540.22,540.22
+2024-2025,Renewable Energy,Zafarana Solar,Solar PV,43.0,43.0
+2024-2025,Upper Egypt,El Kureimat,Steam,1254.0,1254.0
+2024-2025,Upper Egypt,El Kureimat 2,Combined Cycle,750.0,750.0
+2024-2025,Upper Egypt,El Kureimat 3,Combined Cycle,750.0,750.0
+2024-2025,Upper Egypt,El Walidia,Steam,600.0,600.0
+2024-2025,Upper Egypt,New Assiut El Walidia,Steam,650.0,650.0
+2024-2025,Upper Egypt,South Helwan,Steam,1950.0,1950.0
+2024-2025,Upper Egypt,West Assiut,Combined Cycle,1500.0,1500.0
+2024-2025,West Delta,Abu Qir,Gas Turbine,24.27,23.0
+2024-2025,West Delta,Abu Qir,Steam,761.0,610.0
+2024-2025,West Delta,Damanhour,Combined Cycle,156.48,130.0
+2024-2025,West Delta,Damanhour 300,Steam,300.0,300.0
+2024-2025,West Delta,Kafr El Dawar,Steam,110.0,85.0
+2024-2025,West Delta,Matrouh,Steam,60.0,60.0
+2024-2025,West Delta,New Abu Qir,Steam,1300.0,1300.0
+2024-2025,West Delta,Sidi Krir,Combined Cycle,750.0,750.0
+2024-2025,West Delta,Sidi Krir 1 and 2,Steam,640.0,640.0
+2024-2025,West Delta,Sidi Krir 3 and 4,Steam,682.5,682.5

@@ -18,7 +18,7 @@ This project cleans, engineers features, and analyzes the **Individual Household
    * **Temporal Features:** Extracts `Year`, `Quarter`, `Month`, `Day`, `Hour`, `WeekOfYear`, `DayOfWeek`, `IsWeekend`, `Day_Period` (Night, Morning, Afternoon, Evening), `Season`, and `IsPeakHour` (5 PM – 10 PM).
    * **Electrical & Consumption Metrics:** Computes `Sub_metering_total`, `Other_energy_consumption` (unmetered Watt-hours/min), `Apparent_Power`, `Power_Factor`, `Impedance`, `Active_Reactive_Difference`, `Reactive_Power_Ratio`, `Consumption_Level` (Low, Medium, High), and sub-meter ratios.
 
-3. **[03_Normal Visualizations](notebooks/03_normal_visualizations.ipynb)**
+3. **[03_Visualizations](notebooks/03_visualizations.ipynb)**
    * Aggregates active power, reactive power, and sub-metering data across hourly, daily, monthly, yearly, and seasonal dimensions.
    * Visualizes consumption trends and compares home meter consumption rates using `matplotlib`.
 
