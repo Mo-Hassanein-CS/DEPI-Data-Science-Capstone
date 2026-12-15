@@ -1,0 +1,1196 @@
+,country_name,country_iso3,year,indicator_name,indicator_code,value,esa_source,esa_processed
+0,"Egypt, Arab Rep.",EGY,2005,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,13.7404034306524,HDX,2026-04-14
+1,"Egypt, Arab Rep.",EGY,2003,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,15.8297230617821,HDX,2026-04-14
+2,"Egypt, Arab Rep.",EGY,1983,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0481323801194725,HDX,2026-04-14
+3,"Egypt, Arab Rep.",EGY,2013,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,12.7381496056602,HDX,2026-04-14
+4,"Egypt, Arab Rep.",EGY,2002,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,4294321099.16389,HDX,2026-04-14
+5,"Egypt, Arab Rep.",EGY,1977,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,2.15555751243931,HDX,2026-04-14
+6,"Egypt, Arab Rep.",EGY,1981,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,64.5546847749053,HDX,2026-04-14
+7,"Egypt, Arab Rep.",EGY,2024,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,12.4540426829027,HDX,2026-04-14
+8,"Egypt, Arab Rep.",EGY,2018,Renewable energy consumption (% of total final energy consumption),EG.FEC.RNEW.ZS,5.0,HDX,2026-04-14
+9,"Egypt, Arab Rep.",EGY,1987,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,9.68111875972057,HDX,2026-04-14
+10,"Egypt, Arab Rep.",EGY,1989,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,11.7953352197182,HDX,2026-04-14
+11,"Egypt, Arab Rep.",EGY,2017,"Electricity production from renewable sources, excluding hydroelectric (% of total)",EG.ELC.RNWX.ZS,1.65107456341094,HDX,2026-04-14
+12,"Egypt, Arab Rep.",EGY,1995,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,707.664044247921,HDX,2026-04-14
+13,"Egypt, Arab Rep.",EGY,1986,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,0.382659569867373,HDX,2026-04-14
+14,"Egypt, Arab Rep.",EGY,2001,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,62.6741348407843,HDX,2026-04-14
+15,"Egypt, Arab Rep.",EGY,2023,Investment in energy with private participation (current US$),IE.PPI.ENGY.CD,869400000.0,HDX,2026-04-14
+16,"Egypt, Arab Rep.",EGY,2021,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,5.1391200748227,HDX,2026-04-14
+17,"Egypt, Arab Rep.",EGY,2021,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,81.6083029095872,HDX,2026-04-14
+18,"Egypt, Arab Rep.",EGY,2001,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0238511839077044,HDX,2026-04-14
+19,"Egypt, Arab Rep.",EGY,2021,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,18.1611304019046,HDX,2026-04-14
+20,"Egypt, Arab Rep.",EGY,1983,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,5.68482262799764,HDX,2026-04-14
+21,"Egypt, Arab Rep.",EGY,2002,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,1.1880642465276,HDX,2026-04-14
+22,"Egypt, Arab Rep.",EGY,2019,Renewable electricity output (% of total electricity output),EG.ELC.RNEW.ZS,9.10978218986392,HDX,2026-04-14
+23,"Egypt, Arab Rep.",EGY,2020,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,-0.0682943718058065,HDX,2026-04-14
+24,"Egypt, Arab Rep.",EGY,2023,Access to electricity (% of population),EG.ELC.ACCS.ZS,100.0,HDX,2026-04-14
+25,"Egypt, Arab Rep.",EGY,1995,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,37.2504079560839,HDX,2026-04-14
+26,"Egypt, Arab Rep.",EGY,2010,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,78.4316542269136,HDX,2026-04-14
+27,"Egypt, Arab Rep.",EGY,2020,Electricity production from nuclear sources (% of total),EG.ELC.NUCL.ZS,0.0,HDX,2026-04-14
+28,"Egypt, Arab Rep.",EGY,1981,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,4.15801682171012,HDX,2026-04-14
+29,"Egypt, Arab Rep.",EGY,1996,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,3.09792693091961,HDX,2026-04-14
+30,"Egypt, Arab Rep.",EGY,2018,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,1.89151906248592,HDX,2026-04-14
+31,"Egypt, Arab Rep.",EGY,2008,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,14.4230705079211,HDX,2026-04-14
+32,"Egypt, Arab Rep.",EGY,2005,Renewable energy consumption (% of total final energy consumption),EG.FEC.RNEW.ZS,6.5,HDX,2026-04-14
+33,"Egypt, Arab Rep.",EGY,2000,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,41.9128863608293,HDX,2026-04-14
+34,"Egypt, Arab Rep.",EGY,2020,Electric power transmission and distribution losses (% of output),EG.ELC.LOSS.ZS,21.9490855165596,HDX,2026-04-14
+35,"Egypt, Arab Rep.",EGY,1996,Access to electricity (% of population),EG.ELC.ACCS.ZS,96.1543273925781,HDX,2026-04-14
+36,"Egypt, Arab Rep.",EGY,1999,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,0.559601222853832,HDX,2026-04-14
+37,"Egypt, Arab Rep.",EGY,1976,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,0.0412931729767677,HDX,2026-04-14
+38,"Egypt, Arab Rep.",EGY,1999,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,78.5633987882327,HDX,2026-04-14
+39,"Egypt, Arab Rep.",EGY,2009,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,2.05000012334665,HDX,2026-04-14
+40,"Egypt, Arab Rep.",EGY,2020,Renewable electricity output (% of total electricity output),EG.ELC.RNEW.ZS,11.8495551161641,HDX,2026-04-14
+41,"Egypt, Arab Rep.",EGY,1978,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,14.8651776417439,HDX,2026-04-14
+42,"Egypt, Arab Rep.",EGY,1985,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,68.142632022779,HDX,2026-04-14
+43,"Egypt, Arab Rep.",EGY,1975,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,6.92514105551612,HDX,2026-04-14
+44,"Egypt, Arab Rep.",EGY,1990,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,45.5006489448637,HDX,2026-04-14
+45,"Egypt, Arab Rep.",EGY,1972,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,152878.069209621,HDX,2026-04-14
+46,"Egypt, Arab Rep.",EGY,2019,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,4.11152769468869,HDX,2026-04-14
+47,"Egypt, Arab Rep.",EGY,2004,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,9.49448631419397,HDX,2026-04-14
+48,"Egypt, Arab Rep.",EGY,2014,"Access to electricity, rural (% of rural population)",EG.ELC.ACCS.RU.ZS,99.7,HDX,2026-04-14
+49,"Egypt, Arab Rep.",EGY,2015,Alternative and nuclear energy (% of total energy use),EG.USE.COMM.CL.ZS,1.69,HDX,2026-04-14
+50,"Egypt, Arab Rep.",EGY,1997,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,20.5158485657561,HDX,2026-04-14
+51,"Egypt, Arab Rep.",EGY,1996,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,8.40318332983217,HDX,2026-04-14
+52,"Egypt, Arab Rep.",EGY,1998,"Electricity production from renewable sources, excluding hydroelectric (% of total)",EG.ELC.RNWX.ZS,0.0,HDX,2026-04-14
+53,"Egypt, Arab Rep.",EGY,2017,Investment in energy with private participation (current US$),IE.PPI.ENGY.CD,2400030000.0,HDX,2026-04-14
+54,"Egypt, Arab Rep.",EGY,1992,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,0.0,HDX,2026-04-14
+55,"Egypt, Arab Rep.",EGY,2011,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,19169947079.1013,HDX,2026-04-14
+56,"Egypt, Arab Rep.",EGY,2008,Renewable electricity output (% of total electricity output),EG.ELC.RNEW.ZS,12.7743050774856,HDX,2026-04-14
+57,"Egypt, Arab Rep.",EGY,2019,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,7.62436877649111,HDX,2026-04-14
+58,"Egypt, Arab Rep.",EGY,1980,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0718878490563844,HDX,2026-04-14
+59,"Egypt, Arab Rep.",EGY,2020,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,4.78443281551333,HDX,2026-04-14
+60,"Egypt, Arab Rep.",EGY,2006,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,8.77852955527162,HDX,2026-04-14
+61,"Egypt, Arab Rep.",EGY,1994,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,6.67042388283837,HDX,2026-04-14
+62,"Egypt, Arab Rep.",EGY,2002,Renewable electricity output (% of total electricity output),EG.ELC.RNEW.ZS,15.0305976006279,HDX,2026-04-14
+63,"Egypt, Arab Rep.",EGY,1990,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0062881963256768,HDX,2026-04-14
+64,"Egypt, Arab Rep.",EGY,1994,"Access to electricity, urban (% of urban population)",EG.ELC.ACCS.UR.ZS,99.1348495483398,HDX,2026-04-14
+65,"Egypt, Arab Rep.",EGY,1979,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,5.03022315675857,HDX,2026-04-14
+66,"Egypt, Arab Rep.",EGY,1997,"Access to electricity, rural (% of rural population)",EG.ELC.ACCS.RU.ZS,94.2331649749959,HDX,2026-04-14
+67,"Egypt, Arab Rep.",EGY,2018,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,91.1363943653508,HDX,2026-04-14
+68,"Egypt, Arab Rep.",EGY,2011,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,2180320000.0,HDX,2026-04-14
+69,"Egypt, Arab Rep.",EGY,1995,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,1.22025039714078,HDX,2026-04-14
+70,"Egypt, Arab Rep.",EGY,1991,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,71.1088305022002,HDX,2026-04-14
+71,"Egypt, Arab Rep.",EGY,1986,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,7.22506816460029,HDX,2026-04-14
+72,"Egypt, Arab Rep.",EGY,2007,Investment in energy with private participation (current US$),IE.PPI.ENGY.CD,469000000.0,HDX,2026-04-14
+73,"Egypt, Arab Rep.",EGY,1972,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,1.41414965534595,HDX,2026-04-14
+74,"Egypt, Arab Rep.",EGY,1984,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,4.29957441682125,HDX,2026-04-14
+75,"Egypt, Arab Rep.",EGY,2006,Alternative and nuclear energy (% of total energy use),EG.USE.COMM.CL.ZS,1.75,HDX,2026-04-14
+76,"Egypt, Arab Rep.",EGY,1994,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,77.4277837215044,HDX,2026-04-14
+77,"Egypt, Arab Rep.",EGY,2023,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,17.9787572578674,HDX,2026-04-14
+78,"Egypt, Arab Rep.",EGY,2007,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,13.5101746020733,HDX,2026-04-14
+79,"Egypt, Arab Rep.",EGY,1987,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,1597410.09647799,HDX,2026-04-14
+80,"Egypt, Arab Rep.",EGY,1990,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,6.19503517023251,HDX,2026-04-14
+81,"Egypt, Arab Rep.",EGY,1998,Investment in energy with private participation (current US$),IE.PPI.ENGY.CD,220000000.0,HDX,2026-04-14
+82,"Egypt, Arab Rep.",EGY,2010,Renewable electricity output (% of total electricity output),EG.ELC.RNEW.ZS,8.97775210018425,HDX,2026-04-14
+83,"Egypt, Arab Rep.",EGY,1971,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,0.0057247563299254,HDX,2026-04-14
+84,"Egypt, Arab Rep.",EGY,2003,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,7.50637371077042,HDX,2026-04-14
+85,"Egypt, Arab Rep.",EGY,1995,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,17.9961013645224,HDX,2026-04-14
+86,"Egypt, Arab Rep.",EGY,2020,Energy use (kg of oil equivalent per capita),EG.USE.PCAP.KG.OE,805.259456646637,HDX,2026-04-14
+87,"Egypt, Arab Rep.",EGY,1980,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0117561276727406,HDX,2026-04-14
+88,"Egypt, Arab Rep.",EGY,2008,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,6.47542351525831,HDX,2026-04-14
+89,"Egypt, Arab Rep.",EGY,2020,Alternative and nuclear energy (% of total energy use),EG.USE.COMM.CL.ZS,2.45,HDX,2026-04-14
+90,"Egypt, Arab Rep.",EGY,2005,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,10.2520913035975,HDX,2026-04-14
+91,"Egypt, Arab Rep.",EGY,2013,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,93.8973902079236,HDX,2026-04-14
+92,"Egypt, Arab Rep.",EGY,1998,Electric power transmission and distribution losses (% of output),EG.ELC.LOSS.ZS,6.92119556586094,HDX,2026-04-14
+93,"Egypt, Arab Rep.",EGY,2020,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,0.0,HDX,2026-04-14
+94,"Egypt, Arab Rep.",EGY,2002,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,15.9357249440317,HDX,2026-04-14
+95,"Egypt, Arab Rep.",EGY,1976,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,9.70584745111108,HDX,2026-04-14
+96,"Egypt, Arab Rep.",EGY,2001,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.002813573078617,HDX,2026-04-14
+97,"Egypt, Arab Rep.",EGY,2003,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,3.12730798783112,HDX,2026-04-14
+98,"Egypt, Arab Rep.",EGY,1996,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,47.5909842920212,HDX,2026-04-14
+99,"Egypt, Arab Rep.",EGY,2015,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,130855660.57398,HDX,2026-04-14
+100,"Egypt, Arab Rep.",EGY,1999,Electricity production from nuclear sources (% of total),EG.ELC.NUCL.ZS,0.0,HDX,2026-04-14
+101,"Egypt, Arab Rep.",EGY,2010,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0849676808555982,HDX,2026-04-14
+102,"Egypt, Arab Rep.",EGY,2007,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,-1595780000.0,HDX,2026-04-14
+103,"Egypt, Arab Rep.",EGY,2003,Renewable electricity output (% of total electricity output),EG.ELC.RNEW.ZS,14.0900896168433,HDX,2026-04-14
+104,"Egypt, Arab Rep.",EGY,2023,"Access to electricity, urban (% of urban population)",EG.ELC.ACCS.UR.ZS,100.0,HDX,2026-04-14
+105,"Egypt, Arab Rep.",EGY,2019,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,-0.531033982389457,HDX,2026-04-14
+106,"Egypt, Arab Rep.",EGY,2018,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,5.47658822874947,HDX,2026-04-14
+107,"Egypt, Arab Rep.",EGY,1995,Electricity production from nuclear sources (% of total),EG.ELC.NUCL.ZS,0.0,HDX,2026-04-14
+108,"Egypt, Arab Rep.",EGY,2018,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,7.59656355901849,HDX,2026-04-14
+109,"Egypt, Arab Rep.",EGY,2000,Access to electricity (% of population),EG.ELC.ACCS.ZS,97.7,HDX,2026-04-14
+110,"Egypt, Arab Rep.",EGY,2020,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,7668974428.98293,HDX,2026-04-14
+111,"Egypt, Arab Rep.",EGY,2011,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,5.75973597078864,HDX,2026-04-14
+112,"Egypt, Arab Rep.",EGY,2009,Access to electricity (% of population),EG.ELC.ACCS.ZS,98.9,HDX,2026-04-14
+113,"Egypt, Arab Rep.",EGY,2015,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,0.717587471392014,HDX,2026-04-14
+114,"Egypt, Arab Rep.",EGY,2009,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,67.7584535457207,HDX,2026-04-14
+115,"Egypt, Arab Rep.",EGY,1968,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,2.90387761215849,HDX,2026-04-14
+116,"Egypt, Arab Rep.",EGY,2009,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,74.3211104384675,HDX,2026-04-14
+117,"Egypt, Arab Rep.",EGY,2019,Energy use (kg of oil equivalent per capita),EG.USE.PCAP.KG.OE,844.783013447093,HDX,2026-04-14
+118,"Egypt, Arab Rep.",EGY,2011,Electricity production from nuclear sources (% of total),EG.ELC.NUCL.ZS,0.0,HDX,2026-04-14
+119,"Egypt, Arab Rep.",EGY,2023,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,55.6211970414366,HDX,2026-04-14
+120,"Egypt, Arab Rep.",EGY,1999,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,4011569343.58718,HDX,2026-04-14
+121,"Egypt, Arab Rep.",EGY,2014,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,4.01663528386997,HDX,2026-04-14
+122,"Egypt, Arab Rep.",EGY,1994,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,3476196912.8259,HDX,2026-04-14
+123,"Egypt, Arab Rep.",EGY,1996,Renewable electricity output (% of total electricity output),EG.ELC.RNEW.ZS,21.2232528239508,HDX,2026-04-14
+124,"Egypt, Arab Rep.",EGY,2021,Electricity production from nuclear sources (% of total),EG.ELC.NUCL.ZS,0.0,HDX,2026-04-14
+125,"Egypt, Arab Rep.",EGY,1972,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,6.50916279906681,HDX,2026-04-14
+126,"Egypt, Arab Rep.",EGY,1985,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,1.30071245336255,HDX,2026-04-14
+127,"Egypt, Arab Rep.",EGY,2013,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+128,"Egypt, Arab Rep.",EGY,2014,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,19.4360391426973,HDX,2026-04-14
+129,"Egypt, Arab Rep.",EGY,2015,Electricity production from nuclear sources (% of total),EG.ELC.NUCL.ZS,0.0,HDX,2026-04-14
+130,"Egypt, Arab Rep.",EGY,1993,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,14.2326328557456,HDX,2026-04-14
+131,"Egypt, Arab Rep.",EGY,2019,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,1509.96960963248,HDX,2026-04-14
+132,"Egypt, Arab Rep.",EGY,2011,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,8.33692818043006,HDX,2026-04-14
+133,"Egypt, Arab Rep.",EGY,2018,Renewable electricity output (% of total electricity output),EG.ELC.RNEW.ZS,7.98323426459616,HDX,2026-04-14
+134,"Egypt, Arab Rep.",EGY,2003,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,85.9355136946724,HDX,2026-04-14
+135,"Egypt, Arab Rep.",EGY,1997,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,1491378.46528452,HDX,2026-04-14
+136,"Egypt, Arab Rep.",EGY,2004,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,6219558989.94859,HDX,2026-04-14
+137,"Egypt, Arab Rep.",EGY,2015,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,4.12906894708286,HDX,2026-04-14
+138,"Egypt, Arab Rep.",EGY,1998,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,19.4104754947114,HDX,2026-04-14
+139,"Egypt, Arab Rep.",EGY,1995,Alternative and nuclear energy (% of total energy use),EG.USE.COMM.CL.ZS,2.68,HDX,2026-04-14
+140,"Egypt, Arab Rep.",EGY,1999,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+141,"Egypt, Arab Rep.",EGY,2012,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.501480973530533,HDX,2026-04-14
+142,"Egypt, Arab Rep.",EGY,2021,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,2.98581458250197,HDX,2026-04-14
+143,"Egypt, Arab Rep.",EGY,1966,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,6.8760682197005,HDX,2026-04-14
+144,"Egypt, Arab Rep.",EGY,2004,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,8.57255289794661,HDX,2026-04-14
+145,"Egypt, Arab Rep.",EGY,1965,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,1.08757143277369,HDX,2026-04-14
+146,"Egypt, Arab Rep.",EGY,1981,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,22.788117723455,HDX,2026-04-14
+147,"Egypt, Arab Rep.",EGY,2015,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,16.5584957547961,HDX,2026-04-14
+148,"Egypt, Arab Rep.",EGY,2008,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,11.2304373766579,HDX,2026-04-14
+149,"Egypt, Arab Rep.",EGY,2002,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0019513156388382,HDX,2026-04-14
+150,"Egypt, Arab Rep.",EGY,2003,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,9.15477159089229,HDX,2026-04-14
+151,"Egypt, Arab Rep.",EGY,2004,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,1110.81832363429,HDX,2026-04-14
+152,"Egypt, Arab Rep.",EGY,2017,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,12.3991429036234,HDX,2026-04-14
+153,"Egypt, Arab Rep.",EGY,2010,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,10.5441607516942,HDX,2026-04-14
+154,"Egypt, Arab Rep.",EGY,2011,Energy intensity level of primary energy (MJ/$2021 PPP GDP),EG.EGY.PRIM.PP.KD,3.61,HDX,2026-04-14
+155,"Egypt, Arab Rep.",EGY,1992,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+156,"Egypt, Arab Rep.",EGY,2008,Energy use (kg of oil equivalent per capita),EG.USE.PCAP.KG.OE,859.150259001023,HDX,2026-04-14
+157,"Egypt, Arab Rep.",EGY,1993,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,60.1707151350433,HDX,2026-04-14
+158,"Egypt, Arab Rep.",EGY,2009,Electricity production from nuclear sources (% of total),EG.ELC.NUCL.ZS,0.0,HDX,2026-04-14
+159,"Egypt, Arab Rep.",EGY,2016,Firms using banks to finance investment (% of firms),IC.FRM.BNKS.ZS,14.61822033,HDX,2026-04-14
+160,"Egypt, Arab Rep.",EGY,2016,Electricity production from nuclear sources (% of total),EG.ELC.NUCL.ZS,0.0,HDX,2026-04-14
+161,"Egypt, Arab Rep.",EGY,1989,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,4450620458.36059,HDX,2026-04-14
+162,"Egypt, Arab Rep.",EGY,1992,Alternative and nuclear energy (% of total energy use),EG.USE.COMM.CL.ZS,2.42,HDX,2026-04-14
+163,"Egypt, Arab Rep.",EGY,1974,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,3.04084857242634,HDX,2026-04-14
+164,"Egypt, Arab Rep.",EGY,2023,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,20.2563785795628,HDX,2026-04-14
+165,"Egypt, Arab Rep.",EGY,1978,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,11.7449871990351,HDX,2026-04-14
+166,"Egypt, Arab Rep.",EGY,2010,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+167,"Egypt, Arab Rep.",EGY,1996,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,-46.3134773588471,HDX,2026-04-14
+168,"Egypt, Arab Rep.",EGY,2010,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,12.3556416101933,HDX,2026-04-14
+169,"Egypt, Arab Rep.",EGY,2018,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,4.61057723605735,HDX,2026-04-14
+170,"Egypt, Arab Rep.",EGY,1993,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,1476468.18182343,HDX,2026-04-14
+171,"Egypt, Arab Rep.",EGY,1973,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,2.6024387428497,HDX,2026-04-14
+172,"Egypt, Arab Rep.",EGY,2011,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,580037515.968819,HDX,2026-04-14
+173,"Egypt, Arab Rep.",EGY,2004,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+174,"Egypt, Arab Rep.",EGY,2006,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,16.3478325168947,HDX,2026-04-14
+175,"Egypt, Arab Rep.",EGY,2011,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,-9.09167679579822,HDX,2026-04-14
+176,"Egypt, Arab Rep.",EGY,2021,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,1459.17777451245,HDX,2026-04-14
+177,"Egypt, Arab Rep.",EGY,2002,"Electricity production from renewable sources, excluding hydroelectric (% of total)",EG.ELC.RNWX.ZS,0.613062002466644,HDX,2026-04-14
+178,"Egypt, Arab Rep.",EGY,1998,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,0.525188376468722,HDX,2026-04-14
+179,"Egypt, Arab Rep.",EGY,2022,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,55.1630118328279,HDX,2026-04-14
+180,"Egypt, Arab Rep.",EGY,2021,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,0.0,HDX,2026-04-14
+181,"Egypt, Arab Rep.",EGY,2013,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,63.1938452997752,HDX,2026-04-14
+182,"Egypt, Arab Rep.",EGY,2015,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,91.5098646928328,HDX,2026-04-14
+183,"Egypt, Arab Rep.",EGY,1983,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,16.200097354643,HDX,2026-04-14
+184,"Egypt, Arab Rep.",EGY,2016,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,15.1702855048148,HDX,2026-04-14
+185,"Egypt, Arab Rep.",EGY,2000,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,-23.171586326496,HDX,2026-04-14
+186,"Egypt, Arab Rep.",EGY,2021,Renewable electricity output (% of total electricity output),EG.ELC.RNEW.ZS,12.1959401781537,HDX,2026-04-14
+187,"Egypt, Arab Rep.",EGY,2023,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,1492.89603600873,HDX,2026-04-14
+188,"Egypt, Arab Rep.",EGY,2013,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,13.9359908409495,HDX,2026-04-14
+189,"Egypt, Arab Rep.",EGY,1981,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,27.7019088190168,HDX,2026-04-14
+190,"Egypt, Arab Rep.",EGY,2005,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,-22.4873418367752,HDX,2026-04-14
+191,"Egypt, Arab Rep.",EGY,1982,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,4329320536.50414,HDX,2026-04-14
+192,"Egypt, Arab Rep.",EGY,2021,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,3.68132395636636,HDX,2026-04-14
+193,"Egypt, Arab Rep.",EGY,2012,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,7.98828636311057,HDX,2026-04-14
+194,"Egypt, Arab Rep.",EGY,2013,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,9.78188256424924,HDX,2026-04-14
+195,"Egypt, Arab Rep.",EGY,1971,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,1.24104613533368,HDX,2026-04-14
+196,"Egypt, Arab Rep.",EGY,1999,"Electricity production from renewable sources, excluding hydroelectric (% of total)",EG.ELC.RNWX.ZS,0.0350390539455435,HDX,2026-04-14
+197,"Egypt, Arab Rep.",EGY,2023,Alternative and nuclear energy (% of total energy use),EG.USE.COMM.CL.ZS,2.23,HDX,2026-04-14
+198,"Egypt, Arab Rep.",EGY,1985,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0065836812881733,HDX,2026-04-14
+199,"Egypt, Arab Rep.",EGY,2013,Access to electricity (% of population),EG.ELC.ACCS.ZS,99.9,HDX,2026-04-14
+200,"Egypt, Arab Rep.",EGY,1998,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0402208069832633,HDX,2026-04-14
+201,"Egypt, Arab Rep.",EGY,1987,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,12.0356801339419,HDX,2026-04-14
+202,"Egypt, Arab Rep.",EGY,1975,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,9.45094538369487,HDX,2026-04-14
+203,"Egypt, Arab Rep.",EGY,2018,"Electricity production from renewable sources, excluding hydroelectric (% of total)",EG.ELC.RNWX.ZS,1.41264841531751,HDX,2026-04-14
+204,"Egypt, Arab Rep.",EGY,1995,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,0.0,HDX,2026-04-14
+205,"Egypt, Arab Rep.",EGY,2005,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,93.6670787511882,HDX,2026-04-14
+206,"Egypt, Arab Rep.",EGY,1992,Renewable energy consumption (% of total final energy consumption),EG.FEC.RNEW.ZS,9.1,HDX,2026-04-14
+207,"Egypt, Arab Rep.",EGY,1970,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,1.717488987232,HDX,2026-04-14
+208,"Egypt, Arab Rep.",EGY,1996,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,7.39861122748772,HDX,2026-04-14
+209,"Egypt, Arab Rep.",EGY,2017,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,92.0498581149117,HDX,2026-04-14
+210,"Egypt, Arab Rep.",EGY,2022,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,0.0,HDX,2026-04-14
+211,"Egypt, Arab Rep.",EGY,2001,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,4.92428812378692,HDX,2026-04-14
+212,"Egypt, Arab Rep.",EGY,1970,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,0.0063285166579832,HDX,2026-04-14
+213,"Egypt, Arab Rep.",EGY,1990,"Electricity production from renewable sources, excluding hydroelectric (% of total)",EG.ELC.RNWX.ZS,0.0,HDX,2026-04-14
+214,"Egypt, Arab Rep.",EGY,1995,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,77.7524366471735,HDX,2026-04-14
+215,"Egypt, Arab Rep.",EGY,2015,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,2095490000.0,HDX,2026-04-14
+216,"Egypt, Arab Rep.",EGY,2019,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,13.9684984857126,HDX,2026-04-14
+217,"Egypt, Arab Rep.",EGY,2003,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,91.9563705184466,HDX,2026-04-14
+218,"Egypt, Arab Rep.",EGY,2012,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,10.7454978351353,HDX,2026-04-14
+219,"Egypt, Arab Rep.",EGY,2023,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,4.6694996946509,HDX,2026-04-14
+220,"Egypt, Arab Rep.",EGY,2001,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,-17.8384305035007,HDX,2026-04-14
+221,"Egypt, Arab Rep.",EGY,2010,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,94.3283973018108,HDX,2026-04-14
+222,"Egypt, Arab Rep.",EGY,1974,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0409078701574533,HDX,2026-04-14
+223,"Egypt, Arab Rep.",EGY,1995,Energy use (kg of oil equivalent per capita),EG.USE.PCAP.KG.OE,557.752927274638,HDX,2026-04-14
+224,"Egypt, Arab Rep.",EGY,1995,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,2.7123771564476,HDX,2026-04-14
+225,"Egypt, Arab Rep.",EGY,2013,Electricity production from nuclear sources (% of total),EG.ELC.NUCL.ZS,0.0,HDX,2026-04-14
+226,"Egypt, Arab Rep.",EGY,2016,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,3.02601871877961,HDX,2026-04-14
+227,"Egypt, Arab Rep.",EGY,2021,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0,HDX,2026-04-14
+228,"Egypt, Arab Rep.",EGY,2021,Access to electricity (% of population),EG.ELC.ACCS.ZS,100.0,HDX,2026-04-14
+229,"Egypt, Arab Rep.",EGY,2020,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,2.16699735963114,HDX,2026-04-14
+230,"Egypt, Arab Rep.",EGY,2014,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,17700648356.5862,HDX,2026-04-14
+231,"Egypt, Arab Rep.",EGY,1988,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,1389329.36804085,HDX,2026-04-14
+232,"Egypt, Arab Rep.",EGY,2019,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,56.2192910410604,HDX,2026-04-14
+233,"Egypt, Arab Rep.",EGY,1969,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,2.94276728794344,HDX,2026-04-14
+234,"Egypt, Arab Rep.",EGY,2016,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,3.74209014581223,HDX,2026-04-14
+235,"Egypt, Arab Rep.",EGY,1977,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.199392880872931,HDX,2026-04-14
+236,"Egypt, Arab Rep.",EGY,2017,Electricity production from nuclear sources (% of total),EG.ELC.NUCL.ZS,0.0,HDX,2026-04-14
+237,"Egypt, Arab Rep.",EGY,1998,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,29.5257393353993,HDX,2026-04-14
+238,"Egypt, Arab Rep.",EGY,2014,Alternative and nuclear energy (% of total energy use),EG.USE.COMM.CL.ZS,1.65,HDX,2026-04-14
+239,"Egypt, Arab Rep.",EGY,1993,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,17.5662476643452,HDX,2026-04-14
+240,"Egypt, Arab Rep.",EGY,1999,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,4.39759436297839,HDX,2026-04-14
+241,"Egypt, Arab Rep.",EGY,2004,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,43.1044662663056,HDX,2026-04-14
+242,"Egypt, Arab Rep.",EGY,1975,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,0.0061511087335946,HDX,2026-04-14
+243,"Egypt, Arab Rep.",EGY,2013,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,7.13367692632269,HDX,2026-04-14
+244,"Egypt, Arab Rep.",EGY,2011,Renewable energy consumption (% of total final energy consumption),EG.FEC.RNEW.ZS,5.4,HDX,2026-04-14
+245,"Egypt, Arab Rep.",EGY,1998,Renewable electricity output (% of total electricity output),EG.ELC.RNEW.ZS,19.4104754947114,HDX,2026-04-14
+246,"Egypt, Arab Rep.",EGY,2008,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,15.2752918139122,HDX,2026-04-14
+247,"Egypt, Arab Rep.",EGY,1983,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,19.5698422151813,HDX,2026-04-14
+248,"Egypt, Arab Rep.",EGY,1979,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,0.809954414419751,HDX,2026-04-14
+249,"Egypt, Arab Rep.",EGY,2001,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,6.08037604622672,HDX,2026-04-14
+250,"Egypt, Arab Rep.",EGY,1967,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,2.26981065284682,HDX,2026-04-14
+251,"Egypt, Arab Rep.",EGY,2017,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,1564.91967674335,HDX,2026-04-14
+252,"Egypt, Arab Rep.",EGY,2013,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,17.6196567213017,HDX,2026-04-14
+253,"Egypt, Arab Rep.",EGY,2023,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,11.4210012550551,HDX,2026-04-14
+254,"Egypt, Arab Rep.",EGY,1995,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,0.612728283364487,HDX,2026-04-14
+255,"Egypt, Arab Rep.",EGY,1992,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,3994898114.66865,HDX,2026-04-14
+256,"Egypt, Arab Rep.",EGY,2009,Energy intensity level of primary energy (MJ/$2021 PPP GDP),EG.EGY.PRIM.PP.KD,3.72,HDX,2026-04-14
+257,"Egypt, Arab Rep.",EGY,2002,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,85.3537392084314,HDX,2026-04-14
+258,"Egypt, Arab Rep.",EGY,2015,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,70.9709994682251,HDX,2026-04-14
+259,"Egypt, Arab Rep.",EGY,2019,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,0.0,HDX,2026-04-14
+260,"Egypt, Arab Rep.",EGY,1979,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,1193028.36707845,HDX,2026-04-14
+261,"Egypt, Arab Rep.",EGY,1999,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.027137317018381,HDX,2026-04-14
+262,"Egypt, Arab Rep.",EGY,2001,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+263,"Egypt, Arab Rep.",EGY,2022,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,9.78510684497825,HDX,2026-04-14
+264,"Egypt, Arab Rep.",EGY,2023,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,14.9839933486814,HDX,2026-04-14
+265,"Egypt, Arab Rep.",EGY,2012,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,1.63298671232615,HDX,2026-04-14
+266,"Egypt, Arab Rep.",EGY,1993,Energy use (kg of oil equivalent per capita),EG.USE.PCAP.KG.OE,567.643027729985,HDX,2026-04-14
+267,"Egypt, Arab Rep.",EGY,2013,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,0.751073873510622,HDX,2026-04-14
+268,"Egypt, Arab Rep.",EGY,2000,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+269,"Egypt, Arab Rep.",EGY,1999,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,6.06550395767599,HDX,2026-04-14
+270,"Egypt, Arab Rep.",EGY,2019,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0,HDX,2026-04-14
+271,"Egypt, Arab Rep.",EGY,2017,Electric power transmission and distribution losses (% of output),EG.ELC.LOSS.ZS,17.2998098027848,HDX,2026-04-14
+272,"Egypt, Arab Rep.",EGY,2022,Alternative and nuclear energy (% of total energy use),EG.USE.COMM.CL.ZS,2.22,HDX,2026-04-14
+273,"Egypt, Arab Rep.",EGY,1996,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,0.0,HDX,2026-04-14
+274,"Egypt, Arab Rep.",EGY,2016,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,15.5331605314976,HDX,2026-04-14
+275,"Egypt, Arab Rep.",EGY,2008,Electricity production from nuclear sources (% of total),EG.ELC.NUCL.ZS,0.0,HDX,2026-04-14
+276,"Egypt, Arab Rep.",EGY,1971,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0144310446332453,HDX,2026-04-14
+277,"Egypt, Arab Rep.",EGY,2014,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,4.35214225415861,HDX,2026-04-14
+278,"Egypt, Arab Rep.",EGY,2008,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,69.3333641717137,HDX,2026-04-14
+279,"Egypt, Arab Rep.",EGY,1966,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,3.00226366019339,HDX,2026-04-14
+280,"Egypt, Arab Rep.",EGY,1997,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,4058650788.13595,HDX,2026-04-14
+281,"Egypt, Arab Rep.",EGY,1979,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,29.9127584877985,HDX,2026-04-14
+282,"Egypt, Arab Rep.",EGY,1998,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,-30.310217935987,HDX,2026-04-14
+283,"Egypt, Arab Rep.",EGY,2000,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,9.56605372616913,HDX,2026-04-14
+284,"Egypt, Arab Rep.",EGY,2021,Energy use (kg of oil equivalent per capita),EG.USE.PCAP.KG.OE,857.821938469275,HDX,2026-04-14
+285,"Egypt, Arab Rep.",EGY,2018,Energy intensity level of primary energy (MJ/$2021 PPP GDP),EG.EGY.PRIM.PP.KD,3.27,HDX,2026-04-14
+286,"Egypt, Arab Rep.",EGY,2000,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,920.128329208633,HDX,2026-04-14
+287,"Egypt, Arab Rep.",EGY,2002,Renewable energy consumption (% of total final energy consumption),EG.FEC.RNEW.ZS,7.3,HDX,2026-04-14
+288,"Egypt, Arab Rep.",EGY,2020,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,1.08749382105783,HDX,2026-04-14
+289,"Egypt, Arab Rep.",EGY,2016,Energy intensity level of primary energy (MJ/$2021 PPP GDP),EG.EGY.PRIM.PP.KD,3.46,HDX,2026-04-14
+290,"Egypt, Arab Rep.",EGY,1972,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,72869071.6353411,HDX,2026-04-14
+291,"Egypt, Arab Rep.",EGY,1990,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,13.9093720180702,HDX,2026-04-14
+292,"Egypt, Arab Rep.",EGY,1998,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,837.935942793887,HDX,2026-04-14
+293,"Egypt, Arab Rep.",EGY,2006,"Access to electricity, rural (% of rural population)",EG.ELC.ACCS.RU.ZS,98.8,HDX,2026-04-14
+294,"Egypt, Arab Rep.",EGY,1995,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,15.1027054508809,HDX,2026-04-14
+295,"Egypt, Arab Rep.",EGY,1999,Electric power transmission and distribution losses (% of output),EG.ELC.LOSS.ZS,7.16110665012045,HDX,2026-04-14
+296,"Egypt, Arab Rep.",EGY,2003,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+297,"Egypt, Arab Rep.",EGY,2007,Alternative and nuclear energy (% of total energy use),EG.USE.COMM.CL.ZS,1.97,HDX,2026-04-14
+298,"Egypt, Arab Rep.",EGY,2015,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,15.6945972404555,HDX,2026-04-14
+299,"Egypt, Arab Rep.",EGY,2003,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,63.1722991044811,HDX,2026-04-14
+300,"Egypt, Arab Rep.",EGY,1973,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,1.02098108766757,HDX,2026-04-14
+301,"Egypt, Arab Rep.",EGY,1997,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,2.96483748928543,HDX,2026-04-14
+302,"Egypt, Arab Rep.",EGY,1990,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,-61.7608877766573,HDX,2026-04-14
+303,"Egypt, Arab Rep.",EGY,1996,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,5.94605150043486,HDX,2026-04-14
+304,"Egypt, Arab Rep.",EGY,1994,Energy use (kg of oil equivalent per capita),EG.USE.PCAP.KG.OE,535.527088500906,HDX,2026-04-14
+305,"Egypt, Arab Rep.",EGY,1968,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,3.28548792562691,HDX,2026-04-14
+306,"Egypt, Arab Rep.",EGY,1997,Renewable electricity output (% of total electricity output),EG.ELC.RNEW.ZS,20.5158485657561,HDX,2026-04-14
+307,"Egypt, Arab Rep.",EGY,1993,Electricity production from nuclear sources (% of total),EG.ELC.NUCL.ZS,0.0,HDX,2026-04-14
+308,"Egypt, Arab Rep.",EGY,1995,"Electricity production from renewable sources, excluding hydroelectric (% of total)",EG.ELC.RNWX.ZS,0.0,HDX,2026-04-14
+309,"Egypt, Arab Rep.",EGY,2022,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,8.57792338035702,HDX,2026-04-14
+310,"Egypt, Arab Rep.",EGY,2013,Value lost due to electrical outages (% of sales for affected firms),IC.FRM.OUTG.ZS,1.0,HDX,2026-04-14
+311,"Egypt, Arab Rep.",EGY,2019,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,12008590973.5216,HDX,2026-04-14
+312,"Egypt, Arab Rep.",EGY,2013,"Electricity production from renewable sources, excluding hydroelectric (% of total)",EG.ELC.RNWX.ZS,0.822494571199096,HDX,2026-04-14
+313,"Egypt, Arab Rep.",EGY,2018,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,4.99573458891528,HDX,2026-04-14
+314,"Egypt, Arab Rep.",EGY,2011,Alternative and nuclear energy (% of total energy use),EG.USE.COMM.CL.ZS,1.61,HDX,2026-04-14
+315,"Egypt, Arab Rep.",EGY,1998,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0053564235493595,HDX,2026-04-14
+316,"Egypt, Arab Rep.",EGY,2014,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0616475244082804,HDX,2026-04-14
+317,"Egypt, Arab Rep.",EGY,1984,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,19.7968763673517,HDX,2026-04-14
+318,"Egypt, Arab Rep.",EGY,2020,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,0.0,HDX,2026-04-14
+319,"Egypt, Arab Rep.",EGY,2014,Electric power transmission and distribution losses (% of output),EG.ELC.LOSS.ZS,11.8318736654601,HDX,2026-04-14
+320,"Egypt, Arab Rep.",EGY,1977,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,2.26629732698157,HDX,2026-04-14
+321,"Egypt, Arab Rep.",EGY,1987,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,0.379344035914055,HDX,2026-04-14
+322,"Egypt, Arab Rep.",EGY,1997,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,5.40528958024311,HDX,2026-04-14
+323,"Egypt, Arab Rep.",EGY,1982,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,4.09203725981875,HDX,2026-04-14
+324,"Egypt, Arab Rep.",EGY,2011,"Access to electricity, urban (% of urban population)",EG.ELC.ACCS.UR.ZS,99.7,HDX,2026-04-14
+325,"Egypt, Arab Rep.",EGY,2012,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,2204150000.0,HDX,2026-04-14
+326,"Egypt, Arab Rep.",EGY,1992,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,-66.2399409703826,HDX,2026-04-14
+327,"Egypt, Arab Rep.",EGY,2008,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,10.2933937392238,HDX,2026-04-14
+328,"Egypt, Arab Rep.",EGY,1996,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,21.2232528239508,HDX,2026-04-14
+329,"Egypt, Arab Rep.",EGY,1971,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,4.28416356726967,HDX,2026-04-14
+330,"Egypt, Arab Rep.",EGY,2001,Energy use (kg of oil equivalent per capita),EG.USE.PCAP.KG.OE,634.095104088458,HDX,2026-04-14
+331,"Egypt, Arab Rep.",EGY,2001,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,15.9555453384458,HDX,2026-04-14
+332,"Egypt, Arab Rep.",EGY,1996,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,7.05018490926246,HDX,2026-04-14
+333,"Egypt, Arab Rep.",EGY,2009,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,10663453665.3531,HDX,2026-04-14
+334,"Egypt, Arab Rep.",EGY,1992,"Access to electricity, urban (% of urban population)",EG.ELC.ACCS.UR.ZS,98.4,HDX,2026-04-14
+335,"Egypt, Arab Rep.",EGY,2013,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,5.04568746520976,HDX,2026-04-14
+336,"Egypt, Arab Rep.",EGY,1966,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,1.16072067311719,HDX,2026-04-14
+337,"Egypt, Arab Rep.",EGY,1976,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0167497402832995,HDX,2026-04-14
+338,"Egypt, Arab Rep.",EGY,1981,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,23.279672628121,HDX,2026-04-14
+339,"Egypt, Arab Rep.",EGY,2012,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,4.99969805949519,HDX,2026-04-14
+340,"Egypt, Arab Rep.",EGY,2009,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,94.4713931437623,HDX,2026-04-14
+341,"Egypt, Arab Rep.",EGY,2010,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,6.65867902253268,HDX,2026-04-14
+342,"Egypt, Arab Rep.",EGY,2017,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,19.3528393471568,HDX,2026-04-14
+343,"Egypt, Arab Rep.",EGY,2001,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,4.36543982269679,HDX,2026-04-14
+344,"Egypt, Arab Rep.",EGY,2002,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,77.7475053257092,HDX,2026-04-14
+345,"Egypt, Arab Rep.",EGY,1972,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0110553815433673,HDX,2026-04-14
+346,"Egypt, Arab Rep.",EGY,2011,Renewable electricity output (% of total electricity output),EG.ELC.RNEW.ZS,9.63321393516807,HDX,2026-04-14
+347,"Egypt, Arab Rep.",EGY,2017,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,0.0,HDX,2026-04-14
+348,"Egypt, Arab Rep.",EGY,2019,Energy intensity level of primary energy (MJ/$2021 PPP GDP),EG.EGY.PRIM.PP.KD,3.1,HDX,2026-04-14
+349,"Egypt, Arab Rep.",EGY,2015,Energy intensity level of primary energy (MJ/$2021 PPP GDP),EG.EGY.PRIM.PP.KD,3.28,HDX,2026-04-14
+350,"Egypt, Arab Rep.",EGY,1996,Electricity production from nuclear sources (% of total),EG.ELC.NUCL.ZS,0.0,HDX,2026-04-14
+351,"Egypt, Arab Rep.",EGY,1974,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,8.4955239566103,HDX,2026-04-14
+352,"Egypt, Arab Rep.",EGY,2005,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,8949808691.98512,HDX,2026-04-14
+353,"Egypt, Arab Rep.",EGY,1987,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,8.11902294170008,HDX,2026-04-14
+354,"Egypt, Arab Rep.",EGY,1992,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,21.5660989817244,HDX,2026-04-14
+355,"Egypt, Arab Rep.",EGY,1995,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,66.2133021962414,HDX,2026-04-14
+356,"Egypt, Arab Rep.",EGY,2018,"Access to electricity, rural (% of rural population)",EG.ELC.ACCS.RU.ZS,100.0,HDX,2026-04-14
+357,"Egypt, Arab Rep.",EGY,2013,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.284318834974563,HDX,2026-04-14
+358,"Egypt, Arab Rep.",EGY,1973,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,186725.022758691,HDX,2026-04-14
+359,"Egypt, Arab Rep.",EGY,2004,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0153400376478508,HDX,2026-04-14
+360,"Egypt, Arab Rep.",EGY,2001,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,90.7295038968966,HDX,2026-04-14
+361,"Egypt, Arab Rep.",EGY,1996,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,762.367419680788,HDX,2026-04-14
+362,"Egypt, Arab Rep.",EGY,2013,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,313197432.237772,HDX,2026-04-14
+363,"Egypt, Arab Rep.",EGY,2015,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,62.7106573100733,HDX,2026-04-14
+364,"Egypt, Arab Rep.",EGY,1990,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,2633106.67120982,HDX,2026-04-14
+365,"Egypt, Arab Rep.",EGY,2019,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,84.4039627654181,HDX,2026-04-14
+366,"Egypt, Arab Rep.",EGY,2020,"Access to electricity, rural (% of rural population)",EG.ELC.ACCS.RU.ZS,100.0,HDX,2026-04-14
+367,"Egypt, Arab Rep.",EGY,2005,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,13.3296531419634,HDX,2026-04-14
+368,"Egypt, Arab Rep.",EGY,1999,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,-31.280713340345,HDX,2026-04-14
+369,"Egypt, Arab Rep.",EGY,1998,"Access to electricity, rural (% of rural population)",EG.ELC.ACCS.RU.ZS,94.6345349208017,HDX,2026-04-14
+370,"Egypt, Arab Rep.",EGY,2003,Access to electricity (% of population),EG.ELC.ACCS.ZS,98.8,HDX,2026-04-14
+371,"Egypt, Arab Rep.",EGY,1992,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,25.0589176930944,HDX,2026-04-14
+372,"Egypt, Arab Rep.",EGY,2022,"Access to electricity, urban (% of urban population)",EG.ELC.ACCS.UR.ZS,100.0,HDX,2026-04-14
+373,"Egypt, Arab Rep.",EGY,1979,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,1.05665699123663,HDX,2026-04-14
+374,"Egypt, Arab Rep.",EGY,1994,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,22.5722162784956,HDX,2026-04-14
+375,"Egypt, Arab Rep.",EGY,2019,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+376,"Egypt, Arab Rep.",EGY,1970,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,168044.837243553,HDX,2026-04-14
+377,"Egypt, Arab Rep.",EGY,2011,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,1558.76859948243,HDX,2026-04-14
+378,"Egypt, Arab Rep.",EGY,2005,"Access to electricity, urban (% of urban population)",EG.ELC.ACCS.UR.ZS,99.8,HDX,2026-04-14
+379,"Egypt, Arab Rep.",EGY,2003,Energy use (kg of oil equivalent per capita),EG.USE.PCAP.KG.OE,647.53985335306,HDX,2026-04-14
+380,"Egypt, Arab Rep.",EGY,1992,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,7.15408172606152,HDX,2026-04-14
+381,"Egypt, Arab Rep.",EGY,2000,"Access to electricity, rural (% of rural population)",EG.ELC.ACCS.RU.ZS,96.4,HDX,2026-04-14
+382,"Egypt, Arab Rep.",EGY,1981,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,2.99856367694069,HDX,2026-04-14
+383,"Egypt, Arab Rep.",EGY,2014,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,15.7742625792021,HDX,2026-04-14
+384,"Egypt, Arab Rep.",EGY,2000,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0130912613990578,HDX,2026-04-14
+385,"Egypt, Arab Rep.",EGY,1985,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,2354953.36287834,HDX,2026-04-14
+386,"Egypt, Arab Rep.",EGY,1976,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,2173108.31035998,HDX,2026-04-14
+387,"Egypt, Arab Rep.",EGY,2016,Time to obtain an electrical connection (days),IC.ELC.DURS,76.92286682,HDX,2026-04-14
+388,"Egypt, Arab Rep.",EGY,2004,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,15.100703923716,HDX,2026-04-14
+389,"Egypt, Arab Rep.",EGY,2011,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,1.89361087079368,HDX,2026-04-14
+390,"Egypt, Arab Rep.",EGY,2002,Alternative and nuclear energy (% of total energy use),EG.USE.COMM.CL.ZS,2.31,HDX,2026-04-14
+391,"Egypt, Arab Rep.",EGY,2004,Renewable energy consumption (% of total final energy consumption),EG.FEC.RNEW.ZS,7.6,HDX,2026-04-14
+392,"Egypt, Arab Rep.",EGY,1999,Investment in energy with private participation (current US$),IE.PPI.ENGY.CD,414000000.0,HDX,2026-04-14
+393,"Egypt, Arab Rep.",EGY,1976,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,10.1700915974632,HDX,2026-04-14
+394,"Egypt, Arab Rep.",EGY,1983,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,3.16060925002542,HDX,2026-04-14
+395,"Egypt, Arab Rep.",EGY,1996,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,4828024930.54537,HDX,2026-04-14
+396,"Egypt, Arab Rep.",EGY,2017,"Access to electricity, urban (% of urban population)",EG.ELC.ACCS.UR.ZS,100.0,HDX,2026-04-14
+397,"Egypt, Arab Rep.",EGY,2019,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,5.72496131230483,HDX,2026-04-14
+398,"Egypt, Arab Rep.",EGY,2017,Access to electricity (% of population),EG.ELC.ACCS.ZS,100.0,HDX,2026-04-14
+399,"Egypt, Arab Rep.",EGY,2007,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,71.6672879135358,HDX,2026-04-14
+400,"Egypt, Arab Rep.",EGY,2007,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,4.34508260245131,HDX,2026-04-14
+401,"Egypt, Arab Rep.",EGY,2013,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,7.94359996430378,HDX,2026-04-14
+402,"Egypt, Arab Rep.",EGY,1995,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,59.7563352826511,HDX,2026-04-14
+403,"Egypt, Arab Rep.",EGY,2012,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,4.01658368706459,HDX,2026-04-14
+404,"Egypt, Arab Rep.",EGY,2014,Renewable electricity output (% of total electricity output),EG.ELC.RNEW.ZS,8.6535848453361,HDX,2026-04-14
+405,"Egypt, Arab Rep.",EGY,2018,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,16.6375558157758,HDX,2026-04-14
+406,"Egypt, Arab Rep.",EGY,1986,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,5.78686038806745,HDX,2026-04-14
+407,"Egypt, Arab Rep.",EGY,2023,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,18.1531616111814,HDX,2026-04-14
+408,"Egypt, Arab Rep.",EGY,1991,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,77.3175090500848,HDX,2026-04-14
+409,"Egypt, Arab Rep.",EGY,2015,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,3.03002740673991,HDX,2026-04-14
+410,"Egypt, Arab Rep.",EGY,1999,Access to electricity (% of population),EG.ELC.ACCS.ZS,96.8857345581055,HDX,2026-04-14
+411,"Egypt, Arab Rep.",EGY,2003,"Access to electricity, rural (% of rural population)",EG.ELC.ACCS.RU.ZS,98.1,HDX,2026-04-14
+412,"Egypt, Arab Rep.",EGY,1977,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.034524119201716,HDX,2026-04-14
+413,"Egypt, Arab Rep.",EGY,2003,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,13.6778626435393,HDX,2026-04-14
+414,"Egypt, Arab Rep.",EGY,2018,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,18425342.3271923,HDX,2026-04-14
+415,"Egypt, Arab Rep.",EGY,1993,"Access to electricity, rural (% of rural population)",EG.ELC.ACCS.RU.ZS,92.6236206211839,HDX,2026-04-14
+416,"Egypt, Arab Rep.",EGY,1992,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,14.3423829077603,HDX,2026-04-14
+417,"Egypt, Arab Rep.",EGY,2005,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,10.0169252006216,HDX,2026-04-14
+418,"Egypt, Arab Rep.",EGY,1997,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0018890719775855,HDX,2026-04-14
+419,"Egypt, Arab Rep.",EGY,1993,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,8.77868985902515,HDX,2026-04-14
+420,"Egypt, Arab Rep.",EGY,2002,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,4.58464863148707,HDX,2026-04-14
+421,"Egypt, Arab Rep.",EGY,1990,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,76.128443013027,HDX,2026-04-14
+422,"Egypt, Arab Rep.",EGY,2002,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+423,"Egypt, Arab Rep.",EGY,1978,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,0.102349233590231,HDX,2026-04-14
+424,"Egypt, Arab Rep.",EGY,1997,"Access to electricity, urban (% of urban population)",EG.ELC.ACCS.UR.ZS,99.3184967041016,HDX,2026-04-14
+425,"Egypt, Arab Rep.",EGY,1989,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,13.8923262424621,HDX,2026-04-14
+426,"Egypt, Arab Rep.",EGY,2004,Access to electricity (% of population),EG.ELC.ACCS.ZS,97.8,HDX,2026-04-14
+427,"Egypt, Arab Rep.",EGY,1996,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,14.9609800625841,HDX,2026-04-14
+428,"Egypt, Arab Rep.",EGY,1997,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,5.14093749450142,HDX,2026-04-14
+429,"Egypt, Arab Rep.",EGY,2023,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,19.9536192556118,HDX,2026-04-14
+430,"Egypt, Arab Rep.",EGY,2008,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,88.0711980051096,HDX,2026-04-14
+431,"Egypt, Arab Rep.",EGY,1993,Electric power transmission and distribution losses (% of output),EG.ELC.LOSS.ZS,9.16638355698998,HDX,2026-04-14
+432,"Egypt, Arab Rep.",EGY,2000,Electricity production from nuclear sources (% of total),EG.ELC.NUCL.ZS,0.0,HDX,2026-04-14
+433,"Egypt, Arab Rep.",EGY,1991,"Electricity production from renewable sources, excluding hydroelectric (% of total)",EG.ELC.RNWX.ZS,0.0,HDX,2026-04-14
+434,"Egypt, Arab Rep.",EGY,1986,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0276716699643082,HDX,2026-04-14
+435,"Egypt, Arab Rep.",EGY,2007,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,12.4599413405366,HDX,2026-04-14
+436,"Egypt, Arab Rep.",EGY,2012,Access to electricity (% of population),EG.ELC.ACCS.ZS,99.7,HDX,2026-04-14
+437,"Egypt, Arab Rep.",EGY,2021,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,31.6971100561669,HDX,2026-04-14
+438,"Egypt, Arab Rep.",EGY,2003,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0190720913893449,HDX,2026-04-14
+439,"Egypt, Arab Rep.",EGY,1970,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,71058808.7698675,HDX,2026-04-14
+440,"Egypt, Arab Rep.",EGY,2007,Access to electricity (% of population),EG.ELC.ACCS.ZS,98.4,HDX,2026-04-14
+441,"Egypt, Arab Rep.",EGY,2003,"Electricity production from renewable sources, excluding hydroelectric (% of total)",EG.ELC.RNWX.ZS,0.412226973304056,HDX,2026-04-14
+442,"Egypt, Arab Rep.",EGY,2003,"Access to electricity, urban (% of urban population)",EG.ELC.ACCS.UR.ZS,99.7,HDX,2026-04-14
+443,"Egypt, Arab Rep.",EGY,2022,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,7.07835216020186,HDX,2026-04-14
+444,"Egypt, Arab Rep.",EGY,2015,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0404292669707429,HDX,2026-04-14
+445,"Egypt, Arab Rep.",EGY,2003,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,2.81228706536291,HDX,2026-04-14
+446,"Egypt, Arab Rep.",EGY,2005,Electricity production from nuclear sources (% of total),EG.ELC.NUCL.ZS,0.0,HDX,2026-04-14
+447,"Egypt, Arab Rep.",EGY,1984,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,4.49553039117138,HDX,2026-04-14
+448,"Egypt, Arab Rep.",EGY,1978,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,14.1098795600338,HDX,2026-04-14
+449,"Egypt, Arab Rep.",EGY,2008,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,1360.32477759888,HDX,2026-04-14
+450,"Egypt, Arab Rep.",EGY,2017,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,3246640000.0,HDX,2026-04-14
+451,"Egypt, Arab Rep.",EGY,2006,Electric power transmission and distribution losses (% of output),EG.ELC.LOSS.ZS,10.8858214839654,HDX,2026-04-14
+452,"Egypt, Arab Rep.",EGY,2008,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,15.5824855619458,HDX,2026-04-14
+453,"Egypt, Arab Rep.",EGY,2008,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,72.7959061911974,HDX,2026-04-14
+454,"Egypt, Arab Rep.",EGY,2002,Electricity production from nuclear sources (% of total),EG.ELC.NUCL.ZS,0.0,HDX,2026-04-14
+455,"Egypt, Arab Rep.",EGY,1992,Access to electricity (% of population),EG.ELC.ACCS.ZS,93.4,HDX,2026-04-14
+456,"Egypt, Arab Rep.",EGY,1990,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,16.9450404713831,HDX,2026-04-14
+457,"Egypt, Arab Rep.",EGY,2000,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,57.093028343483,HDX,2026-04-14
+458,"Egypt, Arab Rep.",EGY,1992,Electric power transmission and distribution losses (% of output),EG.ELC.LOSS.ZS,8.92213971274845,HDX,2026-04-14
+459,"Egypt, Arab Rep.",EGY,2002,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.021749873798385,HDX,2026-04-14
+460,"Egypt, Arab Rep.",EGY,2016,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.176063334468341,HDX,2026-04-14
+461,"Egypt, Arab Rep.",EGY,2006,"Access to electricity, urban (% of urban population)",EG.ELC.ACCS.UR.ZS,99.3,HDX,2026-04-14
+462,"Egypt, Arab Rep.",EGY,2015,Access to electricity (% of population),EG.ELC.ACCS.ZS,99.3,HDX,2026-04-14
+463,"Egypt, Arab Rep.",EGY,1992,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,2306197.84204075,HDX,2026-04-14
+464,"Egypt, Arab Rep.",EGY,2012,"Access to electricity, rural (% of rural population)",EG.ELC.ACCS.RU.ZS,99.8,HDX,2026-04-14
+465,"Egypt, Arab Rep.",EGY,1995,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0131293718550867,HDX,2026-04-14
+466,"Egypt, Arab Rep.",EGY,2021,Renewable energy consumption (% of total final energy consumption),EG.FEC.RNEW.ZS,6.1,HDX,2026-04-14
+467,"Egypt, Arab Rep.",EGY,1992,"Electricity production from renewable sources, excluding hydroelectric (% of total)",EG.ELC.RNWX.ZS,0.0,HDX,2026-04-14
+468,"Egypt, Arab Rep.",EGY,1991,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,7.35161546292226,HDX,2026-04-14
+469,"Egypt, Arab Rep.",EGY,1995,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,7.50906073379094,HDX,2026-04-14
+470,"Egypt, Arab Rep.",EGY,2005,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,2.33458675802498,HDX,2026-04-14
+471,"Egypt, Arab Rep.",EGY,1991,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0046680043749407,HDX,2026-04-14
+472,"Egypt, Arab Rep.",EGY,2008,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,11.040813780723,HDX,2026-04-14
+473,"Egypt, Arab Rep.",EGY,2000,"Access to electricity, urban (% of urban population)",EG.ELC.ACCS.UR.ZS,99.5,HDX,2026-04-14
+474,"Egypt, Arab Rep.",EGY,1993,"Access to electricity, urban (% of urban population)",EG.ELC.ACCS.UR.ZS,99.0504684448242,HDX,2026-04-14
+475,"Egypt, Arab Rep.",EGY,2005,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,4329073.95969634,HDX,2026-04-14
+476,"Egypt, Arab Rep.",EGY,1995,"Access to electricity, urban (% of urban population)",EG.ELC.ACCS.UR.ZS,99.0,HDX,2026-04-14
+477,"Egypt, Arab Rep.",EGY,2012,Renewable energy consumption (% of total final energy consumption),EG.FEC.RNEW.ZS,5.3,HDX,2026-04-14
+478,"Egypt, Arab Rep.",EGY,1973,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0018720272551961,HDX,2026-04-14
+479,"Egypt, Arab Rep.",EGY,1997,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,65.8876831086114,HDX,2026-04-14
+480,"Egypt, Arab Rep.",EGY,2013,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,6.83306193523145,HDX,2026-04-14
+481,"Egypt, Arab Rep.",EGY,2018,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.073788825824687,HDX,2026-04-14
+482,"Egypt, Arab Rep.",EGY,2001,"Electricity production from renewable sources, excluding hydroelectric (% of total)",EG.ELC.RNWX.ZS,0.604836579332869,HDX,2026-04-14
+483,"Egypt, Arab Rep.",EGY,2005,Energy use (kg of oil equivalent per capita),EG.USE.PCAP.KG.OE,778.769640304157,HDX,2026-04-14
+484,"Egypt, Arab Rep.",EGY,1995,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,89.9992165223842,HDX,2026-04-14
+485,"Egypt, Arab Rep.",EGY,2009,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.441766250362247,HDX,2026-04-14
+486,"Egypt, Arab Rep.",EGY,1970,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,4.77502657395938,HDX,2026-04-14
+487,"Egypt, Arab Rep.",EGY,2007,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,10.7818588338143,HDX,2026-04-14
+488,"Egypt, Arab Rep.",EGY,2001,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,503720000.0,HDX,2026-04-14
+489,"Egypt, Arab Rep.",EGY,2021,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,3.5475375524115,HDX,2026-04-14
+490,"Egypt, Arab Rep.",EGY,2010,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,13622613954.9423,HDX,2026-04-14
+491,"Egypt, Arab Rep.",EGY,1976,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,5.73466720906423,HDX,2026-04-14
+492,"Egypt, Arab Rep.",EGY,2005,Access to electricity (% of population),EG.ELC.ACCS.ZS,99.4,HDX,2026-04-14
+493,"Egypt, Arab Rep.",EGY,1996,Alternative and nuclear energy (% of total energy use),EG.USE.COMM.CL.ZS,2.56,HDX,2026-04-14
+494,"Egypt, Arab Rep.",EGY,1973,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0124268210668292,HDX,2026-04-14
+495,"Egypt, Arab Rep.",EGY,2019,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,3.73616488367251,HDX,2026-04-14
+496,"Egypt, Arab Rep.",EGY,1995,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,3875427013.0221,HDX,2026-04-14
+497,"Egypt, Arab Rep.",EGY,2012,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,19689926059.2098,HDX,2026-04-14
+498,"Egypt, Arab Rep.",EGY,2015,"Access to electricity, urban (% of urban population)",EG.ELC.ACCS.UR.ZS,99.1,HDX,2026-04-14
+499,"Egypt, Arab Rep.",EGY,1994,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,62.2273886922887,HDX,2026-04-14
+500,"Egypt, Arab Rep.",EGY,1997,Energy use (kg of oil equivalent per capita),EG.USE.PCAP.KG.OE,589.73786141318,HDX,2026-04-14
+501,"Egypt, Arab Rep.",EGY,1986,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,6.78122243219547,HDX,2026-04-14
+502,"Egypt, Arab Rep.",EGY,2003,Electric power transmission and distribution losses (% of output),EG.ELC.LOSS.ZS,11.3045396762027,HDX,2026-04-14
+503,"Egypt, Arab Rep.",EGY,2018,Electric power transmission and distribution losses (% of output),EG.ELC.LOSS.ZS,17.2805256068064,HDX,2026-04-14
+504,"Egypt, Arab Rep.",EGY,1994,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+505,"Egypt, Arab Rep.",EGY,2018,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,24.5436332078061,HDX,2026-04-14
+506,"Egypt, Arab Rep.",EGY,2000,Renewable electricity output (% of total electricity output),EG.ELC.RNEW.ZS,18.0499085010814,HDX,2026-04-14
+507,"Egypt, Arab Rep.",EGY,1973,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,1.39607975350548,HDX,2026-04-14
+508,"Egypt, Arab Rep.",EGY,2021,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+509,"Egypt, Arab Rep.",EGY,2016,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,13.7657934284608,HDX,2026-04-14
+510,"Egypt, Arab Rep.",EGY,1991,Electric power transmission and distribution losses (% of output),EG.ELC.LOSS.ZS,8.64913165009394,HDX,2026-04-14
+511,"Egypt, Arab Rep.",EGY,1966,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,5.81245336487743,HDX,2026-04-14
+512,"Egypt, Arab Rep.",EGY,1989,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0355532086228834,HDX,2026-04-14
+513,"Egypt, Arab Rep.",EGY,2012,Energy intensity level of primary energy (MJ/$2021 PPP GDP),EG.EGY.PRIM.PP.KD,3.64,HDX,2026-04-14
+514,"Egypt, Arab Rep.",EGY,2020,Renewable energy consumption (% of total final energy consumption),EG.FEC.RNEW.ZS,6.7,HDX,2026-04-14
+515,"Egypt, Arab Rep.",EGY,1999,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,6.42843360265682,HDX,2026-04-14
+516,"Egypt, Arab Rep.",EGY,2020,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,86.5516559565003,HDX,2026-04-14
+517,"Egypt, Arab Rep.",EGY,2012,Alternative and nuclear energy (% of total energy use),EG.USE.COMM.CL.ZS,1.55,HDX,2026-04-14
+518,"Egypt, Arab Rep.",EGY,2016,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,3270630000.0,HDX,2026-04-14
+519,"Egypt, Arab Rep.",EGY,1987,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,3866034998.51651,HDX,2026-04-14
+520,"Egypt, Arab Rep.",EGY,2015,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,3.00203011907231,HDX,2026-04-14
+521,"Egypt, Arab Rep.",EGY,2014,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,8.09014484118877,HDX,2026-04-14
+522,"Egypt, Arab Rep.",EGY,2021,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,12.0821091359056,HDX,2026-04-14
+523,"Egypt, Arab Rep.",EGY,2015,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,4.43959491401161,HDX,2026-04-14
+524,"Egypt, Arab Rep.",EGY,2009,Renewable energy consumption (% of total final energy consumption),EG.FEC.RNEW.ZS,5.7,HDX,2026-04-14
+525,"Egypt, Arab Rep.",EGY,2018,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,1557.63378420568,HDX,2026-04-14
+526,"Egypt, Arab Rep.",EGY,1975,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,1.89853920563711,HDX,2026-04-14
+527,"Egypt, Arab Rep.",EGY,1995,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+528,"Egypt, Arab Rep.",EGY,2002,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,9.03764391141519,HDX,2026-04-14
+529,"Egypt, Arab Rep.",EGY,1997,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0153523678026593,HDX,2026-04-14
+530,"Egypt, Arab Rep.",EGY,2002,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,1011.67199728402,HDX,2026-04-14
+531,"Egypt, Arab Rep.",EGY,1972,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,2.59490170400412,HDX,2026-04-14
+532,"Egypt, Arab Rep.",EGY,2010,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,1611.5507866759,HDX,2026-04-14
+533,"Egypt, Arab Rep.",EGY,1998,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,15.011246624447,HDX,2026-04-14
+534,"Egypt, Arab Rep.",EGY,1996,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,78.7767471760492,HDX,2026-04-14
+535,"Egypt, Arab Rep.",EGY,2024,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,5.40785612895585,HDX,2026-04-14
+536,"Egypt, Arab Rep.",EGY,2010,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,4.25960695836972,HDX,2026-04-14
+537,"Egypt, Arab Rep.",EGY,2003,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,5142983026.21389,HDX,2026-04-14
+538,"Egypt, Arab Rep.",EGY,1985,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,18.1234335527381,HDX,2026-04-14
+539,"Egypt, Arab Rep.",EGY,2016,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.079730646158049,HDX,2026-04-14
+540,"Egypt, Arab Rep.",EGY,2012,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,7.78972065419646,HDX,2026-04-14
+541,"Egypt, Arab Rep.",EGY,1972,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,0.311054982223518,HDX,2026-04-14
+542,"Egypt, Arab Rep.",EGY,2014,Energy intensity level of primary energy (MJ/$2021 PPP GDP),EG.EGY.PRIM.PP.KD,3.45,HDX,2026-04-14
+543,"Egypt, Arab Rep.",EGY,2003,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,5.16802502540454,HDX,2026-04-14
+544,"Egypt, Arab Rep.",EGY,2006,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,71.9242392780321,HDX,2026-04-14
+545,"Egypt, Arab Rep.",EGY,1988,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,0.493447741679613,HDX,2026-04-14
+546,"Egypt, Arab Rep.",EGY,2016,Renewable electricity output (% of total electricity output),EG.ELC.RNEW.ZS,8.51020709824893,HDX,2026-04-14
+547,"Egypt, Arab Rep.",EGY,1992,Energy use (kg of oil equivalent per capita),EG.USE.PCAP.KG.OE,560.197168973292,HDX,2026-04-14
+548,"Egypt, Arab Rep.",EGY,2017,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,4.18178099711221,HDX,2026-04-14
+549,"Egypt, Arab Rep.",EGY,2012,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,15.1954606612969,HDX,2026-04-14
+550,"Egypt, Arab Rep.",EGY,1968,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,7.83662104472288,HDX,2026-04-14
+551,"Egypt, Arab Rep.",EGY,1974,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,0.315279924724457,HDX,2026-04-14
+552,"Egypt, Arab Rep.",EGY,1978,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0520375064091478,HDX,2026-04-14
+553,"Egypt, Arab Rep.",EGY,2017,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,80.838901941639,HDX,2026-04-14
+554,"Egypt, Arab Rep.",EGY,1973,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,0.0039301238560278,HDX,2026-04-14
+555,"Egypt, Arab Rep.",EGY,2001,Renewable electricity output (% of total electricity output),EG.ELC.RNEW.ZS,18.7720275689825,HDX,2026-04-14
+556,"Egypt, Arab Rep.",EGY,1992,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0437768946218642,HDX,2026-04-14
+557,"Egypt, Arab Rep.",EGY,2018,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,13188560151.6116,HDX,2026-04-14
+558,"Egypt, Arab Rep.",EGY,1997,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+559,"Egypt, Arab Rep.",EGY,2012,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,15.0960382299053,HDX,2026-04-14
+560,"Egypt, Arab Rep.",EGY,2010,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,1.5962103417445,HDX,2026-04-14
+561,"Egypt, Arab Rep.",EGY,1990,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,14.6799993490642,HDX,2026-04-14
+562,"Egypt, Arab Rep.",EGY,1974,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.234924800289749,HDX,2026-04-14
+563,"Egypt, Arab Rep.",EGY,1987,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,35.7339384317835,HDX,2026-04-14
+564,"Egypt, Arab Rep.",EGY,1997,"Electricity production from renewable sources, excluding hydroelectric (% of total)",EG.ELC.RNWX.ZS,0.0,HDX,2026-04-14
+565,"Egypt, Arab Rep.",EGY,2006,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,13.9035186195627,HDX,2026-04-14
+566,"Egypt, Arab Rep.",EGY,2000,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,6.47222160611776,HDX,2026-04-14
+567,"Egypt, Arab Rep.",EGY,2015,Electric power transmission and distribution losses (% of output),EG.ELC.LOSS.ZS,15.8001600696142,HDX,2026-04-14
+568,"Egypt, Arab Rep.",EGY,2007,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,9.34097756192762,HDX,2026-04-14
+569,"Egypt, Arab Rep.",EGY,2013,Electric power transmission and distribution losses (% of output),EG.ELC.LOSS.ZS,14.4117559568076,HDX,2026-04-14
+570,"Egypt, Arab Rep.",EGY,1974,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,6.58972626618201,HDX,2026-04-14
+571,"Egypt, Arab Rep.",EGY,1994,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,1.43073582519252,HDX,2026-04-14
+572,"Egypt, Arab Rep.",EGY,1995,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,22.2475633528265,HDX,2026-04-14
+573,"Egypt, Arab Rep.",EGY,1998,"Access to electricity, urban (% of urban population)",EG.ELC.ACCS.UR.ZS,99.3460083007813,HDX,2026-04-14
+574,"Egypt, Arab Rep.",EGY,1991,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+575,"Egypt, Arab Rep.",EGY,2017,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,275430282.6294,HDX,2026-04-14
+576,"Egypt, Arab Rep.",EGY,1970,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,1.35975091695316,HDX,2026-04-14
+577,"Egypt, Arab Rep.",EGY,1979,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0070378629621772,HDX,2026-04-14
+578,"Egypt, Arab Rep.",EGY,2002,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,62.7520871194832,HDX,2026-04-14
+579,"Egypt, Arab Rep.",EGY,1993,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,0.630896722018105,HDX,2026-04-14
+580,"Egypt, Arab Rep.",EGY,2016,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,19.0539897872735,HDX,2026-04-14
+581,"Egypt, Arab Rep.",EGY,1984,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0055905556062069,HDX,2026-04-14
+582,"Egypt, Arab Rep.",EGY,2006,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+583,"Egypt, Arab Rep.",EGY,1997,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,1.80900551340924,HDX,2026-04-14
+584,"Egypt, Arab Rep.",EGY,2008,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,813207382.70003,HDX,2026-04-14
+585,"Egypt, Arab Rep.",EGY,1997,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,0.0,HDX,2026-04-14
+586,"Egypt, Arab Rep.",EGY,1998,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,3.42870521918816,HDX,2026-04-14
+587,"Egypt, Arab Rep.",EGY,1996,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,7.6589012183203,HDX,2026-04-14
+588,"Egypt, Arab Rep.",EGY,2019,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,3.8819618632175,HDX,2026-04-14
+589,"Egypt, Arab Rep.",EGY,1999,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,8.33491305253536,HDX,2026-04-14
+590,"Egypt, Arab Rep.",EGY,2016,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,2.32719886805426,HDX,2026-04-14
+591,"Egypt, Arab Rep.",EGY,1994,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,15.2003950292157,HDX,2026-04-14
+592,"Egypt, Arab Rep.",EGY,2019,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,2929770000.0,HDX,2026-04-14
+593,"Egypt, Arab Rep.",EGY,2021,Energy intensity level of primary energy (MJ/$2021 PPP GDP),EG.EGY.PRIM.PP.KD,3.06,HDX,2026-04-14
+594,"Egypt, Arab Rep.",EGY,2013,Renewable electricity output (% of total electricity output),EG.ELC.RNEW.ZS,8.76609453550287,HDX,2026-04-14
+595,"Egypt, Arab Rep.",EGY,1989,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0049958528070336,HDX,2026-04-14
+596,"Egypt, Arab Rep.",EGY,2003,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,1353628.45214807,HDX,2026-04-14
+597,"Egypt, Arab Rep.",EGY,2001,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,40.4973736835231,HDX,2026-04-14
+598,"Egypt, Arab Rep.",EGY,1994,Renewable energy consumption (% of total final energy consumption),EG.FEC.RNEW.ZS,10.0,HDX,2026-04-14
+599,"Egypt, Arab Rep.",EGY,1973,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,1.7873698784169,HDX,2026-04-14
+600,"Egypt, Arab Rep.",EGY,2020,"Access to electricity, urban (% of urban population)",EG.ELC.ACCS.UR.ZS,100.0,HDX,2026-04-14
+601,"Egypt, Arab Rep.",EGY,2002,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,91.9207572540109,HDX,2026-04-14
+602,"Egypt, Arab Rep.",EGY,2002,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,3.97551517938764,HDX,2026-04-14
+603,"Egypt, Arab Rep.",EGY,1990,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,15.1174858754419,HDX,2026-04-14
+604,"Egypt, Arab Rep.",EGY,1991,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,3750198000.91207,HDX,2026-04-14
+605,"Egypt, Arab Rep.",EGY,2001,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,81.5674455464566,HDX,2026-04-14
+606,"Egypt, Arab Rep.",EGY,2019,Renewable energy consumption (% of total final energy consumption),EG.FEC.RNEW.ZS,6.2,HDX,2026-04-14
+607,"Egypt, Arab Rep.",EGY,2014,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+608,"Egypt, Arab Rep.",EGY,2017,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,3.74660374326909,HDX,2026-04-14
+609,"Egypt, Arab Rep.",EGY,2007,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,13.9533674164769,HDX,2026-04-14
+610,"Egypt, Arab Rep.",EGY,1974,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,3726670.42369353,HDX,2026-04-14
+611,"Egypt, Arab Rep.",EGY,1994,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,7.64956541526986,HDX,2026-04-14
+612,"Egypt, Arab Rep.",EGY,2019,Access to electricity (% of population),EG.ELC.ACCS.ZS,100.0,HDX,2026-04-14
+613,"Egypt, Arab Rep.",EGY,2020,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,3.63017505658444,HDX,2026-04-14
+614,"Egypt, Arab Rep.",EGY,1992,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,78.4339010182756,HDX,2026-04-14
+615,"Egypt, Arab Rep.",EGY,2008,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.495320912716253,HDX,2026-04-14
+616,"Egypt, Arab Rep.",EGY,1989,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,11.3401225910755,HDX,2026-04-14
+617,"Egypt, Arab Rep.",EGY,2020,Time to obtain an electrical connection (days),IC.ELC.DURS,29.93901253,HDX,2026-04-14
+618,"Egypt, Arab Rep.",EGY,1991,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,0.0,HDX,2026-04-14
+619,"Egypt, Arab Rep.",EGY,1990,Electric power transmission and distribution losses (% of output),EG.ELC.LOSS.ZS,8.54924770465798,HDX,2026-04-14
+620,"Egypt, Arab Rep.",EGY,2008,"Access to electricity, urban (% of urban population)",EG.ELC.ACCS.UR.ZS,99.9,HDX,2026-04-14
+621,"Egypt, Arab Rep.",EGY,2016,Investment in energy with private participation (current US$),IE.PPI.ENGY.CD,106000000.0,HDX,2026-04-14
+622,"Egypt, Arab Rep.",EGY,2008,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+623,"Egypt, Arab Rep.",EGY,2007,Electricity production from nuclear sources (% of total),EG.ELC.NUCL.ZS,0.0,HDX,2026-04-14
+624,"Egypt, Arab Rep.",EGY,1972,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,1.10274738057937,HDX,2026-04-14
+625,"Egypt, Arab Rep.",EGY,2015,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,20.5388652246078,HDX,2026-04-14
+626,"Egypt, Arab Rep.",EGY,2006,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,2.25748526585406,HDX,2026-04-14
+627,"Egypt, Arab Rep.",EGY,2021,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,7.21033814443483,HDX,2026-04-14
+628,"Egypt, Arab Rep.",EGY,2004,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,8.9680017407871,HDX,2026-04-14
+629,"Egypt, Arab Rep.",EGY,1982,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,16.7341426943625,HDX,2026-04-14
+630,"Egypt, Arab Rep.",EGY,1999,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,3086284.35259372,HDX,2026-04-14
+631,"Egypt, Arab Rep.",EGY,2009,Renewable electricity output (% of total electricity output),EG.ELC.RNEW.ZS,11.4980757588861,HDX,2026-04-14
+632,"Egypt, Arab Rep.",EGY,2008,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,9.5335001599531,HDX,2026-04-14
+633,"Egypt, Arab Rep.",EGY,2022,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,35.9532117277136,HDX,2026-04-14
+634,"Egypt, Arab Rep.",EGY,2003,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,5.69849658027169,HDX,2026-04-14
+635,"Egypt, Arab Rep.",EGY,2016,"Electricity production from renewable sources, excluding hydroelectric (% of total)",EG.ELC.RNWX.ZS,1.72659124623206,HDX,2026-04-14
+636,"Egypt, Arab Rep.",EGY,2009,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,89.9132289774857,HDX,2026-04-14
+637,"Egypt, Arab Rep.",EGY,2017,"Access to electricity, rural (% of rural population)",EG.ELC.ACCS.RU.ZS,100.0,HDX,2026-04-14
+638,"Egypt, Arab Rep.",EGY,2021,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,18.1611304019046,HDX,2026-04-14
+639,"Egypt, Arab Rep.",EGY,2014,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,7.89134133391187,HDX,2026-04-14
+640,"Egypt, Arab Rep.",EGY,1973,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,63788093.4610341,HDX,2026-04-14
+641,"Egypt, Arab Rep.",EGY,2001,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,2.83918520110679,HDX,2026-04-14
+642,"Egypt, Arab Rep.",EGY,2002,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,3.31182149630683,HDX,2026-04-14
+643,"Egypt, Arab Rep.",EGY,2004,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,87.0018460201976,HDX,2026-04-14
+644,"Egypt, Arab Rep.",EGY,2006,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,88.2667429185405,HDX,2026-04-14
+645,"Egypt, Arab Rep.",EGY,2021,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,55.0626518212284,HDX,2026-04-14
+646,"Egypt, Arab Rep.",EGY,2000,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,82.2965588728357,HDX,2026-04-14
+647,"Egypt, Arab Rep.",EGY,2019,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,17.7874886268067,HDX,2026-04-14
+648,"Egypt, Arab Rep.",EGY,2012,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,18.6900763693542,HDX,2026-04-14
+649,"Egypt, Arab Rep.",EGY,2020,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,1.85770095140202,HDX,2026-04-14
+650,"Egypt, Arab Rep.",EGY,1971,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0021602896417851,HDX,2026-04-14
+651,"Egypt, Arab Rep.",EGY,2012,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,11.9394409905945,HDX,2026-04-14
+652,"Egypt, Arab Rep.",EGY,2004,"Access to electricity, urban (% of urban population)",EG.ELC.ACCS.UR.ZS,99.8,HDX,2026-04-14
+653,"Egypt, Arab Rep.",EGY,2001,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,6.46938580220137,HDX,2026-04-14
+654,"Egypt, Arab Rep.",EGY,2018,Alternative and nuclear energy (% of total energy use),EG.USE.COMM.CL.ZS,1.66,HDX,2026-04-14
+655,"Egypt, Arab Rep.",EGY,1991,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,664.195671968332,HDX,2026-04-14
+656,"Egypt, Arab Rep.",EGY,2016,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,63.5653133743674,HDX,2026-04-14
+657,"Egypt, Arab Rep.",EGY,1989,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,1960705.85052057,HDX,2026-04-14
+658,"Egypt, Arab Rep.",EGY,2007,Electric power transmission and distribution losses (% of output),EG.ELC.LOSS.ZS,10.4843801197165,HDX,2026-04-14
+659,"Egypt, Arab Rep.",EGY,2009,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,1422.61340119401,HDX,2026-04-14
+660,"Egypt, Arab Rep.",EGY,1993,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,22.2630372006115,HDX,2026-04-14
+661,"Egypt, Arab Rep.",EGY,2011,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,90.6423281367513,HDX,2026-04-14
+662,"Egypt, Arab Rep.",EGY,2007,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+663,"Egypt, Arab Rep.",EGY,1991,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0365613904648164,HDX,2026-04-14
+664,"Egypt, Arab Rep.",EGY,2019,Electric power transmission and distribution losses (% of output),EG.ELC.LOSS.ZS,17.2605406720883,HDX,2026-04-14
+665,"Egypt, Arab Rep.",EGY,1974,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,5.88631020930284,HDX,2026-04-14
+666,"Egypt, Arab Rep.",EGY,2001,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,4267485295.25097,HDX,2026-04-14
+667,"Egypt, Arab Rep.",EGY,2022,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,7.38211444235379,HDX,2026-04-14
+668,"Egypt, Arab Rep.",EGY,2004,"Access to electricity, rural (% of rural population)",EG.ELC.ACCS.RU.ZS,96.4,HDX,2026-04-14
+669,"Egypt, Arab Rep.",EGY,2015,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,4.07848426233193,HDX,2026-04-14
+670,"Egypt, Arab Rep.",EGY,2001,Access to electricity (% of population),EG.ELC.ACCS.ZS,97.4,HDX,2026-04-14
+671,"Egypt, Arab Rep.",EGY,2007,"Access to electricity, rural (% of rural population)",EG.ELC.ACCS.RU.ZS,97.7,HDX,2026-04-14
+672,"Egypt, Arab Rep.",EGY,2003,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,-19.3177818006608,HDX,2026-04-14
+673,"Egypt, Arab Rep.",EGY,2003,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,6.41419569552033,HDX,2026-04-14
+674,"Egypt, Arab Rep.",EGY,1987,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,12.859427934188,HDX,2026-04-14
+675,"Egypt, Arab Rep.",EGY,1969,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,2.97955265002078,HDX,2026-04-14
+676,"Egypt, Arab Rep.",EGY,2020,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,18.9154753688886,HDX,2026-04-14
+677,"Egypt, Arab Rep.",EGY,2001,Renewable energy consumption (% of total final energy consumption),EG.FEC.RNEW.ZS,7.8,HDX,2026-04-14
+678,"Egypt, Arab Rep.",EGY,1993,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0031547635307831,HDX,2026-04-14
+679,"Egypt, Arab Rep.",EGY,1988,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,3115244985.21426,HDX,2026-04-14
+680,"Egypt, Arab Rep.",EGY,2021,"Access to electricity, rural (% of rural population)",EG.ELC.ACCS.RU.ZS,100.0,HDX,2026-04-14
+681,"Egypt, Arab Rep.",EGY,1988,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,8.95913611383985,HDX,2026-04-14
+682,"Egypt, Arab Rep.",EGY,2008,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,12.4545677729971,HDX,2026-04-14
+683,"Egypt, Arab Rep.",EGY,2009,"Access to electricity, urban (% of urban population)",EG.ELC.ACCS.UR.ZS,99.5,HDX,2026-04-14
+684,"Egypt, Arab Rep.",EGY,1999,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0033832711113945,HDX,2026-04-14
+685,"Egypt, Arab Rep.",EGY,1989,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,14.8471423983394,HDX,2026-04-14
+686,"Egypt, Arab Rep.",EGY,2007,Renewable electricity output (% of total electricity output),EG.ELC.RNEW.ZS,11.1199002629287,HDX,2026-04-14
+687,"Egypt, Arab Rep.",EGY,1998,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,7.90500572353282,HDX,2026-04-14
+688,"Egypt, Arab Rep.",EGY,1981,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,2958198.6528503,HDX,2026-04-14
+689,"Egypt, Arab Rep.",EGY,1987,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,2.77236484351941,HDX,2026-04-14
+690,"Egypt, Arab Rep.",EGY,1990,Renewable electricity output (% of total electricity output),EG.ELC.RNEW.ZS,23.871556986973,HDX,2026-04-14
+691,"Egypt, Arab Rep.",EGY,2007,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,1322.40142460107,HDX,2026-04-14
+692,"Egypt, Arab Rep.",EGY,1990,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,7.19705609213141,HDX,2026-04-14
+693,"Egypt, Arab Rep.",EGY,1967,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,7.11262939946044,HDX,2026-04-14
+694,"Egypt, Arab Rep.",EGY,2015,Renewable energy consumption (% of total final energy consumption),EG.FEC.RNEW.ZS,5.3,HDX,2026-04-14
+695,"Egypt, Arab Rep.",EGY,2011,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,79.6268913561677,HDX,2026-04-14
+696,"Egypt, Arab Rep.",EGY,2002,"Access to electricity, urban (% of urban population)",EG.ELC.ACCS.UR.ZS,99.3,HDX,2026-04-14
+697,"Egypt, Arab Rep.",EGY,2021,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,13986574474.3648,HDX,2026-04-14
+698,"Egypt, Arab Rep.",EGY,2009,Electric power transmission and distribution losses (% of output),EG.ELC.LOSS.ZS,9.61399867393122,HDX,2026-04-14
+699,"Egypt, Arab Rep.",EGY,1993,"Electricity production from renewable sources, excluding hydroelectric (% of total)",EG.ELC.RNWX.ZS,0.0,HDX,2026-04-14
+700,"Egypt, Arab Rep.",EGY,2010,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,1327830000.0,HDX,2026-04-14
+701,"Egypt, Arab Rep.",EGY,1994,Alternative and nuclear energy (% of total energy use),EG.USE.COMM.CL.ZS,2.74,HDX,2026-04-14
+702,"Egypt, Arab Rep.",EGY,1997,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,79.4841514342439,HDX,2026-04-14
+703,"Egypt, Arab Rep.",EGY,2003,Energy intensity level of primary energy (MJ/$2021 PPP GDP),EG.EGY.PRIM.PP.KD,3.47,HDX,2026-04-14
+704,"Egypt, Arab Rep.",EGY,1998,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,4.84783861786082,HDX,2026-04-14
+705,"Egypt, Arab Rep.",EGY,1987,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,10.1081496867869,HDX,2026-04-14
+706,"Egypt, Arab Rep.",EGY,2000,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,9.68224920978207,HDX,2026-04-14
+707,"Egypt, Arab Rep.",EGY,2004,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,8.18106021579595,HDX,2026-04-14
+708,"Egypt, Arab Rep.",EGY,2004,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0013450734215586,HDX,2026-04-14
+709,"Egypt, Arab Rep.",EGY,2010,Alternative and nuclear energy (% of total energy use),EG.USE.COMM.CL.ZS,1.7,HDX,2026-04-14
+710,"Egypt, Arab Rep.",EGY,2016,"Access to electricity, urban (% of urban population)",EG.ELC.ACCS.UR.ZS,100.0,HDX,2026-04-14
+711,"Egypt, Arab Rep.",EGY,1969,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,8.85903249344957,HDX,2026-04-14
+712,"Egypt, Arab Rep.",EGY,2003,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,80.2370171144007,HDX,2026-04-14
+713,"Egypt, Arab Rep.",EGY,1993,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,9.87234453989827,HDX,2026-04-14
+714,"Egypt, Arab Rep.",EGY,2011,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.252255840489979,HDX,2026-04-14
+715,"Egypt, Arab Rep.",EGY,1975,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.245287511495125,HDX,2026-04-14
+716,"Egypt, Arab Rep.",EGY,2010,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,28.675015261694,HDX,2026-04-14
+717,"Egypt, Arab Rep.",EGY,1997,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,56.4575203669474,HDX,2026-04-14
+718,"Egypt, Arab Rep.",EGY,2005,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,14.464485213491,HDX,2026-04-14
+719,"Egypt, Arab Rep.",EGY,2013,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,4.11174842516769,HDX,2026-04-14
+720,"Egypt, Arab Rep.",EGY,2005,Renewable electricity output (% of total electricity output),EG.ELC.RNEW.ZS,12.4357438586807,HDX,2026-04-14
+721,"Egypt, Arab Rep.",EGY,1976,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,1.56979569719367,HDX,2026-04-14
+722,"Egypt, Arab Rep.",EGY,2009,"Access to electricity, rural (% of rural population)",EG.ELC.ACCS.RU.ZS,98.4,HDX,2026-04-14
+723,"Egypt, Arab Rep.",EGY,2006,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,1239.35308997225,HDX,2026-04-14
+724,"Egypt, Arab Rep.",EGY,1970,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,9.3901257712366,HDX,2026-04-14
+725,"Egypt, Arab Rep.",EGY,2011,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,65.7411015096345,HDX,2026-04-14
+726,"Egypt, Arab Rep.",EGY,2011,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,5.97630185890617,HDX,2026-04-14
+727,"Egypt, Arab Rep.",EGY,2006,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0612878709250083,HDX,2026-04-14
+728,"Egypt, Arab Rep.",EGY,2010,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,6.34734860805618,HDX,2026-04-14
+729,"Egypt, Arab Rep.",EGY,2003,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,1072.59080857818,HDX,2026-04-14
+730,"Egypt, Arab Rep.",EGY,2016,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,6.78361585201687,HDX,2026-04-14
+731,"Egypt, Arab Rep.",EGY,2016,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,6785043192.26689,HDX,2026-04-14
+732,"Egypt, Arab Rep.",EGY,2013,Renewable energy consumption (% of total final energy consumption),EG.FEC.RNEW.ZS,5.3,HDX,2026-04-14
+733,"Egypt, Arab Rep.",EGY,1998,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,66.6167191185455,HDX,2026-04-14
+734,"Egypt, Arab Rep.",EGY,2015,Energy use (kg of oil equivalent per capita),EG.USE.PCAP.KG.OE,810.817127279737,HDX,2026-04-14
+735,"Egypt, Arab Rep.",EGY,2010,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,4.22133204721568,HDX,2026-04-14
+736,"Egypt, Arab Rep.",EGY,2013,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,1504.84268639395,HDX,2026-04-14
+737,"Egypt, Arab Rep.",EGY,1993,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,0.0,HDX,2026-04-14
+738,"Egypt, Arab Rep.",EGY,2006,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,16523737.8462274,HDX,2026-04-14
+739,"Egypt, Arab Rep.",EGY,2023,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,0.0,HDX,2026-04-14
+740,"Egypt, Arab Rep.",EGY,1995,Access to electricity (% of population),EG.ELC.ACCS.ZS,95.5,HDX,2026-04-14
+741,"Egypt, Arab Rep.",EGY,2020,"Electricity production from renewable sources, excluding hydroelectric (% of total)",EG.ELC.RNWX.ZS,4.54901136925358,HDX,2026-04-14
+742,"Egypt, Arab Rep.",EGY,1982,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,66.2935070305359,HDX,2026-04-14
+743,"Egypt, Arab Rep.",EGY,2018,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,5.4177282912286,HDX,2026-04-14
+744,"Egypt, Arab Rep.",EGY,2001,Alternative and nuclear energy (% of total energy use),EG.USE.COMM.CL.ZS,2.79,HDX,2026-04-14
+745,"Egypt, Arab Rep.",EGY,1976,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,25.0472076632491,HDX,2026-04-14
+746,"Egypt, Arab Rep.",EGY,2020,Access to electricity (% of population),EG.ELC.ACCS.ZS,100.0,HDX,2026-04-14
+747,"Egypt, Arab Rep.",EGY,1983,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,2391739.2111388,HDX,2026-04-14
+748,"Egypt, Arab Rep.",EGY,2003,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,1.34012258500625,HDX,2026-04-14
+749,"Egypt, Arab Rep.",EGY,1977,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,24.2026035627275,HDX,2026-04-14
+750,"Egypt, Arab Rep.",EGY,2022,Energy use (kg of oil equivalent per capita),EG.USE.PCAP.KG.OE,902.48842991302,HDX,2026-04-14
+751,"Egypt, Arab Rep.",EGY,2005,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,8.41600456894032,HDX,2026-04-14
+752,"Egypt, Arab Rep.",EGY,2010,Energy intensity level of primary energy (MJ/$2021 PPP GDP),EG.EGY.PRIM.PP.KD,3.51,HDX,2026-04-14
+753,"Egypt, Arab Rep.",EGY,2009,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,3091270000.0,HDX,2026-04-14
+754,"Egypt, Arab Rep.",EGY,1991,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,50.1351784814187,HDX,2026-04-14
+755,"Egypt, Arab Rep.",EGY,2017,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,3.61508725612364,HDX,2026-04-14
+756,"Egypt, Arab Rep.",EGY,2024,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,17.9457381562454,HDX,2026-04-14
+757,"Egypt, Arab Rep.",EGY,2013,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,26.0844601901547,HDX,2026-04-14
+758,"Egypt, Arab Rep.",EGY,2018,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,3.66750088954649,HDX,2026-04-14
+759,"Egypt, Arab Rep.",EGY,1980,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,2375935.26367013,HDX,2026-04-14
+760,"Egypt, Arab Rep.",EGY,2014,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,91.1249528985921,HDX,2026-04-14
+761,"Egypt, Arab Rep.",EGY,1988,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0039955736946245,HDX,2026-04-14
+762,"Egypt, Arab Rep.",EGY,1997,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,4.96131262789031,HDX,2026-04-14
+763,"Egypt, Arab Rep.",EGY,2018,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,86.5258171292935,HDX,2026-04-14
+764,"Egypt, Arab Rep.",EGY,2006,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,13.9159669690747,HDX,2026-04-14
+765,"Egypt, Arab Rep.",EGY,2009,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,28.5311081758902,HDX,2026-04-14
+766,"Egypt, Arab Rep.",EGY,2000,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,5.46174051318521,HDX,2026-04-14
+767,"Egypt, Arab Rep.",EGY,2022,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,18.1280892172913,HDX,2026-04-14
+768,"Egypt, Arab Rep.",EGY,1972,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,0.789384330604098,HDX,2026-04-14
+769,"Egypt, Arab Rep.",EGY,2007,Energy use (kg of oil equivalent per capita),EG.USE.PCAP.KG.OE,844.384421346476,HDX,2026-04-14
+770,"Egypt, Arab Rep.",EGY,1986,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,3.41369971428022,HDX,2026-04-14
+771,"Egypt, Arab Rep.",EGY,2014,Energy use (kg of oil equivalent per capita),EG.USE.PCAP.KG.OE,832.772090858109,HDX,2026-04-14
+772,"Egypt, Arab Rep.",EGY,1993,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0248172589678904,HDX,2026-04-14
+773,"Egypt, Arab Rep.",EGY,2016,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,15.7318503900155,HDX,2026-04-14
+774,"Egypt, Arab Rep.",EGY,2023,"Access to electricity, rural (% of rural population)",EG.ELC.ACCS.RU.ZS,100.0,HDX,2026-04-14
+775,"Egypt, Arab Rep.",EGY,2017,Renewable electricity output (% of total electricity output),EG.ELC.RNEW.ZS,8.12286536681618,HDX,2026-04-14
+776,"Egypt, Arab Rep.",EGY,1982,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,21.3062057333095,HDX,2026-04-14
+777,"Egypt, Arab Rep.",EGY,2001,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,6.84781825604572,HDX,2026-04-14
+778,"Egypt, Arab Rep.",EGY,2006,"Electricity production from renewable sources, excluding hydroelectric (% of total)",EG.ELC.RNWX.ZS,0.786425433465908,HDX,2026-04-14
+779,"Egypt, Arab Rep.",EGY,1996,Renewable energy consumption (% of total final energy consumption),EG.FEC.RNEW.ZS,9.0,HDX,2026-04-14
+780,"Egypt, Arab Rep.",EGY,1990,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,23.871556986973,HDX,2026-04-14
+781,"Egypt, Arab Rep.",EGY,1972,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0016561148594152,HDX,2026-04-14
+782,"Egypt, Arab Rep.",EGY,1997,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,6.09921817559871,HDX,2026-04-14
+783,"Egypt, Arab Rep.",EGY,1976,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,6.5531769438086,HDX,2026-04-14
+784,"Egypt, Arab Rep.",EGY,2012,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,5.6950686321686,HDX,2026-04-14
+785,"Egypt, Arab Rep.",EGY,2016,Access to electricity (% of population),EG.ELC.ACCS.ZS,100.0,HDX,2026-04-14
+786,"Egypt, Arab Rep.",EGY,1979,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,23.9214085517127,HDX,2026-04-14
+787,"Egypt, Arab Rep.",EGY,2021,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0,HDX,2026-04-14
+788,"Egypt, Arab Rep.",EGY,2011,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,4.11149757800193,HDX,2026-04-14
+789,"Egypt, Arab Rep.",EGY,1991,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,9.96570477631138,HDX,2026-04-14
+790,"Egypt, Arab Rep.",EGY,2020,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,87.6391497775581,HDX,2026-04-14
+791,"Egypt, Arab Rep.",EGY,2009,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,9.86243816096906,HDX,2026-04-14
+792,"Egypt, Arab Rep.",EGY,1967,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,2.48151650337131,HDX,2026-04-14
+793,"Egypt, Arab Rep.",EGY,2008,Time to obtain an electrical connection (days),IC.ELC.DURS,77.2,HDX,2026-04-14
+794,"Egypt, Arab Rep.",EGY,1991,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,-61.8443719688536,HDX,2026-04-14
+795,"Egypt, Arab Rep.",EGY,2004,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,5.42376222405643,HDX,2026-04-14
+796,"Egypt, Arab Rep.",EGY,1995,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,8.46293557504675,HDX,2026-04-14
+797,"Egypt, Arab Rep.",EGY,2016,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,12.2231204505052,HDX,2026-04-14
+798,"Egypt, Arab Rep.",EGY,2012,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,-3.82393802190275,HDX,2026-04-14
+799,"Egypt, Arab Rep.",EGY,2019,Investment in energy with private participation (current US$),IE.PPI.ENGY.CD,335000000.0,HDX,2026-04-14
+800,"Egypt, Arab Rep.",EGY,1991,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,6.47525468022923,HDX,2026-04-14
+801,"Egypt, Arab Rep.",EGY,2006,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,93.7797321927131,HDX,2026-04-14
+802,"Egypt, Arab Rep.",EGY,1985,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0388828905246225,HDX,2026-04-14
+803,"Egypt, Arab Rep.",EGY,1965,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,7.35252041303192,HDX,2026-04-14
+804,"Egypt, Arab Rep.",EGY,2007,Time to obtain an electrical connection (days),IC.ELC.DURS,133.9,HDX,2026-04-14
+805,"Egypt, Arab Rep.",EGY,1993,Access to electricity (% of population),EG.ELC.ACCS.ZS,95.3922424316406,HDX,2026-04-14
+806,"Egypt, Arab Rep.",EGY,2001,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,966.76541772227,HDX,2026-04-14
+807,"Egypt, Arab Rep.",EGY,2010,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.214767137416821,HDX,2026-04-14
+808,"Egypt, Arab Rep.",EGY,2001,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,2750440.32852912,HDX,2026-04-14
+809,"Egypt, Arab Rep.",EGY,2020,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+810,"Egypt, Arab Rep.",EGY,2017,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,64.0030670905636,HDX,2026-04-14
+811,"Egypt, Arab Rep.",EGY,2004,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,92.861632024063,HDX,2026-04-14
+812,"Egypt, Arab Rep.",EGY,2004,Renewable electricity output (% of total electricity output),EG.ELC.RNEW.ZS,13.5577547655949,HDX,2026-04-14
+813,"Egypt, Arab Rep.",EGY,2007,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,74.4807358805712,HDX,2026-04-14
+814,"Egypt, Arab Rep.",EGY,2018,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,60.1049824308806,HDX,2026-04-14
+815,"Egypt, Arab Rep.",EGY,2000,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,5352805889.86715,HDX,2026-04-14
+816,"Egypt, Arab Rep.",EGY,2009,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,836266186.585844,HDX,2026-04-14
+817,"Egypt, Arab Rep.",EGY,2017,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.119148681466664,HDX,2026-04-14
+818,"Egypt, Arab Rep.",EGY,1999,"Access to electricity, rural (% of rural population)",EG.ELC.ACCS.RU.ZS,95.0432943655748,HDX,2026-04-14
+819,"Egypt, Arab Rep.",EGY,2018,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,17.1786739821232,HDX,2026-04-14
+820,"Egypt, Arab Rep.",EGY,1996,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,7.09309825840463,HDX,2026-04-14
+821,"Egypt, Arab Rep.",EGY,2007,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0428578340364398,HDX,2026-04-14
+822,"Egypt, Arab Rep.",EGY,2002,Energy use (kg of oil equivalent per capita),EG.USE.PCAP.KG.OE,636.526193894253,HDX,2026-04-14
+823,"Egypt, Arab Rep.",EGY,2017,Energy intensity level of primary energy (MJ/$2021 PPP GDP),EG.EGY.PRIM.PP.KD,3.48,HDX,2026-04-14
+824,"Egypt, Arab Rep.",EGY,1984,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,16.854094157695,HDX,2026-04-14
+825,"Egypt, Arab Rep.",EGY,2007,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,14.7468482737958,HDX,2026-04-14
+826,"Egypt, Arab Rep.",EGY,2012,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,75.96695341942,HDX,2026-04-14
+827,"Egypt, Arab Rep.",EGY,2017,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,4.12683269397819,HDX,2026-04-14
+828,"Egypt, Arab Rep.",EGY,1971,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,0.846444784307792,HDX,2026-04-14
+829,"Egypt, Arab Rep.",EGY,1994,"Electricity production from renewable sources, excluding hydroelectric (% of total)",EG.ELC.RNWX.ZS,0.0,HDX,2026-04-14
+830,"Egypt, Arab Rep.",EGY,1985,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,16.3225400446612,HDX,2026-04-14
+831,"Egypt, Arab Rep.",EGY,2014,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.182287318747029,HDX,2026-04-14
+832,"Egypt, Arab Rep.",EGY,1994,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,3011392.27988401,HDX,2026-04-14
+833,"Egypt, Arab Rep.",EGY,2023,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,7.06626633473687,HDX,2026-04-14
+834,"Egypt, Arab Rep.",EGY,2003,Electricity production from nuclear sources (% of total),EG.ELC.NUCL.ZS,0.0,HDX,2026-04-14
+835,"Egypt, Arab Rep.",EGY,1974,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,0.0048345566548896,HDX,2026-04-14
+836,"Egypt, Arab Rep.",EGY,1994,Electricity production from nuclear sources (% of total),EG.ELC.NUCL.ZS,0.0,HDX,2026-04-14
+837,"Egypt, Arab Rep.",EGY,1990,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+838,"Egypt, Arab Rep.",EGY,1997,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,-38.201695254306,HDX,2026-04-14
+839,"Egypt, Arab Rep.",EGY,1995,"Access to electricity, rural (% of rural population)",EG.ELC.ACCS.RU.ZS,92.8796209406177,HDX,2026-04-14
+840,"Egypt, Arab Rep.",EGY,1977,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,0.0565792426337968,HDX,2026-04-14
+841,"Egypt, Arab Rep.",EGY,2015,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,1566.91932601976,HDX,2026-04-14
+842,"Egypt, Arab Rep.",EGY,1998,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,4589641.21015729,HDX,2026-04-14
+843,"Egypt, Arab Rep.",EGY,1976,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.103076559275663,HDX,2026-04-14
+844,"Egypt, Arab Rep.",EGY,1999,Renewable energy consumption (% of total final energy consumption),EG.FEC.RNEW.ZS,8.8,HDX,2026-04-14
+845,"Egypt, Arab Rep.",EGY,2016,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,2.06879983663085,HDX,2026-04-14
+846,"Egypt, Arab Rep.",EGY,2020,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,52.5995848041586,HDX,2026-04-14
+847,"Egypt, Arab Rep.",EGY,2006,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,907590000.0,HDX,2026-04-14
+848,"Egypt, Arab Rep.",EGY,1992,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,6.75441216126202,HDX,2026-04-14
+849,"Egypt, Arab Rep.",EGY,2021,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,6.22959358376457,HDX,2026-04-14
+850,"Egypt, Arab Rep.",EGY,2002,Energy intensity level of primary energy (MJ/$2021 PPP GDP),EG.EGY.PRIM.PP.KD,3.45,HDX,2026-04-14
+851,"Egypt, Arab Rep.",EGY,2023,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,3.17205037724532,HDX,2026-04-14
+852,"Egypt, Arab Rep.",EGY,2010,"Access to electricity, rural (% of rural population)",EG.ELC.ACCS.RU.ZS,99.1,HDX,2026-04-14
+853,"Egypt, Arab Rep.",EGY,1981,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0144506225202938,HDX,2026-04-14
+854,"Egypt, Arab Rep.",EGY,2004,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,1056901.76486489,HDX,2026-04-14
+855,"Egypt, Arab Rep.",EGY,2018,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,5.0883799817331,HDX,2026-04-14
+856,"Egypt, Arab Rep.",EGY,1998,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,0.0,HDX,2026-04-14
+857,"Egypt, Arab Rep.",EGY,2015,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,8918001563.31172,HDX,2026-04-14
+858,"Egypt, Arab Rep.",EGY,2000,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,17.5152733882638,HDX,2026-04-14
+859,"Egypt, Arab Rep.",EGY,2017,Energy use (kg of oil equivalent per capita),EG.USE.PCAP.KG.OE,897.218073562482,HDX,2026-04-14
+860,"Egypt, Arab Rep.",EGY,1977,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,9.50490884865508,HDX,2026-04-14
+861,"Egypt, Arab Rep.",EGY,1996,Electric power transmission and distribution losses (% of output),EG.ELC.LOSS.ZS,6.14381485903205,HDX,2026-04-14
+862,"Egypt, Arab Rep.",EGY,2016,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,0.506687001503198,HDX,2026-04-14
+863,"Egypt, Arab Rep.",EGY,1991,Energy use (kg of oil equivalent per capita),EG.USE.PCAP.KG.OE,560.09244203582,HDX,2026-04-14
+864,"Egypt, Arab Rep.",EGY,2014,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,12.3160188339082,HDX,2026-04-14
+865,"Egypt, Arab Rep.",EGY,2019,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,87.9651787706098,HDX,2026-04-14
+866,"Egypt, Arab Rep.",EGY,1974,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,230501211.463308,HDX,2026-04-14
+867,"Egypt, Arab Rep.",EGY,1978,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,1131216.24180583,HDX,2026-04-14
+868,"Egypt, Arab Rep.",EGY,2014,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,90.2206573455579,HDX,2026-04-14
+869,"Egypt, Arab Rep.",EGY,2022,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,3.31368422239998,HDX,2026-04-14
+870,"Egypt, Arab Rep.",EGY,2002,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,-19.2749309841277,HDX,2026-04-14
+871,"Egypt, Arab Rep.",EGY,1984,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,57.5738616036414,HDX,2026-04-14
+872,"Egypt, Arab Rep.",EGY,2004,Energy intensity level of primary energy (MJ/$2021 PPP GDP),EG.EGY.PRIM.PP.KD,3.64,HDX,2026-04-14
+873,"Egypt, Arab Rep.",EGY,2012,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+874,"Egypt, Arab Rep.",EGY,2008,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,16899475808.2629,HDX,2026-04-14
+875,"Egypt, Arab Rep.",EGY,2007,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,9.11954953108908,HDX,2026-04-14
+876,"Egypt, Arab Rep.",EGY,2001,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,4.55933870538842,HDX,2026-04-14
+877,"Egypt, Arab Rep.",EGY,2017,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,6.47179080340524,HDX,2026-04-14
+878,"Egypt, Arab Rep.",EGY,2004,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,1.60233568193565,HDX,2026-04-14
+879,"Egypt, Arab Rep.",EGY,1995,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,6.40716354239361,HDX,2026-04-14
+880,"Egypt, Arab Rep.",EGY,2007,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,2.77345298681996,HDX,2026-04-14
+881,"Egypt, Arab Rep.",EGY,2002,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,7.30037527584326,HDX,2026-04-14
+882,"Egypt, Arab Rep.",EGY,1999,Alternative and nuclear energy (% of total energy use),EG.USE.COMM.CL.ZS,2.87,HDX,2026-04-14
+883,"Egypt, Arab Rep.",EGY,1993,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,77.7369627993885,HDX,2026-04-14
+884,"Egypt, Arab Rep.",EGY,2006,Electricity production from nuclear sources (% of total),EG.ELC.NUCL.ZS,0.0,HDX,2026-04-14
+885,"Egypt, Arab Rep.",EGY,2007,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,9.04868930882003,HDX,2026-04-14
+886,"Egypt, Arab Rep.",EGY,2017,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,17.3208889263006,HDX,2026-04-14
+887,"Egypt, Arab Rep.",EGY,1998,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,4.33399828725849,HDX,2026-04-14
+888,"Egypt, Arab Rep.",EGY,2016,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,3.20908060820144,HDX,2026-04-14
+889,"Egypt, Arab Rep.",EGY,2020,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,19.0115569110146,HDX,2026-04-14
+890,"Egypt, Arab Rep.",EGY,1970,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,1.23277533783183,HDX,2026-04-14
+891,"Egypt, Arab Rep.",EGY,1993,Renewable energy consumption (% of total final energy consumption),EG.FEC.RNEW.ZS,9.2,HDX,2026-04-14
+892,"Egypt, Arab Rep.",EGY,2016,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,91.7303235547203,HDX,2026-04-14
+893,"Egypt, Arab Rep.",EGY,2005,Energy intensity level of primary energy (MJ/$2021 PPP GDP),EG.EGY.PRIM.PP.KD,4.0,HDX,2026-04-14
+894,"Egypt, Arab Rep.",EGY,2019,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0,HDX,2026-04-14
+895,"Egypt, Arab Rep.",EGY,1991,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,14.0629510137852,HDX,2026-04-14
+896,"Egypt, Arab Rep.",EGY,2015,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,60.3919591977643,HDX,2026-04-14
+897,"Egypt, Arab Rep.",EGY,1975,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,7.24294064094708,HDX,2026-04-14
+898,"Egypt, Arab Rep.",EGY,2020,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,2.29861440741765,HDX,2026-04-14
+899,"Egypt, Arab Rep.",EGY,1997,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,6.97273046538769,HDX,2026-04-14
+900,"Egypt, Arab Rep.",EGY,1976,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,850208005.317482,HDX,2026-04-14
+901,"Egypt, Arab Rep.",EGY,2007,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,52.2178046042278,HDX,2026-04-14
+902,"Egypt, Arab Rep.",EGY,1992,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,53.3749833251812,HDX,2026-04-14
+903,"Egypt, Arab Rep.",EGY,2016,Value lost due to electrical outages (% of sales for affected firms),IC.FRM.OUTG.ZS,0.0,HDX,2026-04-14
+904,"Egypt, Arab Rep.",EGY,2016,Electric power transmission and distribution losses (% of output),EG.ELC.LOSS.ZS,20.5002454771495,HDX,2026-04-14
+905,"Egypt, Arab Rep.",EGY,2019,"Access to electricity, rural (% of rural population)",EG.ELC.ACCS.RU.ZS,100.0,HDX,2026-04-14
+906,"Egypt, Arab Rep.",EGY,2000,"Electricity production from renewable sources, excluding hydroelectric (% of total)",EG.ELC.RNWX.ZS,0.521786980279744,HDX,2026-04-14
+907,"Egypt, Arab Rep.",EGY,2013,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,4.97337081128656,HDX,2026-04-14
+908,"Egypt, Arab Rep.",EGY,2012,Electric power transmission and distribution losses (% of output),EG.ELC.LOSS.ZS,11.144393100887,HDX,2026-04-14
+909,"Egypt, Arab Rep.",EGY,2008,"Access to electricity, rural (% of rural population)",EG.ELC.ACCS.RU.ZS,99.7,HDX,2026-04-14
+910,"Egypt, Arab Rep.",EGY,1992,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,666.307095597217,HDX,2026-04-14
+911,"Egypt, Arab Rep.",EGY,1994,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,6.93032425479094,HDX,2026-04-14
+912,"Egypt, Arab Rep.",EGY,2000,Renewable energy consumption (% of total final energy consumption),EG.FEC.RNEW.ZS,8.3,HDX,2026-04-14
+913,"Egypt, Arab Rep.",EGY,1975,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,7.95165848581456,HDX,2026-04-14
+914,"Egypt, Arab Rep.",EGY,1998,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,5.50338337530886,HDX,2026-04-14
+915,"Egypt, Arab Rep.",EGY,2020,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,3.78416482251061,HDX,2026-04-14
+916,"Egypt, Arab Rep.",EGY,1978,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,1.77438799426532,HDX,2026-04-14
+917,"Egypt, Arab Rep.",EGY,2000,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,91.489819853051,HDX,2026-04-14
+918,"Egypt, Arab Rep.",EGY,2014,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,13.7497269031516,HDX,2026-04-14
+919,"Egypt, Arab Rep.",EGY,1977,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,12.1647429097968,HDX,2026-04-14
+920,"Egypt, Arab Rep.",EGY,1985,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,0.328040564883275,HDX,2026-04-14
+921,"Egypt, Arab Rep.",EGY,2003,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,9.13743176464721,HDX,2026-04-14
+922,"Egypt, Arab Rep.",EGY,1999,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,2.99387047317393,HDX,2026-04-14
+923,"Egypt, Arab Rep.",EGY,2022,Investment in energy with private participation (current US$),IE.PPI.ENGY.CD,1039000000.0,HDX,2026-04-14
+924,"Egypt, Arab Rep.",EGY,2013,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,91.1752982122141,HDX,2026-04-14
+925,"Egypt, Arab Rep.",EGY,1979,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,4055054657.36396,HDX,2026-04-14
+926,"Egypt, Arab Rep.",EGY,2009,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,6.24755741424533,HDX,2026-04-14
+927,"Egypt, Arab Rep.",EGY,2010,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,182356758.138895,HDX,2026-04-14
+928,"Egypt, Arab Rep.",EGY,2008,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,8.23006103829625,HDX,2026-04-14
+929,"Egypt, Arab Rep.",EGY,2006,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0153058814661482,HDX,2026-04-14
+930,"Egypt, Arab Rep.",EGY,1970,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0021063143385491,HDX,2026-04-14
+931,"Egypt, Arab Rep.",EGY,2021,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,87.8378964933518,HDX,2026-04-14
+932,"Egypt, Arab Rep.",EGY,1973,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,10.0824845800799,HDX,2026-04-14
+933,"Egypt, Arab Rep.",EGY,1994,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,7.55894948444179,HDX,2026-04-14
+934,"Egypt, Arab Rep.",EGY,2008,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,2.18068996423443,HDX,2026-04-14
+935,"Egypt, Arab Rep.",EGY,1996,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,9.35519973587659,HDX,2026-04-14
+936,"Egypt, Arab Rep.",EGY,2006,Access to electricity (% of population),EG.ELC.ACCS.ZS,99.0,HDX,2026-04-14
+937,"Egypt, Arab Rep.",EGY,2019,Alternative and nuclear energy (% of total energy use),EG.USE.COMM.CL.ZS,2.25,HDX,2026-04-14
+938,"Egypt, Arab Rep.",EGY,1974,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,2.79047644186375,HDX,2026-04-14
+939,"Egypt, Arab Rep.",EGY,2000,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,0.80988360858388,HDX,2026-04-14
+940,"Egypt, Arab Rep.",EGY,1992,"Access to electricity, rural (% of rural population)",EG.ELC.ACCS.RU.ZS,89.5953228671999,HDX,2026-04-14
+941,"Egypt, Arab Rep.",EGY,2022,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,87.4893743015693,HDX,2026-04-14
+942,"Egypt, Arab Rep.",EGY,2002,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,546790000.0,HDX,2026-04-14
+943,"Egypt, Arab Rep.",EGY,2016,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,3.66341693440169,HDX,2026-04-14
+944,"Egypt, Arab Rep.",EGY,2000,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,17.5281215208016,HDX,2026-04-14
+945,"Egypt, Arab Rep.",EGY,1980,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,64.2464096686284,HDX,2026-04-14
+946,"Egypt, Arab Rep.",EGY,2021,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,2.04572586744071,HDX,2026-04-14
+947,"Egypt, Arab Rep.",EGY,2013,Energy intensity level of primary energy (MJ/$2021 PPP GDP),EG.EGY.PRIM.PP.KD,3.43,HDX,2026-04-14
+948,"Egypt, Arab Rep.",EGY,1973,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,0.639512839531834,HDX,2026-04-14
+949,"Egypt, Arab Rep.",EGY,1999,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,4.38505216215119,HDX,2026-04-14
+950,"Egypt, Arab Rep.",EGY,1979,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,24.3901894413521,HDX,2026-04-14
+951,"Egypt, Arab Rep.",EGY,2017,Renewable energy consumption (% of total final energy consumption),EG.FEC.RNEW.ZS,4.9,HDX,2026-04-14
+952,"Egypt, Arab Rep.",EGY,2022,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,78.9114509212122,HDX,2026-04-14
+953,"Egypt, Arab Rep.",EGY,1987,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0040001492117671,HDX,2026-04-14
+954,"Egypt, Arab Rep.",EGY,2000,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,7.58487691222193,HDX,2026-04-14
+955,"Egypt, Arab Rep.",EGY,2003,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0016882104698474,HDX,2026-04-14
+956,"Egypt, Arab Rep.",EGY,2003,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,43.0771531636003,HDX,2026-04-14
+957,"Egypt, Arab Rep.",EGY,2016,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,0.0,HDX,2026-04-14
+958,"Egypt, Arab Rep.",EGY,1996,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,19.3185783818532,HDX,2026-04-14
+959,"Egypt, Arab Rep.",EGY,2022,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,15.4996428099948,HDX,2026-04-14
+960,"Egypt, Arab Rep.",EGY,2013,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,73.5556414909123,HDX,2026-04-14
+961,"Egypt, Arab Rep.",EGY,2023,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,87.2393436526751,HDX,2026-04-14
+962,"Egypt, Arab Rep.",EGY,1997,Renewable energy consumption (% of total final energy consumption),EG.FEC.RNEW.ZS,8.6,HDX,2026-04-14
+963,"Egypt, Arab Rep.",EGY,1999,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,91.0106473514698,HDX,2026-04-14
+964,"Egypt, Arab Rep.",EGY,1980,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,2.4737614276019,HDX,2026-04-14
+965,"Egypt, Arab Rep.",EGY,2006,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,55.4576130325556,HDX,2026-04-14
+966,"Egypt, Arab Rep.",EGY,2021,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,1.63521037235887,HDX,2026-04-14
+967,"Egypt, Arab Rep.",EGY,2007,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,12002679463.5766,HDX,2026-04-14
+968,"Egypt, Arab Rep.",EGY,2015,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,13.4473439895119,HDX,2026-04-14
+969,"Egypt, Arab Rep.",EGY,2006,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,3.82978531608997,HDX,2026-04-14
+970,"Egypt, Arab Rep.",EGY,1972,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,0.0052604125687696,HDX,2026-04-14
+971,"Egypt, Arab Rep.",EGY,1993,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+972,"Egypt, Arab Rep.",EGY,2003,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,392370000.0,HDX,2026-04-14
+973,"Egypt, Arab Rep.",EGY,1981,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,4664974056.02069,HDX,2026-04-14
+974,"Egypt, Arab Rep.",EGY,2011,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,29.2504485443273,HDX,2026-04-14
+975,"Egypt, Arab Rep.",EGY,2014,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,63.3944056008342,HDX,2026-04-14
+976,"Egypt, Arab Rep.",EGY,2006,Renewable energy consumption (% of total final energy consumption),EG.FEC.RNEW.ZS,6.2,HDX,2026-04-14
+977,"Egypt, Arab Rep.",EGY,2021,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,7.06345340464627,HDX,2026-04-14
+978,"Egypt, Arab Rep.",EGY,1996,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,0.632966198090484,HDX,2026-04-14
+979,"Egypt, Arab Rep.",EGY,1971,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,1.51778650321548,HDX,2026-04-14
+980,"Egypt, Arab Rep.",EGY,1997,Alternative and nuclear energy (% of total energy use),EG.USE.COMM.CL.ZS,2.55,HDX,2026-04-14
+981,"Egypt, Arab Rep.",EGY,1996,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+982,"Egypt, Arab Rep.",EGY,1990,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,651.561705165871,HDX,2026-04-14
+983,"Egypt, Arab Rep.",EGY,2006,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,10.231281321136,HDX,2026-04-14
+984,"Egypt, Arab Rep.",EGY,2010,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,8.14840261078667,HDX,2026-04-14
+985,"Egypt, Arab Rep.",EGY,2000,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0015342445453728,HDX,2026-04-14
+986,"Egypt, Arab Rep.",EGY,1996,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,59.458168794196,HDX,2026-04-14
+987,"Egypt, Arab Rep.",EGY,2014,Electricity production from nuclear sources (% of total),EG.ELC.NUCL.ZS,0.0,HDX,2026-04-14
+988,"Egypt, Arab Rep.",EGY,1998,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,3.05644929570117,HDX,2026-04-14
+989,"Egypt, Arab Rep.",EGY,2005,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,872410000.0,HDX,2026-04-14
+990,"Egypt, Arab Rep.",EGY,2017,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+991,"Egypt, Arab Rep.",EGY,1988,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,11.0202881461945,HDX,2026-04-14
+992,"Egypt, Arab Rep.",EGY,2005,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,11.6330849204159,HDX,2026-04-14
+993,"Egypt, Arab Rep.",EGY,1996,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,3222696.66295501,HDX,2026-04-14
+994,"Egypt, Arab Rep.",EGY,1995,Electric power transmission and distribution losses (% of output),EG.ELC.LOSS.ZS,9.43469785575049,HDX,2026-04-14
+995,"Egypt, Arab Rep.",EGY,1994,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,39.1675776151717,HDX,2026-04-14
+996,"Egypt, Arab Rep.",EGY,2008,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,43.9609378227177,HDX,2026-04-14
+997,"Egypt, Arab Rep.",EGY,1990,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,0.510020435747016,HDX,2026-04-14
+998,"Egypt, Arab Rep.",EGY,2021,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,10642160000.0,HDX,2026-04-14
+999,"Egypt, Arab Rep.",EGY,1980,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,1.08520875921183,HDX,2026-04-14
+1000,"Egypt, Arab Rep.",EGY,1977,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,4825019.6834168,HDX,2026-04-14
+1001,"Egypt, Arab Rep.",EGY,2022,Electric power transmission and distribution losses (% of output),EG.ELC.LOSS.ZS,19.8717275236631,HDX,2026-04-14
+1002,"Egypt, Arab Rep.",EGY,1998,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,91.2240013473016,HDX,2026-04-14
+1003,"Egypt, Arab Rep.",EGY,2020,Energy intensity level of primary energy (MJ/$2021 PPP GDP),EG.EGY.PRIM.PP.KD,2.96,HDX,2026-04-14
+1004,"Egypt, Arab Rep.",EGY,1997,Access to electricity (% of population),EG.ELC.ACCS.ZS,96.4024658203125,HDX,2026-04-14
+1005,"Egypt, Arab Rep.",EGY,2009,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,4.17382618457645,HDX,2026-04-14
+1006,"Egypt, Arab Rep.",EGY,1979,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,41.5773415656007,HDX,2026-04-14
+1007,"Egypt, Arab Rep.",EGY,1984,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,5377836669.63165,HDX,2026-04-14
+1008,"Egypt, Arab Rep.",EGY,1985,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,3.77855866593497,HDX,2026-04-14
+1009,"Egypt, Arab Rep.",EGY,2011,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,14.8901167103602,HDX,2026-04-14
+1010,"Egypt, Arab Rep.",EGY,2009,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,4.24628958825551,HDX,2026-04-14
+1011,"Egypt, Arab Rep.",EGY,1996,"Electricity production from renewable sources, excluding hydroelectric (% of total)",EG.ELC.RNWX.ZS,0.0,HDX,2026-04-14
+1012,"Egypt, Arab Rep.",EGY,2007,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,2.45152200895889,HDX,2026-04-14
+1013,"Egypt, Arab Rep.",EGY,1991,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,12.9306376458796,HDX,2026-04-14
+1014,"Egypt, Arab Rep.",EGY,2010,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,63.8409234672609,HDX,2026-04-14
+1015,"Egypt, Arab Rep.",EGY,1984,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,1.18941760836038,HDX,2026-04-14
+1016,"Egypt, Arab Rep.",EGY,1990,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,17.9211287120304,HDX,2026-04-14
+1017,"Egypt, Arab Rep.",EGY,1971,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,7.68238806074006,HDX,2026-04-14
+1018,"Egypt, Arab Rep.",EGY,1990,Electricity production from nuclear sources (% of total),EG.ELC.NUCL.ZS,0.0,HDX,2026-04-14
+1019,"Egypt, Arab Rep.",EGY,1991,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,90.1102684666994,HDX,2026-04-14
+1020,"Egypt, Arab Rep.",EGY,1998,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,6.46539177413212,HDX,2026-04-14
+1021,"Egypt, Arab Rep.",EGY,2020,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,9.8589254351278,HDX,2026-04-14
+1022,"Egypt, Arab Rep.",EGY,2015,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,2.75531271988646,HDX,2026-04-14
+1023,"Egypt, Arab Rep.",EGY,2012,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,93.893044095937,HDX,2026-04-14
+1024,"Egypt, Arab Rep.",EGY,2007,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,93.9044419229283,HDX,2026-04-14
+1025,"Egypt, Arab Rep.",EGY,1996,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,1.44078855083128,HDX,2026-04-14
+1026,"Egypt, Arab Rep.",EGY,1999,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,5.93374872989679,HDX,2026-04-14
+1027,"Egypt, Arab Rep.",EGY,2009,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,7.13017414738842,HDX,2026-04-14
+1028,"Egypt, Arab Rep.",EGY,1993,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,10.7877785784954,HDX,2026-04-14
+1029,"Egypt, Arab Rep.",EGY,1973,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,2.03430740920201,HDX,2026-04-14
+1030,"Egypt, Arab Rep.",EGY,2007,Firms using banks to finance investment (% of firms),IC.FRM.BNKS.ZS,8.7,HDX,2026-04-14
+1031,"Egypt, Arab Rep.",EGY,1994,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,89.6022244915955,HDX,2026-04-14
+1032,"Egypt, Arab Rep.",EGY,1975,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,4.14550031126387,HDX,2026-04-14
+1033,"Egypt, Arab Rep.",EGY,2015,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,12.8611145617055,HDX,2026-04-14
+1034,"Egypt, Arab Rep.",EGY,1992,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,69.7234208869799,HDX,2026-04-14
+1035,"Egypt, Arab Rep.",EGY,1994,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,-67.7044712829963,HDX,2026-04-14
+1036,"Egypt, Arab Rep.",EGY,1982,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0689865991770061,HDX,2026-04-14
+1037,"Egypt, Arab Rep.",EGY,1981,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,28.5112386391137,HDX,2026-04-14
+1038,"Egypt, Arab Rep.",EGY,2012,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,8.38345897037217,HDX,2026-04-14
+1039,"Egypt, Arab Rep.",EGY,2013,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,15.8243258541439,HDX,2026-04-14
+1040,"Egypt, Arab Rep.",EGY,1980,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,27.6085695766223,HDX,2026-04-14
+1041,"Egypt, Arab Rep.",EGY,1997,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,15.1773435158065,HDX,2026-04-14
+1042,"Egypt, Arab Rep.",EGY,2001,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,5.17066273278314,HDX,2026-04-14
+1043,"Egypt, Arab Rep.",EGY,1993,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,679.941777948807,HDX,2026-04-14
+1044,"Egypt, Arab Rep.",EGY,1970,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,3.28091832839198,HDX,2026-04-14
+1045,"Egypt, Arab Rep.",EGY,2019,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,15.8191304555154,HDX,2026-04-14
+1046,"Egypt, Arab Rep.",EGY,2014,Access to electricity (% of population),EG.ELC.ACCS.ZS,99.8,HDX,2026-04-14
+1047,"Egypt, Arab Rep.",EGY,2019,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,4.28817944459896,HDX,2026-04-14
+1048,"Egypt, Arab Rep.",EGY,2008,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,-21.0799337182716,HDX,2026-04-14
+1049,"Egypt, Arab Rep.",EGY,1983,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,20.4232098920794,HDX,2026-04-14
+1050,"Egypt, Arab Rep.",EGY,1999,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,889.110064163853,HDX,2026-04-14
+1051,"Egypt, Arab Rep.",EGY,2020,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0,HDX,2026-04-14
+1052,"Egypt, Arab Rep.",EGY,1992,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0054819038606966,HDX,2026-04-14
+1053,"Egypt, Arab Rep.",EGY,2001,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,4.51495025124358,HDX,2026-04-14
+1054,"Egypt, Arab Rep.",EGY,2001,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,18.1671909896496,HDX,2026-04-14
+1055,"Egypt, Arab Rep.",EGY,2013,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,1382490000.0,HDX,2026-04-14
+1056,"Egypt, Arab Rep.",EGY,2008,Firms using banks to finance investment (% of firms),IC.FRM.BNKS.ZS,5.6,HDX,2026-04-14
+1057,"Egypt, Arab Rep.",EGY,2013,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.111447171483282,HDX,2026-04-14
+1058,"Egypt, Arab Rep.",EGY,2008,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,2018360000.0,HDX,2026-04-14
+1059,"Egypt, Arab Rep.",EGY,2009,Energy use (kg of oil equivalent per capita),EG.USE.PCAP.KG.OE,862.435116243687,HDX,2026-04-14
+1060,"Egypt, Arab Rep.",EGY,1980,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,1.34164376154112,HDX,2026-04-14
+1061,"Egypt, Arab Rep.",EGY,2006,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,14.8463875493972,HDX,2026-04-14
+1062,"Egypt, Arab Rep.",EGY,2011,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,8.83004471964362,HDX,2026-04-14
+1063,"Egypt, Arab Rep.",EGY,1997,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,90.5988801677011,HDX,2026-04-14
+1064,"Egypt, Arab Rep.",EGY,1993,Alternative and nuclear energy (% of total energy use),EG.USE.COMM.CL.ZS,2.52,HDX,2026-04-14
+1065,"Egypt, Arab Rep.",EGY,1975,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,472098153.597308,HDX,2026-04-14
+1066,"Egypt, Arab Rep.",EGY,2016,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,1478.93755564303,HDX,2026-04-14
+1067,"Egypt, Arab Rep.",EGY,1990,"Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)",EG.USE.COMM.GD.PP.KD,71.8939718271147,HDX,2026-04-14
+1068,"Egypt, Arab Rep.",EGY,2011,Access to electricity (% of population),EG.ELC.ACCS.ZS,99.4,HDX,2026-04-14
+1069,"Egypt, Arab Rep.",EGY,2012,Investment in energy with private participation (current US$),IE.PPI.ENGY.CD,276000000.0,HDX,2026-04-14
+1070,"Egypt, Arab Rep.",EGY,1999,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,24000000.0,HDX,2026-04-14
+1071,"Egypt, Arab Rep.",EGY,2001,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,8.91041726382399,HDX,2026-04-14
+1072,"Egypt, Arab Rep.",EGY,2020,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0,HDX,2026-04-14
+1073,"Egypt, Arab Rep.",EGY,1983,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,16.7406976834055,HDX,2026-04-14
+1074,"Egypt, Arab Rep.",EGY,2006,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,11045362578.7813,HDX,2026-04-14
+1075,"Egypt, Arab Rep.",EGY,1996,Energy use (kg of oil equivalent per capita),EG.USE.PCAP.KG.OE,578.994921620111,HDX,2026-04-14
+1076,"Egypt, Arab Rep.",EGY,2007,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,12.3952081451942,HDX,2026-04-14
+1077,"Egypt, Arab Rep.",EGY,2005,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+1078,"Egypt, Arab Rep.",EGY,1988,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,9.45927857385314,HDX,2026-04-14
+1079,"Egypt, Arab Rep.",EGY,2005,"Access to electricity, rural (% of rural population)",EG.ELC.ACCS.RU.ZS,99.1,HDX,2026-04-14
+1080,"Egypt, Arab Rep.",EGY,1970,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,0.890668170752944,HDX,2026-04-14
+1081,"Egypt, Arab Rep.",EGY,2011,Electric power transmission and distribution losses (% of output),EG.ELC.LOSS.ZS,8.4946908182386,HDX,2026-04-14
+1082,"Egypt, Arab Rep.",EGY,1995,Renewable electricity output (% of total electricity output),EG.ELC.RNEW.ZS,22.2475633528265,HDX,2026-04-14
+1083,"Egypt, Arab Rep.",EGY,2019,Electricity production from nuclear sources (% of total),EG.ELC.NUCL.ZS,0.0,HDX,2026-04-14
+1084,"Egypt, Arab Rep.",EGY,2019,"Electricity production from renewable sources, excluding hydroelectric (% of total)",EG.ELC.RNWX.ZS,1.48541341337281,HDX,2026-04-14
+1085,"Egypt, Arab Rep.",EGY,2014,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,1335100000.0,HDX,2026-04-14
+1086,"Egypt, Arab Rep.",EGY,2013,Alternative and nuclear energy (% of total energy use),EG.USE.COMM.CL.ZS,1.63,HDX,2026-04-14
+1087,"Egypt, Arab Rep.",EGY,1981,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,0.285272208880706,HDX,2026-04-14
+1088,"Egypt, Arab Rep.",EGY,2005,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0486708417393921,HDX,2026-04-14
+1089,"Egypt, Arab Rep.",EGY,1992,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,90.4176570687121,HDX,2026-04-14
+1090,"Egypt, Arab Rep.",EGY,1991,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,0.631507674585289,HDX,2026-04-14
+1091,"Egypt, Arab Rep.",EGY,1983,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,1.20380345409079,HDX,2026-04-14
+1092,"Egypt, Arab Rep.",EGY,2017,GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,15.6242512344762,HDX,2026-04-14
+1093,"Egypt, Arab Rep.",EGY,2013,"Access to electricity, urban (% of urban population)",EG.ELC.ACCS.UR.ZS,99.9,HDX,2026-04-14
+1094,"Egypt, Arab Rep.",EGY,2007,Energy intensity level of primary energy (MJ/$2021 PPP GDP),EG.EGY.PRIM.PP.KD,3.94,HDX,2026-04-14
+1095,"Egypt, Arab Rep.",EGY,2015,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,3.05526433674059,HDX,2026-04-14
+1096,"Egypt, Arab Rep.",EGY,1975,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,4.65561185620037,HDX,2026-04-14
+1097,"Egypt, Arab Rep.",EGY,2011,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,10.450642653695,HDX,2026-04-14
+1098,"Egypt, Arab Rep.",EGY,1994,Renewable electricity output (% of total electricity output),EG.ELC.RNEW.ZS,22.5722162784956,HDX,2026-04-14
+1099,"Egypt, Arab Rep.",EGY,2020,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,7.30054374691053,HDX,2026-04-14
+1100,"Egypt, Arab Rep.",EGY,2012,Energy use (kg of oil equivalent per capita),EG.USE.PCAP.KG.OE,866.240866672303,HDX,2026-04-14
+1101,"Egypt, Arab Rep.",EGY,1991,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,22.6824909499152,HDX,2026-04-14
+1102,"Egypt, Arab Rep.",EGY,2020,Firms using banks to finance investment (% of firms),IC.FRM.BNKS.ZS,10.33799171,HDX,2026-04-14
+1103,"Egypt, Arab Rep.",EGY,2015,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.125986889944651,HDX,2026-04-14
+1104,"Egypt, Arab Rep.",EGY,2005,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0048452443548956,HDX,2026-04-14
+1105,"Egypt, Arab Rep.",EGY,2004,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,15.3249291700807,HDX,2026-04-14
+1106,"Egypt, Arab Rep.",EGY,2022,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,1477.94873388638,HDX,2026-04-14
+1107,"Egypt, Arab Rep.",EGY,2012,Electricity production from nuclear sources (% of total),EG.ELC.NUCL.ZS,0.0,HDX,2026-04-14
+1108,"Egypt, Arab Rep.",EGY,1971,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,0.951009115559378,HDX,2026-04-14
+1109,"Egypt, Arab Rep.",EGY,1972,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,1.73987602534551,HDX,2026-04-14
+1110,"Egypt, Arab Rep.",EGY,2014,Renewable energy consumption (% of total final energy consumption),EG.FEC.RNEW.ZS,5.4,HDX,2026-04-14
+1111,"Egypt, Arab Rep.",EGY,1968,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,0.84840749569423,HDX,2026-04-14
+1112,"Egypt, Arab Rep.",EGY,2016,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,261492614.38976,HDX,2026-04-14
+1113,"Egypt, Arab Rep.",EGY,2006,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,74.3507759494658,HDX,2026-04-14
+1114,"Egypt, Arab Rep.",EGY,1992,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,9.49599683022545,HDX,2026-04-14
+1115,"Egypt, Arab Rep.",EGY,2006,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,11.1994939648375,HDX,2026-04-14
+1116,"Egypt, Arab Rep.",EGY,2012,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,91.1624140807169,HDX,2026-04-14
+1117,"Egypt, Arab Rep.",EGY,2012,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,1562.35976897672,HDX,2026-04-14
+1118,"Egypt, Arab Rep.",EGY,2004,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,1089870000.0,HDX,2026-04-14
+1119,"Egypt, Arab Rep.",EGY,2005,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,4.77589690588317,HDX,2026-04-14
+1120,"Egypt, Arab Rep.",EGY,2014,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,1.15200734272802,HDX,2026-04-14
+1121,"Egypt, Arab Rep.",EGY,2006,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,-20.9366266869949,HDX,2026-04-14
+1122,"Egypt, Arab Rep.",EGY,1997,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,45.3508405837127,HDX,2026-04-14
+1123,"Egypt, Arab Rep.",EGY,2018,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,5.58395447536351,HDX,2026-04-14
+1124,"Egypt, Arab Rep.",EGY,2014,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,6.27605465696162,HDX,2026-04-14
+1125,"Egypt, Arab Rep.",EGY,1999,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,36.9130338926473,HDX,2026-04-14
+1126,"Egypt, Arab Rep.",EGY,1987,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0268298370862249,HDX,2026-04-14
+1127,"Egypt, Arab Rep.",EGY,2002,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,14.4175355981612,HDX,2026-04-14
+1128,"Egypt, Arab Rep.",EGY,2011,"Access to electricity, rural (% of rural population)",EG.ELC.ACCS.RU.ZS,99.2,HDX,2026-04-14
+1129,"Egypt, Arab Rep.",EGY,2000,Energy use (kg of oil equivalent per capita),EG.USE.PCAP.KG.OE,569.881356092312,HDX,2026-04-14
+1130,"Egypt, Arab Rep.",EGY,1995,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,7.59245404451157,HDX,2026-04-14
+1131,"Egypt, Arab Rep.",EGY,1995,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,6.41026692683267,HDX,2026-04-14
+1132,"Egypt, Arab Rep.",EGY,2020,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,20.6229583667758,HDX,2026-04-14
+1133,"Egypt, Arab Rep.",EGY,2018,Access to electricity (% of population),EG.ELC.ACCS.ZS,100.0,HDX,2026-04-14
+1134,"Egypt, Arab Rep.",EGY,1987,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,1.51710237171615,HDX,2026-04-14
+1135,"Egypt, Arab Rep.",EGY,1986,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.0045748243221022,HDX,2026-04-14
+1136,"Egypt, Arab Rep.",EGY,2007,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,-19.3303597950051,HDX,2026-04-14
+1137,"Egypt, Arab Rep.",EGY,1981,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,1.05477516372765,HDX,2026-04-14
+1138,"Egypt, Arab Rep.",EGY,1999,Energy use (kg of oil equivalent per capita),EG.USE.PCAP.KG.OE,614.403838049743,HDX,2026-04-14
+1139,"Egypt, Arab Rep.",EGY,2000,Electric power transmission and distribution losses (% of output),EG.ELC.LOSS.ZS,13.7568304262698,HDX,2026-04-14
+1140,"Egypt, Arab Rep.",EGY,2008,Energy intensity level of primary energy (MJ/$2021 PPP GDP),EG.EGY.PRIM.PP.KD,3.81,HDX,2026-04-14
+1141,"Egypt, Arab Rep.",EGY,1992,Electricity production from nuclear sources (% of total),EG.ELC.NUCL.ZS,0.0,HDX,2026-04-14
+1142,"Egypt, Arab Rep.",EGY,2005,Alternative and nuclear energy (% of total energy use),EG.USE.COMM.CL.ZS,1.8,HDX,2026-04-14
+1143,"Egypt, Arab Rep.",EGY,2018,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,2820960000.0,HDX,2026-04-14
+1144,"Egypt, Arab Rep.",EGY,2005,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,13.5031593280445,HDX,2026-04-14
+1145,"Egypt, Arab Rep.",EGY,2007,"Electricity production from oil, gas and coal sources (% of total)",EG.ELC.FOSL.ZS,86.9406772211078,HDX,2026-04-14
+1146,"Egypt, Arab Rep.",EGY,1991,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,1756618.42971343,HDX,2026-04-14
+1147,"Egypt, Arab Rep.",EGY,2001,Energy intensity level of primary energy (MJ/$2021 PPP GDP),EG.EGY.PRIM.PP.KD,3.47,HDX,2026-04-14
+1148,"Egypt, Arab Rep.",EGY,1993,Fossil fuel energy consumption (% of total),EG.USE.COMM.FO.ZS,90.3362583180557,HDX,2026-04-14
+1149,"Egypt, Arab Rep.",EGY,1989,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,0.474817424842265,HDX,2026-04-14
+1150,"Egypt, Arab Rep.",EGY,2000,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,1538932.33691401,HDX,2026-04-14
+1151,"Egypt, Arab Rep.",EGY,1980,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,32.5093693392504,HDX,2026-04-14
+1152,"Egypt, Arab Rep.",EGY,2009,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,-16.9654067497651,HDX,2026-04-14
+1153,"Egypt, Arab Rep.",EGY,2010,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,6.00964225683771,HDX,2026-04-14
+1154,"Egypt, Arab Rep.",EGY,2021,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,3.51588799446331,HDX,2026-04-14
+1155,"Egypt, Arab Rep.",EGY,1978,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,1571629690.5009,HDX,2026-04-14
+1156,"Egypt, Arab Rep.",EGY,2018,Electricity production from hydroelectric sources (% of total),EG.ELC.HYRO.ZS,6.57058584927864,HDX,2026-04-14
+1157,"Egypt, Arab Rep.",EGY,2012,Adjusted savings: energy depletion (% of GNI),NY.ADJ.DNGY.GN.ZS,7.22202298311741,HDX,2026-04-14
+1158,"Egypt, Arab Rep.",EGY,2008,Combustible renewables and waste (% of total energy),EG.USE.CRNW.ZS,4.21752787801987,HDX,2026-04-14
+1159,"Egypt, Arab Rep.",EGY,1993,GDP per unit of energy use (PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP,6.86160278063332,HDX,2026-04-14
+1160,"Egypt, Arab Rep.",EGY,2009,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.619163373480266,HDX,2026-04-14
+1161,"Egypt, Arab Rep.",EGY,1995,Renewable energy consumption (% of total final energy consumption),EG.FEC.RNEW.ZS,9.4,HDX,2026-04-14
+1162,"Egypt, Arab Rep.",EGY,1975,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,4901020.95441918,HDX,2026-04-14
+1163,"Egypt, Arab Rep.",EGY,1994,Electric power consumption (kWh per capita),EG.USE.ELEC.KH.PC,690.870235318214,HDX,2026-04-14
+1164,"Egypt, Arab Rep.",EGY,2023,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,75.81834239762,HDX,2026-04-14
+1165,"Egypt, Arab Rep.",EGY,2000,Energy intensity level of primary energy (MJ/$2021 PPP GDP),EG.EGY.PRIM.PP.KD,3.16,HDX,2026-04-14
+1166,"Egypt, Arab Rep.",EGY,2019,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,4.98584487914587,HDX,2026-04-14
+1167,"Egypt, Arab Rep.",EGY,2010,Renewable energy consumption (% of total final energy consumption),EG.FEC.RNEW.ZS,5.4,HDX,2026-04-14
+1168,"Egypt, Arab Rep.",EGY,2011,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,9.74186285549743,HDX,2026-04-14
+1169,"Egypt, Arab Rep.",EGY,1999,Electricity production from natural gas sources (% of total),EG.ELC.NGAS.ZS,61.8745893860866,HDX,2026-04-14
+1170,"Egypt, Arab Rep.",EGY,1980,Adjusted savings: energy depletion (current US$),NY.ADJ.DNGY.CD,5481087275.02938,HDX,2026-04-14
+1171,"Egypt, Arab Rep.",EGY,1980,Oil rents (% of GDP),NY.GDP.PETR.RT.ZS,31.6900821803862,HDX,2026-04-14
+1172,"Egypt, Arab Rep.",EGY,2020,"Electricity production from renewable sources, excluding hydroelectric (kWh)",EG.ELC.RNWX.KH,9202650000.0,HDX,2026-04-14
+1173,"Egypt, Arab Rep.",EGY,2010,Investment in energy with private participation (current US$),IE.PPI.ENGY.CD,314700000.0,HDX,2026-04-14
+1174,"Egypt, Arab Rep.",EGY,1967,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,3.70882904532755,HDX,2026-04-14
+1175,"Egypt, Arab Rep.",EGY,1998,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,29.6540990375758,HDX,2026-04-14
+1176,"Egypt, Arab Rep.",EGY,2006,Energy use (kg of oil equivalent per capita),EG.USE.PCAP.KG.OE,806.402489163819,HDX,2026-04-14
+1177,"Egypt, Arab Rep.",EGY,2024,Ores and metals imports (% of merchandise imports),TM.VAL.MMTL.ZS.UN,7.10463821059483,HDX,2026-04-14
+1178,"Egypt, Arab Rep.",EGY,2009,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+1179,"Egypt, Arab Rep.",EGY,2012,Adjusted savings: mineral depletion (% of GNI),NY.ADJ.DMIN.GN.ZS,0.334718116734302,HDX,2026-04-14
+1180,"Egypt, Arab Rep.",EGY,2020,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,1.27251663281876,HDX,2026-04-14
+1181,"Egypt, Arab Rep.",EGY,2014,Fuel exports (% of merchandise exports),TX.VAL.FUEL.ZS.UN,23.3551757931695,HDX,2026-04-14
+1182,"Egypt, Arab Rep.",EGY,2022,Access to electricity (% of population),EG.ELC.ACCS.ZS,100.0,HDX,2026-04-14
+1183,"Egypt, Arab Rep.",EGY,1976,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,1.68805839480066,HDX,2026-04-14
+1184,"Egypt, Arab Rep.",EGY,2011,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,11.0154367805836,HDX,2026-04-14
+1185,"Egypt, Arab Rep.",EGY,2009,Total natural resources rents (% of GDP),NY.GDP.TOTL.RT.ZS,9.1307819389596,HDX,2026-04-14
+1186,"Egypt, Arab Rep.",EGY,2003,Renewable energy consumption (% of total final energy consumption),EG.FEC.RNEW.ZS,7.4,HDX,2026-04-14
+1187,"Egypt, Arab Rep.",EGY,2018,Electricity production from coal sources (% of total),EG.ELC.COAL.ZS,0.0,HDX,2026-04-14
+1188,"Egypt, Arab Rep.",EGY,1995,Adjusted savings: natural resources depletion (% of GNI),NY.ADJ.DRES.GN.ZS,6.73584357978783,HDX,2026-04-14
+1189,"Egypt, Arab Rep.",EGY,1996,Mineral rents (% of GDP),NY.GDP.MINR.RT.ZS,0.0163292304660992,HDX,2026-04-14
+1190,"Egypt, Arab Rep.",EGY,2013,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,1.48462315590397,HDX,2026-04-14
+1191,"Egypt, Arab Rep.",EGY,2008,Fuel imports (% of merchandise imports),TM.VAL.FUEL.ZS.UN,10.7997951338663,HDX,2026-04-14
+1192,"Egypt, Arab Rep.",EGY,1971,Adjusted savings: mineral depletion (current US$),NY.ADJ.DMIN.CD,184404.21910367,HDX,2026-04-14
+1193,"Egypt, Arab Rep.",EGY,2005,Ores and metals exports (% of merchandise exports),TX.VAL.MMTL.ZS.UN,2.80682569835647,HDX,2026-04-14
+1194,"Egypt, Arab Rep.",EGY,2017,Natural gas rents (% of GDP),NY.GDP.NGAS.RT.ZS,1.04828310066825,HDX,2026-04-14
