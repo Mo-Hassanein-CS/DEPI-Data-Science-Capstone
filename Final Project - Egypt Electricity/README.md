@@ -6,7 +6,7 @@
 > **Implementing Company:** ITC — Information Technology Colleague · **Group:** `ITC_GHR5_AIS4_S1` · **Year:** 2026  
 > **Supervised By:** Eng. Sarah Abdel Moati
 
-![Project Infographic](./Egypt_Electricity_Infographic.png)
+![Project Infographic](./project-infographic.png)
 
 ---
 
@@ -50,14 +50,7 @@ Final Project - Egypt Electricity/
 │   ├── 03_feature_engineering.ipynb                                    # 12 capacity + 9 generation engineered features
 │   ├── 04_visualisation.ipynb                                          # 18 exploratory visualizations (FY 2012–25)
 │   ├── 05_dashboard.ipynb                                              # 6-page interactive Plotly/ipywidgets dashboard
-│   └── 06_modeling.ipynb                                               # Unified 3-problem modeling & 2030 forecasting
-├── dashboard/
-│   ├── index.html                                                      # Standalone interactive web dashboard
-│   ├── data.js                                                         # Pre-aggregated JSON/JS data bundle
-│   └── build_data.py                                                   # Script to rebuild data.js from CSVs
-├── Egypt_Electricity_Presentation.pptx                                 # 30-slide graduation presentation
-├── Egypt_Electricity_Infographic.png                                   # 1920×1080 project infographic
-├── Project Documentation.gdoc                                          # Full 6-chapter project documentation
+│   └── 06_modeling.ipynb                                               # 
 └── README.md
 ```
 
